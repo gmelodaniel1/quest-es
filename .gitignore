@@ -1,0 +1,13 @@
+# Materiais de estudo, PDFs e arquivos locais pesados/privados
+fontes/
+*.pdf
+*.txt
+*.bat
+*.ps1
+*.py
+converter.html
+design (1).md
+.antigravity/
+.scratch/
+.DS_Store
+Thumbs.db

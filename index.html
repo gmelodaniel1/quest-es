@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>SUS & Concursos — Resolução de Questões</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- BARRA SUPERIOR FIXA -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand-row">
+        <div class="brand">
+          <span class="brand-dot"></span>
+          <h1 class="brand-title">Q·CONCURSOS <span class="brand-sub">// FISIO &amp; SUS</span></h1>
+        </div>
+
+        <div class="top-actions">
+          <div class="score-pill" id="scorePill" title="Seu desempenho acumulado">
+            <span class="score-hit" id="statHits">0</span>
+            <span class="score-sep">/</span>
+            <span class="score-total" id="statTotalAnswered">0</span>
+            <span class="score-pct" id="statPct">0%</span>
+          </div>
+
+          <button class="icon-btn" id="btnOpenDrawer" title="Mapa de Questões" aria-label="Mapa de Questões">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="3" y="3" width="7" height="7"></rect>
+              <rect x="14" y="3" width="7" height="7"></rect>
+              <rect x="14" y="14" width="7" height="7"></rect>
+              <rect x="3" y="14" width="7" height="7"></rect>
+            </svg>
+          </button>
+
+          <button class="icon-btn" id="btnOpenImport" title="Importar / Exportar JSON" aria-label="Importar Questões">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 3v12"></path>
+              <path d="m8 11 4 4 4-4"></path>
+              <path d="M8 5H4a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-4"></path>
+            </svg>
+          </button>
+
+          <button class="icon-btn" id="btnPrintSimulado" title="Imprimir / Salvar Simulado em PDF" aria-label="Imprimir Simulado">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M6 9V2h12v7"></path>
+              <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+              <rect x="6" y="14" width="12" height="8"></rect>
+            </svg>
+          </button>
+
+          <button class="icon-btn" id="btnThemeToggle" title="Alternar Tema Claro/Escuro" aria-label="Alternar Tema">
+            <svg id="iconSun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- FILTROS -->
+      <div class="filters-bar">
+        <div class="filter-group">
+          <label for="filterDisciplina" class="sr-only">Disciplina</label>
+          <select id="filterDisciplina" class="filter-select">
+            <option value="todas">Todas as Disciplinas</option>
+          </select>
+        </div>
+
+        <div class="filter-group">
+          <label for="filterAssunto" class="sr-only">Assunto</label>
+          <select id="filterAssunto" class="filter-select">
+            <option value="todos">Todos os Assuntos</option>
+          </select>
+        </div>
+
+        <div class="segmented-control" id="filterOrigem" role="group" aria-label="Filtro de Origem">
+          <button type="button" class="seg-btn active" data-origem="todas">Todas</button>
+          <button type="button" class="seg-btn" data-origem="real">Reais</button>
+          <button type="button" class="seg-btn" data-origem="ia">IA</button>
+        </div>
+
+        <div class="filter-group filter-status-group">
+          <label for="filterStatus" class="sr-only">Status</label>
+          <select id="filterStatus" class="filter-select">
+            <option value="todos">Status: Todas</option>
+            <option value="nao_respondidas">Não Respondidas</option>
+            <option value="erradas">Que Errei</option>
+            <option value="acertadas">Que Acertei</option>
+            <option value="com_anotacoes">Com Anotações</option>
+          </select>
+        </div>
+      </div>
+    </div>
+
+    <!-- BARRA DE PROGRESSO FINA -->
+    <div class="progress-track">
+      <div class="progress-fill" id="progressBar"></div>
+    </div>
+  </header>
+
+  <!-- CONTEÚDO PRINCIPAL -->
+  <main class="main-container">
+
+    <!-- CABEÇALHO DE NAVEGAÇÃO RÁPIDA -->
+    <div class="question-nav-bar" id="questionNavBar">
+      <div class="q-counter">
+        <span class="mono-label" id="qCounterText">QUESTÃO 01 DE 20</span>
+        <span class="q-id-tag" id="qIdTag">#SUS-01</span>
+      </div>
+      <button type="button" class="text-btn" id="btnResetProgress" title="Limpar respostas salvas">
+        Resetar Progresso
+      </button>
+    </div>
+
+    <!-- CARD DA QUESTÃO -->
+    <article class="question-card" id="questionCard">
+      <div class="card-meta">
+        <div class="badge-row">
+          <span class="origin-badge" id="qOriginBadge">QUESTÃO REAL</span>
+          <span class="banca-badge" id="qBancaBadge">EBSERH / FGV</span>
+          <span class="answered-status-badge" id="qAnsweredBadge" hidden>RESPONDIDA</span>
+        </div>
+        <div class="topic-breadcrumb">
+          <span class="breadcrumb-disc" id="qDisciplina">Legislação do SUS</span>
+          <span class="breadcrumb-sep">/</span>
+          <span class="breadcrumb-subj" id="qAssunto">Lei nº 8.080/1990</span>
+        </div>
+      </div>
+
+      <div class="question-stem" id="qEnunciado">
+        Carregando questão...
+      </div>
+
+      <div class="helper-hint">
+        <span>Toque para selecionar · Use a tesoura</span>
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="6" cy="6" r="3"></circle>
+          <circle cx="6" cy="18" r="3"></circle>
+          <line x1="20" y1="4" x2="8.12" y2="15.88"></line>
+          <line x1="14.47" y1="14.48" x2="20" y2="20"></line>
+          <line x1="8.12" y1="8.12" x2="12" y2="12"></line>
+        </svg>
+        <span>para riscar distratores</span>
+      </div>
+
+      <!-- LISTA DE 5 ALTERNATIVAS -->
+      <div class="options-list" id="optionsList" role="radiogroup" aria-label="Alternativas da questão">
+      </div>
+
+      <!-- BOTÃO DE AÇÃO PRINCIPAL (RESPONDER) -->
+      <div class="action-row">
+        <button type="button" class="btn-responder" id="btnResponder" disabled>
+          RESPONDER QUESTÃO
+        </button>
+      </div>
+
+      <!-- BLOCO DE GABARITO E COMENTÁRIO -->
+      <section class="feedback-panel" id="feedbackPanel" hidden>
+        <div class="feedback-banner" id="feedbackBanner">
+          <div class="feedback-title" id="feedbackTitle">Gabarito Oficial: Alternativa B</div>
+          <div class="feedback-subtitle" id="feedbackSubtitle">Você acertou esta questão!</div>
+        </div>
+        <div class="commentary-box">
+          <div class="commentary-header">COMENTÁRIO TÉCNICO &amp; ANÁLISE DAS ALTERNATIVAS</div>
+          <div class="commentary-content" id="qComentario"></div>
+        </div>
+      </section>
+
+      <!-- ABA DE ANOTAÇÕES DO RACIOCÍNIO -->
+      <section class="notes-panel" id="notesPanel">
+        <button type="button" class="notes-toggle-btn" id="btnToggleNotes" aria-expanded="false">
+          <span class="notes-toggle-left">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 20h9"></path>
+              <path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"></path>
+            </svg>
+            <span>Minhas Anotações &amp; Raciocínio</span>
+            <span class="notes-badge" id="notesSavedBadge" hidden>Salvo</span>
+          </span>
+          <svg class="notes-chevron" id="notesChevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="m6 9 6 6 6-6"></path>
+          </svg>
+        </button>
+        <div class="notes-body" id="notesBody" hidden>
+          <textarea id="qNotesInput" class="notes-textarea" placeholder="Escreva aqui seu raciocínio antes de responder ou o motivo do erro para revisar depois..."></textarea>
+          <div class="notes-footer">
+            <span class="notes-hint" id="notesStatusText">Salvo automaticamente no navegador</span>
+            <button type="button" class="text-btn" id="btnClearNote">Limpar nota</button>
+          </div>
+        </div>
+      </section>
+    </article>
+
+    <!-- ESTADO VAZIO (QUANDO FILTRO NÃO RETORNA QUESTÕES) -->
+    <section class="empty-state" id="emptyState" hidden>
+      <div class="empty-icon">
+        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+      </div>
+      <h2>Nenhuma questão encontrada</h2>
+      <p>Não há questões correspondentes à combinação atual de filtros.</p>
+      <button type="button" class="btn-secondary" id="btnClearFilters">Limpar Filtros</button>
+    </section>
+
+  </main>
+
+  <!-- BARRA INFERIOR DE NAVEGAÇÃO (MOBILE THUMB ZONE) -->
+  <nav class="bottom-nav" aria-label="Navegação entre questões">
+    <div class="bottom-nav-inner">
+      <button type="button" class="nav-btn" id="btnPrev">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="m15 18-6-6 6-6"></path>
+        </svg>
+        <span>Anterior</span>
+      </button>
+
+      <button type="button" class="nav-map-trigger" id="btnBottomMap">
+        <span id="navPositionLabel">1 / 20</span>
+      </button>
+
+      <button type="button" class="nav-btn nav-btn-next" id="btnNext">
+        <span>Próxima</span>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="m9 18 6-6-6-6"></path>
+        </svg>
+      </button>
+    </div>
+  </nav>
+
+  <!-- DRAWER: MAPA DE QUESTÕES -->
+  <div class="modal-backdrop" id="drawerBackdrop" hidden>
+    <aside class="drawer-panel" role="dialog" aria-label="Mapa de Questões">
+      <div class="modal-header">
+        <h3>MAPA DO CADERNO</h3>
+        <button type="button" class="icon-btn" id="btnCloseDrawer" aria-label="Fechar">✕</button>
+      </div>
+      <div class="drawer-legend">
+        <span class="legend-item"><i class="dot dot-current"></i> Atual</span>
+        <span class="legend-item"><i class="dot dot-hit"></i> Acerto</span>
+        <span class="legend-item"><i class="dot dot-miss"></i> Erro</span>
+        <span class="legend-item"><i class="dot dot-pending"></i> Pendente</span>
+        <span class="legend-item"><i class="dot dot-note"></i> Com Nota</span>
+      </div>
+      <div class="question-grid" id="questionGrid"></div>
+    </aside>
+  </div>
+
+  <!-- MODAL: IMPORTAR / EXPORTAR JSON -->
+  <div class="modal-backdrop" id="importModalBackdrop" hidden>
+    <div class="modal-panel" role="dialog" aria-label="Gerenciar Banco de Questões">
+      <div class="modal-header">
+        <h3>ALIMENTAR BANCO DE QUESTÕES (SEM API)</h3>
+        <button type="button" class="icon-btn" id="btnCloseImport" aria-label="Fechar">✕</button>
+      </div>
+      <div class="modal-body">
+        <p class="modal-desc">
+          Cole abaixo um array ou objeto JSON com novas questões geradas no chat, ou exporte o banco atual. As questões importadas ficam salvas no seu navegador.
+        </p>
+        <textarea id="jsonInputArea" class="json-textarea" placeholder='[{"id": 99, "disciplina": "Legislação do SUS", "assunto": "Lei 8.080/90", "origem": "ia", "banca": "Inédita (Padrão FGV)", "enunciado": "...", "alternativas": ["A", "B", "C", "D", "E"], "gabarito": 0, "comentario": "..."}]'></textarea>
+        <div class="import-feedback" id="importFeedback" hidden></div>
+        <div class="modal-actions">
+          <button type="button" class="btn-secondary" id="btnExportJson">Copiar Banco Atual (JSON)</button>
+          <button type="button" class="btn-secondary" id="btnClearCustomQuestions">Restaurar Padrão</button>
+          <button type="button" class="btn-primary" id="btnConfirmImport">Importar Questões</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ÁREA EXCLUSIVA DE IMPRESSÃO (SIMULADO A4) -->
+  <section id="printSimuladoArea" class="print-only" aria-hidden="true"></section>
+
+  <script src="app.js"></script>
+</body>
+</html>
