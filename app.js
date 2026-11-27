@@ -464,6 +464,7 @@ const STORAGE_KEYS = {
 const LETTERS = ["A", "B", "C", "D", "E"];
 
 const state = {
+  view: "home",     // 'home' | 'quiz'
   allQuestions: [],
   filteredQuestions: [],
   currentIndex: 0,
@@ -473,6 +474,7 @@ const state = {
   notes: {},        // { [id]: string }
   filters: {
     disciplina: "todas",
+    banca: "todas",
     assunto: "todos",
     origem: "todas",
     status: "todos"
@@ -485,11 +487,32 @@ const state = {
 
 const el = {
   html: document.documentElement,
+  // Navigation & Views
+  homeScreen: document.getElementById("homeScreen"),
+  quizScreen: document.getElementById("quizScreen"),
+  quizFiltersBar: document.getElementById("quizFiltersBar"),
+  progressTrack: document.getElementById("progressTrack"),
+  bottomNav: document.getElementById("bottomNav"),
+  btnBackHome: document.getElementById("btnBackHome"),
+  btnBrandHome: document.getElementById("btnBrandHome"),
+  // Home Screen Elements
+  homeStatTotalBank: document.getElementById("homeStatTotalBank"),
+  homeStatAnswered: document.getElementById("homeStatAnswered"),
+  homeStatAccuracy: document.getElementById("homeStatAccuracy"),
+  homeStatNotes: document.getElementById("homeStatNotes"),
+  homeDisciplinaChips: document.getElementById("homeDisciplinaChips"),
+  homeOrigemGroup: document.getElementById("homeOrigemGroup"),
+  homeBancaChips: document.getElementById("homeBancaChips"),
+  homeAssuntoSelect: document.getElementById("homeAssuntoSelect"),
+  homeStatusSelect: document.getElementById("homeStatusSelect"),
+  btnStartQuiz: document.getElementById("btnStartQuiz"),
+  // Topbar Stats & Quiz Filters
   statHits: document.getElementById("statHits"),
   statTotalAnswered: document.getElementById("statTotalAnswered"),
   statPct: document.getElementById("statPct"),
   progressBar: document.getElementById("progressBar"),
   filterDisciplina: document.getElementById("filterDisciplina"),
+  filterBanca: document.getElementById("filterBanca"),
   filterAssunto: document.getElementById("filterAssunto"),
   filterOrigem: document.getElementById("filterOrigem"),
   filterStatus: document.getElementById("filterStatus"),
@@ -544,16 +567,57 @@ const el = {
 };
 
 /* ==========================================================================
-   INICIALIZAÇÃO
+   INICIALIZAÇÃO & TRANSIÇÃO DE TELAS (HOME <-> QUIZ)
    ========================================================================== */
 
 function init() {
   loadTheme();
   loadPersistedData();
-  populateDisciplinaFilter();
-  populateAssuntoFilter();
+  refreshAllFilterControls();
   applyFilters();
+  showHomeScreen();
   bindEvents();
+}
+
+function showHomeScreen() {
+  state.view = "home";
+  el.homeScreen.hidden = false;
+  el.quizScreen.hidden = true;
+  el.quizFiltersBar.hidden = true;
+  el.progressTrack.hidden = true;
+  el.bottomNav.hidden = true;
+  el.btnOpenDrawer.hidden = true;
+  el.btnBackHome.hidden = true;
+  renderHomeChipsAndSummary();
+  updateGlobalStats();
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+function startQuizScreen() {
+  if (state.filteredQuestions.length === 0) return;
+  state.view = "quiz";
+  el.homeScreen.hidden = true;
+  el.quizScreen.hidden = false;
+  el.quizFiltersBar.hidden = false;
+  el.progressTrack.hidden = false;
+  el.bottomNav.hidden = false;
+  el.btnOpenDrawer.hidden = false;
+  el.btnBackHome.hidden = false;
+  renderCurrentQuestion();
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+function extractBancaName(bancaStr) {
+  if (!bancaStr) return "Outras";
+  const upper = bancaStr.toUpperCase();
+  if (upper.includes("FGV")) return "FGV";
+  if (upper.includes("IBFC")) return "IBFC";
+  if (upper.includes("USP")) return "USP";
+  if (upper.includes("CEBRASPE") || upper.includes("CESPE")) return "CEBRASPE";
+  if (upper.includes("FCC")) return "FCC";
+  if (upper.includes("VUNESP")) return "VUNESP";
+  if (upper.includes("AOCP")) return "AOCP";
+  return bancaStr.trim();
 }
 
 function loadTheme() {
@@ -585,18 +649,38 @@ function saveState(key, data) {
 }
 
 /* ==========================================================================
-   FILTROS
+   FILTROS & CONFIGURADOR DO MENU INICIAL
    ========================================================================== */
+
+function refreshAllFilterControls() {
+  populateDisciplinaFilter();
+  populateBancaFilter();
+  populateAssuntoFilter();
+  renderHomeChipsAndSummary();
+}
 
 function populateDisciplinaFilter() {
   const disciplinas = [...new Set(state.allQuestions.map(q => q.disciplina))];
-  el.filterDisciplina.innerHTML = `<option value="todas">Todas as Disciplinas</option>`;
+  el.filterDisciplina.innerHTML = `<option value="todas">Todas as Matérias</option>`;
   disciplinas.forEach(d => {
     const opt = document.createElement("option");
     opt.value = d;
     opt.textContent = d;
     el.filterDisciplina.appendChild(opt);
   });
+  el.filterDisciplina.value = state.filters.disciplina;
+}
+
+function populateBancaFilter() {
+  const bancas = [...new Set(state.allQuestions.map(q => extractBancaName(q.banca)))];
+  el.filterBanca.innerHTML = `<option value="todas">Todas as Bancas</option>`;
+  bancas.forEach(b => {
+    const opt = document.createElement("option");
+    opt.value = b;
+    opt.textContent = `Banca: ${b}`;
+    el.filterBanca.appendChild(opt);
+  });
+  el.filterBanca.value = state.filters.banca;
 }
 
 function populateAssuntoFilter() {
@@ -606,20 +690,114 @@ function populateAssuntoFilter() {
     : state.allQuestions.filter(q => q.disciplina === disc);
 
   const assuntos = [...new Set(source.map(q => q.assunto))];
-  el.filterAssunto.innerHTML = `<option value="todos">Todos os Assuntos</option>`;
-  assuntos.forEach(a => {
-    const opt = document.createElement("option");
-    opt.value = a;
-    opt.textContent = a;
-    el.filterAssunto.appendChild(opt);
+  const fillSelect = sel => {
+    sel.innerHTML = `<option value="todos">Todos os Assuntos</option>`;
+    assuntos.forEach(a => {
+      const opt = document.createElement("option");
+      opt.value = a;
+      opt.textContent = a;
+      sel.appendChild(opt);
+    });
+    sel.value = state.filters.assunto;
+  };
+  fillSelect(el.filterAssunto);
+  fillSelect(el.homeAssuntoSelect);
+}
+
+function renderHomeChipsAndSummary() {
+  // 1. Chips de Matéria
+  const disciplinas = [...new Set(state.allQuestions.map(q => q.disciplina))];
+  el.homeDisciplinaChips.innerHTML = "";
+
+  const makeChip = (label, count, isActive, onClick) => {
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "chip-btn" + (isActive ? " active" : "");
+    btn.innerHTML = `<span>${escapeHtml(label)}</span><span class="chip-count">${count}</span>`;
+    btn.addEventListener("click", onClick);
+    return btn;
+  };
+
+  el.homeDisciplinaChips.appendChild(
+    makeChip("Todas as Matérias", state.allQuestions.length, state.filters.disciplina === "todas", () => {
+      setFilter("disciplina", "todas");
+    })
+  );
+
+  disciplinas.forEach(d => {
+    const count = state.allQuestions.filter(q => q.disciplina === d).length;
+    el.homeDisciplinaChips.appendChild(
+      makeChip(d, count, state.filters.disciplina === d, () => {
+        setFilter("disciplina", d);
+      })
+    );
   });
+
+  // 2. Modalidade (Origem) no Menu Inicial
+  el.homeOrigemGroup.querySelectorAll(".modality-btn").forEach(btn => {
+    btn.classList.toggle("active", btn.dataset.origem === state.filters.origem);
+  });
+
+  // 3. Chips de Banca
+  const bancas = [...new Set(state.allQuestions.map(q => extractBancaName(q.banca)))];
+  el.homeBancaChips.innerHTML = "";
+
+  el.homeBancaChips.appendChild(
+    makeChip("Todas as Bancas", state.allQuestions.length, state.filters.banca === "todas", () => {
+      setFilter("banca", "todas");
+    })
+  );
+
+  bancas.forEach(b => {
+    const count = state.allQuestions.filter(q => extractBancaName(q.banca) === b).length;
+    el.homeBancaChips.appendChild(
+      makeChip(b, count, state.filters.banca === b, () => {
+        setFilter("banca", b);
+      })
+    );
+  });
+
+  // 4. Sincronizar selects
+  el.homeAssuntoSelect.value = state.filters.assunto;
+  el.homeStatusSelect.value = state.filters.status;
+  el.filterDisciplina.value = state.filters.disciplina;
+  el.filterBanca.value = state.filters.banca;
+  el.filterAssunto.value = state.filters.assunto;
+  el.filterStatus.value = state.filters.status;
+  el.filterOrigem.querySelectorAll(".seg-btn").forEach(b => {
+    b.classList.toggle("active", b.dataset.origem === state.filters.origem);
+  });
+
+  updateStartButtonLabel();
+}
+
+function setFilter(key, val) {
+  state.filters[key] = val;
+  if (key === "disciplina") {
+    state.filters.assunto = "todos";
+    populateAssuntoFilter();
+  }
+  applyFilters();
+  renderHomeChipsAndSummary();
+}
+
+function updateStartButtonLabel() {
+  const count = state.filteredQuestions.length;
+  if (count === 0) {
+    el.btnStartQuiz.disabled = true;
+    el.btnStartQuiz.textContent = "NENHUMA QUESTÃO NESTE FILTRO";
+  } else {
+    el.btnStartQuiz.disabled = false;
+    el.btnStartQuiz.textContent = `INICIAR CADERNO (${count} ${count === 1 ? "QUESTÃO" : "QUESTÕES"})`;
+  }
 }
 
 function applyFilters() {
-  const { disciplina, assunto, origem, status } = state.filters;
+  const { disciplina, banca, assunto, origem, status } = state.filters;
 
   state.filteredQuestions = state.allQuestions.filter(q => {
     if (disciplina !== "todas" && q.disciplina !== disciplina) return false;
+    if (banca !== "todas" && extractBancaName(q.banca) !== banca) return false;
     if (assunto !== "todos" && q.assunto !== assunto) return false;
     if (origem !== "todas" && q.origem !== origem) return false;
 
@@ -635,6 +813,7 @@ function applyFilters() {
 
   state.currentIndex = 0;
   state.selectedOption = null;
+  updateStartButtonLabel();
   renderCurrentQuestion();
   updateGlobalStats();
 }
@@ -804,10 +983,16 @@ function updateGlobalStats() {
   const total = entries.length;
   const hits = entries.filter(a => a.isCorrect).length;
   const pct = total > 0 ? Math.round((hits / total) * 100) : 0;
+  const notesCount = Object.values(state.notes).filter(n => n && n.trim().length > 0).length;
 
   el.statHits.textContent = hits;
   el.statTotalAnswered.textContent = total;
   el.statPct.textContent = `${pct}%`;
+
+  el.homeStatTotalBank.textContent = state.allQuestions.length;
+  el.homeStatAnswered.textContent = total;
+  el.homeStatAccuracy.textContent = `${pct}%`;
+  el.homeStatNotes.textContent = notesCount;
 }
 
 /* ==========================================================================
@@ -832,6 +1017,7 @@ function handleNoteInput() {
     el.notesSavedBadge.hidden = true;
   }
   saveState(STORAGE_KEYS.NOTES, state.notes);
+  updateGlobalStats();
 }
 
 /* ==========================================================================
@@ -886,8 +1072,7 @@ function handleImportJson() {
     saveState(STORAGE_KEYS.CUSTOM_QUESTIONS, merged);
     state.allQuestions = [...DEFAULT_QUESTIONS, ...merged];
 
-    populateDisciplinaFilter();
-    populateAssuntoFilter();
+    refreshAllFilterControls();
     applyFilters();
 
     el.jsonInputArea.value = "";
@@ -912,8 +1097,8 @@ function printSimulado() {
 
   let html = `
     <div class="print-header">
-      <h1>Simulado de Concurso Público — ${escapeHtml(state.filters.disciplina === "todas" ? "Todas as Disciplinas" : state.filters.disciplina)}</h1>
-      <p>Total de Questões: ${state.filteredQuestions.length} | Gerado via Q·CONCURSOS</p>
+      <h1>Simulado de Concurso Público — ${escapeHtml(state.filters.disciplina === "todas" ? "Todas as Matérias" : state.filters.disciplina)}</h1>
+      <p>Total de Questões: ${state.filteredQuestions.length} | Gerado via D - Concursos</p>
     </div>
   `;
 
@@ -949,40 +1134,34 @@ function printSimulado() {
 function bindEvents() {
   el.btnThemeToggle.addEventListener("click", toggleTheme);
 
-  el.filterDisciplina.addEventListener("change", e => {
-    state.filters.disciplina = e.target.value;
-    state.filters.assunto = "todos";
-    populateAssuntoFilter();
-    applyFilters();
+  // Navegação Home <-> Quiz
+  el.btnStartQuiz.addEventListener("click", startQuizScreen);
+  el.btnBackHome.addEventListener("click", showHomeScreen);
+  el.btnBrandHome.addEventListener("click", showHomeScreen);
+
+  // Controles do Menu Inicial (Home)
+  el.homeOrigemGroup.querySelectorAll(".modality-btn").forEach(btn => {
+    btn.addEventListener("click", () => setFilter("origem", btn.dataset.origem));
   });
 
-  el.filterAssunto.addEventListener("change", e => {
-    state.filters.assunto = e.target.value;
-    applyFilters();
-  });
+  el.homeAssuntoSelect.addEventListener("change", e => setFilter("assunto", e.target.value));
+  el.homeStatusSelect.addEventListener("change", e => setFilter("status", e.target.value));
 
-  el.filterStatus.addEventListener("change", e => {
-    state.filters.status = e.target.value;
-    applyFilters();
-  });
+  // Controles da Barra Superior (Quiz)
+  el.filterDisciplina.addEventListener("change", e => setFilter("disciplina", e.target.value));
+  el.filterBanca.addEventListener("change", e => setFilter("banca", e.target.value));
+  el.filterAssunto.addEventListener("change", e => setFilter("assunto", e.target.value));
+  el.filterStatus.addEventListener("change", e => setFilter("status", e.target.value));
 
   el.filterOrigem.querySelectorAll(".seg-btn").forEach(btn => {
-    btn.addEventListener("click", () => {
-      el.filterOrigem.querySelectorAll(".seg-btn").forEach(b => b.classList.remove("active"));
-      btn.classList.add("active");
-      state.filters.origem = btn.dataset.origem;
-      applyFilters();
-    });
+    btn.addEventListener("click", () => setFilter("origem", btn.dataset.origem));
   });
 
   el.btnClearFilters.addEventListener("click", () => {
-    state.filters = { disciplina: "todas", assunto: "todos", origem: "todas", status: "todos" };
-    el.filterDisciplina.value = "todas";
+    state.filters = { disciplina: "todas", banca: "todas", assunto: "todos", origem: "todas", status: "todos" };
     populateAssuntoFilter();
-    el.filterAssunto.value = "todos";
-    el.filterStatus.value = "todos";
-    el.filterOrigem.querySelectorAll(".seg-btn").forEach(b => b.classList.toggle("active", b.dataset.origem === "todas"));
     applyFilters();
+    renderHomeChipsAndSummary();
   });
 
   el.btnResponder.addEventListener("click", submitAnswer);
@@ -1055,8 +1234,7 @@ function bindEvents() {
   el.btnClearCustomQuestions.addEventListener("click", () => {
     localStorage.removeItem(STORAGE_KEYS.CUSTOM_QUESTIONS);
     state.allQuestions = [...DEFAULT_QUESTIONS];
-    populateDisciplinaFilter();
-    populateAssuntoFilter();
+    refreshAllFilterControls();
     applyFilters();
     showImportFeedback("Questões customizadas removidas. Banco padrão restaurado.", true);
   });

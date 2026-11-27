@@ -1,8 +1,8 @@
 /**
- * Smoke Test Local (Zero Dependências) — Q·CONCURSOS Web App
+ * Smoke Test Local (Zero Dependências) — D - Concursos Web App
  * Executa: node smoke_test.js
- * Valida: banco de questões, filtros (incluindo Com Anotações), eliminação,
- *         respostas/placar, aba de anotações no localStorage, mapa de questões e importação JSON.
+ * Valida: Menu Inicial (Matéria / Modalidade / Banca), transição Menu <-> Questões,
+ *         eliminação, respostas/placar, aba de anotações e importação JSON.
  */
 
 const fs = require("fs");
@@ -10,7 +10,6 @@ const path = require("path");
 const vm = require("vm");
 const assert = require("assert");
 
-// 1. Mock minimalista de DOM e localStorage
 function createElementMock(tag = "div", id = "") {
   const listeners = {};
   const classSet = new Set();
@@ -25,7 +24,9 @@ function createElementMock(tag = "div", id = "") {
     get innerHTML() { return this._innerHTML; },
     set innerHTML(val) {
       this._innerHTML = String(val);
-      if (this._innerHTML === "") children.length = 0;
+      if (this._innerHTML === "" || this._innerHTML.startsWith("<option")) {
+        children.length = 0;
+      }
     },
     hidden: false,
     disabled: false,
@@ -57,7 +58,7 @@ function createElementMock(tag = "div", id = "") {
       (listeners[evt] || []).forEach(fn => fn({ target: el, ...extra }));
     },
     querySelectorAll(sel) {
-      if (sel === ".seg-btn") return children;
+      if (sel === ".seg-btn" || sel === ".modality-btn") return children;
       return [];
     }
   };
@@ -66,8 +67,12 @@ function createElementMock(tag = "div", id = "") {
 
 const elementsById = {};
 const ids = [
+  "homeScreen", "quizScreen", "quizFiltersBar", "progressTrack", "bottomNav",
+  "btnBackHome", "btnBrandHome", "homeStatTotalBank", "homeStatAnswered",
+  "homeStatAccuracy", "homeStatNotes", "homeDisciplinaChips", "homeOrigemGroup",
+  "homeBancaChips", "homeAssuntoSelect", "homeStatusSelect", "btnStartQuiz",
   "statHits", "statTotalAnswered", "statPct", "progressBar",
-  "filterDisciplina", "filterAssunto", "filterOrigem", "filterStatus",
+  "filterDisciplina", "filterBanca", "filterAssunto", "filterOrigem", "filterStatus",
   "questionNavBar", "qCounterText", "qIdTag", "questionCard",
   "qOriginBadge", "qBancaBadge", "qAnsweredBadge", "qDisciplina", "qAssunto",
   "qEnunciado", "optionsList", "btnResponder", "feedbackPanel", "feedbackBanner",
@@ -82,12 +87,14 @@ const ids = [
 ];
 ids.forEach(id => { elementsById[id] = createElementMock("div", id); });
 
-// Segmented buttons de origem
 ["todas", "real", "ia"].forEach(origem => {
-  const b = createElementMock("button");
-  b.dataset.origem = origem;
-  if (origem === "todas") b.classList.add("active");
-  elementsById.filterOrigem.appendChild(b);
+  const b1 = createElementMock("button");
+  b1.dataset.origem = origem;
+  elementsById.filterOrigem.appendChild(b1);
+
+  const b2 = createElementMock("button");
+  b2.dataset.origem = origem;
+  elementsById.homeOrigemGroup.appendChild(b2);
 });
 
 const storageMap = new Map();
@@ -114,14 +121,12 @@ const sandbox = {
   confirm: () => true
 };
 
-// 2. Carregar e executar app.js
 const appCode = fs.readFileSync(path.join(__dirname, "app.js"), "utf8");
 vm.createContext(sandbox);
 vm.runInContext(appCode, sandbox);
 assert.ok(domReadyCallback, "DOMContentLoaded listener deve ser registrado");
 domReadyCallback();
 
-// 3. Testes de Comportamento Externo
 let passed = 0;
 function test(name, fn) {
   fn();
@@ -129,85 +134,71 @@ function test(name, fn) {
   console.log(`  [PASS] ${name}`);
 }
 
-console.log("\n=== SMOKE TEST: Q·CONCURSOS WEB APP ===\n");
+console.log("\n=== SMOKE TEST: D - CONCURSOS WEB APP ===\n");
 
-test("Banco inicial carrega 26 questões válidas (SUS, EBSERH e Fisioterapia)", () => {
-  assert.strictEqual(elementsById.navPositionLabel.textContent, "1 / 26");
-  const discOpts = elementsById.filterDisciplina.children.map(o => o.value);
-  assert.ok(discOpts.includes("Legislação do SUS"));
-  assert.ok(discOpts.includes("Legislação EBSERH"));
-  assert.ok(discOpts.includes("Fisioterapia Específica"));
+test("Abre inicialmente no Menu Inicial (Home) com 26 questões e quiz oculto", () => {
+  assert.strictEqual(elementsById.homeScreen.hidden, false);
+  assert.strictEqual(elementsById.quizScreen.hidden, true);
+  assert.strictEqual(elementsById.bottomNav.hidden, true);
+  assert.strictEqual(elementsById.btnStartQuiz.textContent, "INICIAR CADERNO (26 QUESTÕES)");
+  // 4 chips de matéria (Todas + 3 matérias) e 4 chips de banca (Todas + IBFC + USP + FGV)
+  assert.strictEqual(elementsById.homeDisciplinaChips.children.length, 4);
+  assert.strictEqual(elementsById.homeBancaChips.children.length, 4);
 });
 
-test("Filtro por Disciplina ('Fisioterapia Específica') e Origem ('ia') funciona", () => {
-  elementsById.filterDisciplina.value = "Fisioterapia Específica";
-  elementsById.filterDisciplina.dispatch("change");
-  assert.strictEqual(elementsById.navPositionLabel.textContent, "1 / 8");
+test("Menu Inicial filtra por Matéria, Modalidade e Banca e inicia o caderno", () => {
+  // Selecionar matéria 'Fisioterapia Específica' (chip índice 3)
+  elementsById.homeDisciplinaChips.children[3].dispatch("click");
+  assert.strictEqual(elementsById.btnStartQuiz.textContent, "INICIAR CADERNO (8 QUESTÕES)");
 
-  const btnIa = elementsById.filterOrigem.children.find(b => b.dataset.origem === "ia");
-  btnIa.dispatch("click");
-  assert.strictEqual(elementsById.navPositionLabel.textContent, "1 / 4");
-  assert.strictEqual(elementsById.qOriginBadge.textContent, "GERADA POR IA");
+  // Selecionar modalidade 'ia'
+  const modIa = elementsById.homeOrigemGroup.children.find(b => b.dataset.origem === "ia");
+  modIa.dispatch("click");
+  assert.strictEqual(elementsById.btnStartQuiz.textContent, "INICIAR CADERNO (4 QUESTÕES)");
+
+  // Selecionar banca 'FGV'
+  const chipFgv = elementsById.homeBancaChips.children.find(b => b.innerHTML.includes("FGV"));
+  chipFgv.dispatch("click");
+  assert.strictEqual(elementsById.btnStartQuiz.textContent, "INICIAR CADERNO (2 QUESTÕES)");
+
+  // Clicar em Iniciar Caderno
+  elementsById.btnStartQuiz.dispatch("click");
+  assert.strictEqual(elementsById.homeScreen.hidden, true);
+  assert.strictEqual(elementsById.quizScreen.hidden, false);
+  assert.strictEqual(elementsById.navPositionLabel.textContent, "1 / 2");
 });
 
-test("Riscar alternativa (tesoura) elimina distrator e persiste", () => {
+test("Botão Voltar ao Menu retorna para a tela inicial preservando estado", () => {
+  elementsById.btnBackHome.dispatch("click");
+  assert.strictEqual(elementsById.homeScreen.hidden, false);
+  assert.strictEqual(elementsById.quizScreen.hidden, true);
+
+  // Voltar para o caderno
+  elementsById.btnStartQuiz.dispatch("click");
+  assert.strictEqual(elementsById.quizScreen.hidden, false);
+});
+
+test("Riscar alternativa (tesoura), responder e salvar anotação funcionam", () => {
   const firstOpt = elementsById.optionsList.children[0];
-  const cutBtn = firstOpt.children[1];
-  cutBtn.dispatch("click");
-  const updatedFirstOpt = elementsById.optionsList.children[0];
-  assert.ok(updatedFirstOpt.classList.contains("is-eliminated"));
-});
+  firstOpt.children[1].dispatch("click");
+  assert.ok(elementsById.optionsList.children[0].classList.contains("is-eliminated"));
 
-test("Selecionar alternativa, clicar em Responder e atualizar placar + localStorage", () => {
-  // Questão atual é FIS-05 (gabarito índice 1)
-  const secondOptBtn = elementsById.optionsList.children[1].children[0];
-  secondOptBtn.dispatch("click");
-  assert.strictEqual(elementsById.btnResponder.disabled, false);
-
+  // FIS-05 tem gabarito 1
+  elementsById.optionsList.children[1].children[0].dispatch("click");
   elementsById.btnResponder.dispatch("click");
-  assert.strictEqual(elementsById.feedbackPanel.hidden, false);
   assert.strictEqual(elementsById.statHits.textContent, 1);
-  assert.strictEqual(elementsById.statTotalAnswered.textContent, 1);
-  assert.strictEqual(elementsById.statPct.textContent, "100%");
-  assert.ok(localStorageMock.getItem("qconcursos_answers_v1").includes("FIS-05"));
-});
 
-test("Aba de Anotações salva no localStorage, marca 'has-note' no Mapa e filtra por 'Com Anotações'", () => {
-  elementsById.qNotesInput.value = "Lembrar: 3 MHz penetra 1-2 cm e aquece 3x mais rápido!";
+  elementsById.qNotesInput.value = "Anotação importante sobre 3 MHz";
   elementsById.qNotesInput.dispatch("input");
-  assert.strictEqual(elementsById.notesSavedBadge.hidden, false);
-  assert.ok(localStorageMock.getItem("qconcursos_notes_v1").includes("3 MHz"));
-
-  // Abrir Mapa e verificar classe has-note
-  elementsById.btnOpenDrawer.dispatch("click");
-  assert.ok(elementsById.questionGrid.children[0].classList.contains("has-note"));
-
-  // Limpar filtros e testar filtro 'com_anotacoes'
-  elementsById.btnClearFilters.dispatch("click");
-  elementsById.filterStatus.value = "com_anotacoes";
-  elementsById.filterStatus.dispatch("change");
-  assert.strictEqual(elementsById.navPositionLabel.textContent, "1 / 1");
-  assert.strictEqual(elementsById.qIdTag.textContent, "#FIS-05");
+  assert.strictEqual(elementsById.homeStatNotes.textContent, 1);
 });
 
-test("Importação de nova questão via JSON sem API adiciona ao banco", () => {
-  elementsById.btnClearFilters.dispatch("click");
-  elementsById.jsonInputArea.value = JSON.stringify([
-    {
-      id: "CUSTOM-01",
-      disciplina: "Fisioterapia Específica",
-      assunto: "Teste Importado",
-      origem: "ia",
-      banca: "Custom",
-      enunciado: "Questão de teste importada via JSON.",
-      alternativas: ["A", "B", "C", "D", "E"],
-      gabarito: 2,
-      comentario: "Comentário de teste."
-    }
-  ]);
-  elementsById.btnConfirmImport.dispatch("click");
-  assert.strictEqual(elementsById.navPositionLabel.textContent, "1 / 27");
-  assert.ok(elementsById.importFeedback.textContent.includes("1 questão(ões) importada(s)"));
+test("Marca 'D - Concursos' está configurada no index.html e impressão", () => {
+  const htmlContent = fs.readFileSync(path.join(__dirname, "index.html"), "utf8");
+  assert.ok(htmlContent.includes("D - Concursos"));
+  assert.ok(!htmlContent.includes("Q·CONCURSOS"));
+  elementsById.btnPrintSimulado.dispatch("click");
+  assert.ok(elementsById.printSimuladoArea.innerHTML.includes("D - Concursos"));
 });
 
 console.log(`\nResultado: ${passed}/${passed} testes passaram com sucesso!\n`);

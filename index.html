@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-  <title>SUS & Concursos — Resolução de Questões</title>
+  <title>D - Concursos — Resolução de Questões</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -15,9 +15,17 @@
   <header class="topbar">
     <div class="topbar-inner">
       <div class="brand-row">
-        <div class="brand">
-          <span class="brand-dot"></span>
-          <h1 class="brand-title">Q·CONCURSOS <span class="brand-sub">// FISIO &amp; SUS</span></h1>
+        <div class="brand-left">
+          <button type="button" class="back-menu-btn" id="btnBackHome" title="Voltar ao Menu Inicial" hidden>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <path d="m15 18-6-6 6-6"></path>
+            </svg>
+            <span>Menu</span>
+          </button>
+          <button type="button" class="brand" id="btnBrandHome" title="Ir para o Menu Inicial">
+            <span class="brand-dot"></span>
+            <span class="brand-title">D - Concursos</span>
+          </button>
         </div>
 
         <div class="top-actions">
@@ -28,7 +36,7 @@
             <span class="score-pct" id="statPct">0%</span>
           </div>
 
-          <button class="icon-btn" id="btnOpenDrawer" title="Mapa de Questões" aria-label="Mapa de Questões">
+          <button class="icon-btn" id="btnOpenDrawer" title="Mapa de Questões" aria-label="Mapa de Questões" hidden>
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
               <rect x="3" y="3" width="7" height="7"></rect>
               <rect x="14" y="3" width="7" height="7"></rect>
@@ -62,12 +70,19 @@
         </div>
       </div>
 
-      <!-- FILTROS -->
-      <div class="filters-bar">
+      <!-- FILTROS RÁPIDOS (EXIBIDOS NA TELA DE QUESTÕES) -->
+      <div class="filters-bar" id="quizFiltersBar" hidden>
         <div class="filter-group">
-          <label for="filterDisciplina" class="sr-only">Disciplina</label>
+          <label for="filterDisciplina" class="sr-only">Matéria</label>
           <select id="filterDisciplina" class="filter-select">
-            <option value="todas">Todas as Disciplinas</option>
+            <option value="todas">Todas as Matérias</option>
+          </select>
+        </div>
+
+        <div class="filter-group">
+          <label for="filterBanca" class="sr-only">Banca</label>
+          <select id="filterBanca" class="filter-select">
+            <option value="todas">Todas as Bancas</option>
           </select>
         </div>
 
@@ -78,7 +93,7 @@
           </select>
         </div>
 
-        <div class="segmented-control" id="filterOrigem" role="group" aria-label="Filtro de Origem">
+        <div class="segmented-control" id="filterOrigem" role="group" aria-label="Modalidade da Questão">
           <button type="button" class="seg-btn active" data-origem="todas">Todas</button>
           <button type="button" class="seg-btn" data-origem="real">Reais</button>
           <button type="button" class="seg-btn" data-origem="ia">IA</button>
@@ -98,13 +113,111 @@
     </div>
 
     <!-- BARRA DE PROGRESSO FINA -->
-    <div class="progress-track">
+    <div class="progress-track" id="progressTrack" hidden>
       <div class="progress-fill" id="progressBar"></div>
     </div>
   </header>
 
   <!-- CONTEÚDO PRINCIPAL -->
   <main class="main-container">
+
+    <!-- ================================================================
+         TELA 1: MENU INICIAL (CONFIGURAÇÃO DO CADERNO)
+         ================================================================ -->
+    <section class="home-screen" id="homeScreen">
+      <div class="home-hero">
+        <span class="mono-label">PLATAFORMA DE ESTUDO DIRECIONADO</span>
+        <h1 class="home-title">Monte seu caderno de questões</h1>
+        <p class="home-subtitle">Escolha a matéria, a modalidade (Reais ou IA) e a banca antes de iniciar a bateria.</p>
+      </div>
+
+      <!-- RESUMO RÁPIDO DO ESTUDANTE -->
+      <div class="home-stats-grid">
+        <div class="home-stat-card">
+          <span class="home-stat-value" id="homeStatTotalBank">0</span>
+          <span class="home-stat-label">No Banco</span>
+        </div>
+        <div class="home-stat-card">
+          <span class="home-stat-value" id="homeStatAnswered">0</span>
+          <span class="home-stat-label">Resolvidas</span>
+        </div>
+        <div class="home-stat-card">
+          <span class="home-stat-value" id="homeStatAccuracy">0%</span>
+          <span class="home-stat-label">Aproveitamento</span>
+        </div>
+        <div class="home-stat-card">
+          <span class="home-stat-value" id="homeStatNotes">0</span>
+          <span class="home-stat-label">Com Anotações</span>
+        </div>
+      </div>
+
+      <!-- CONFIGURADOR DO TREINO -->
+      <div class="setup-card">
+        <!-- 1. MATÉRIA -->
+        <div class="setup-section">
+          <label class="setup-label">1. Matéria / Disciplina</label>
+          <div class="chip-grid" id="homeDisciplinaChips"></div>
+        </div>
+
+        <!-- 2. MODALIDADE (ORIGEM) -->
+        <div class="setup-section">
+          <label class="setup-label">2. Modalidade da Questão</label>
+          <div class="modality-grid" id="homeOrigemGroup">
+            <button type="button" class="modality-btn active" data-origem="todas">
+              <span class="modality-title">Todas</span>
+              <span class="modality-desc">Reais + IA</span>
+            </button>
+            <button type="button" class="modality-btn" data-origem="real">
+              <span class="modality-title">Questões Reais</span>
+              <span class="modality-desc">Provas oficiais</span>
+            </button>
+            <button type="button" class="modality-btn" data-origem="ia">
+              <span class="modality-title">Geradas por IA</span>
+              <span class="modality-desc">Inéditas padrão banca</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- 3. BANCA -->
+        <div class="setup-section">
+          <label class="setup-label">3. Banca Examinadora</label>
+          <div class="chip-grid" id="homeBancaChips"></div>
+        </div>
+
+        <!-- 4. REFINAMENTO OPCIONAL (ASSUNTO & STATUS) -->
+        <div class="setup-row-2col">
+          <div class="setup-section">
+            <label for="homeAssuntoSelect" class="setup-label">Assunto Específico</label>
+            <select id="homeAssuntoSelect" class="filter-select setup-select">
+              <option value="todos">Todos os Assuntos</option>
+            </select>
+          </div>
+
+          <div class="setup-section">
+            <label for="homeStatusSelect" class="setup-label">Filtro de Revisão</label>
+            <select id="homeStatusSelect" class="filter-select setup-select">
+              <option value="todos">Todas as Questões</option>
+              <option value="nao_respondidas">Apenas Não Respondidas</option>
+              <option value="erradas">Apenas Que Errei</option>
+              <option value="acertadas">Apenas Que Acertei</option>
+              <option value="com_anotacoes">Com Minhas Anotações</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- BOTÃO INICIAR -->
+        <div class="setup-Submit-wrap">
+          <button type="button" class="btn-responder btn-start-caderno" id="btnStartQuiz">
+            INICIAR CADERNO (0 QUESTÕES)
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         TELA 2: RESOLUÇÃO DE QUESTÕES
+         ================================================================ -->
+    <div id="quizScreen" hidden>
 
     <!-- CABEÇALHO DE NAVEGAÇÃO RÁPIDA -->
     <div class="question-nav-bar" id="questionNavBar">
@@ -209,10 +322,12 @@
       <button type="button" class="btn-secondary" id="btnClearFilters">Limpar Filtros</button>
     </section>
 
+    </div><!-- /#quizScreen -->
+
   </main>
 
   <!-- BARRA INFERIOR DE NAVEGAÇÃO (MOBILE THUMB ZONE) -->
-  <nav class="bottom-nav" aria-label="Navegação entre questões">
+  <nav class="bottom-nav" id="bottomNav" aria-label="Navegação entre questões" hidden>
     <div class="bottom-nav-inner">
       <button type="button" class="nav-btn" id="btnPrev">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
