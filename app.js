@@ -458,13 +458,31 @@ const STORAGE_KEYS = {
   ELIMINATED: "qconcursos_eliminated_v1",
   NOTES: "qconcursos_notes_v1",
   CUSTOM_QUESTIONS: "qconcursos_custom_questions_v1",
-  THEME: "qconcursos_theme_v1"
+  THEME: "qconcursos_theme_v1",
+  EDITAL: "qconcursos_edital_v1"
 };
 
 const LETTERS = ["A", "B", "C", "D", "E"];
 
+const MS403_WEIGHTS_40 = {
+  "Legislação Federal do SUS": 20,
+  "Língua Portuguesa": 5,
+  "Direito Administrativo": 5,
+  "Direito Constitucional": 5,
+  "Raciocínio Lógico": 5
+};
+
+const MS403_WEIGHTS_20 = {
+  "Legislação Federal do SUS": 10,
+  "Língua Portuguesa": 3,
+  "Direito Administrativo": 3,
+  "Direito Constitucional": 2,
+  "Raciocínio Lógico": 2
+};
+
 const state = {
   view: "home",     // 'home' | 'quiz'
+  activeEdital: "ms403", // 'ms403' | 'legado'
   allQuestions: [],
   filteredQuestions: [],
   currentIndex: 0,
@@ -473,6 +491,7 @@ const state = {
   eliminated: {},   // { [id]: number[] }
   notes: {},        // { [id]: string }
   filters: {
+    simulado: "todos",
     disciplina: "todas",
     banca: "todas",
     assunto: "todos",
@@ -563,7 +582,19 @@ const el = {
   btnClearCustomQuestions: document.getElementById("btnClearCustomQuestions"),
   // Print
   btnPrintSimulado: document.getElementById("btnPrintSimulado"),
-  printSimuladoArea: document.getElementById("printSimuladoArea")
+  printSimuladoArea: document.getElementById("printSimuladoArea"),
+  // MS 403 Hub & Sync
+  editalSwitcher: document.getElementById("editalSwitcher"),
+  ms403Hub: document.getElementById("ms403Hub"),
+  simuladosGrid: document.getElementById("simuladosGrid"),
+  btnQuickDaily20: document.getElementById("btnQuickDaily20"),
+  btnQuickExam40: document.getElementById("btnQuickExam40"),
+  btnQuickErrors: document.getElementById("btnQuickErrors"),
+  btnShowAllSimulados: document.getElementById("btnShowAllSimulados"),
+  progressSyncArea: document.getElementById("progressSyncArea"),
+  progressSyncFeedback: document.getElementById("progressSyncFeedback"),
+  btnExportProgress: document.getElementById("btnExportProgress"),
+  btnImportProgress: document.getElementById("btnImportProgress")
 };
 
 /* ==========================================================================
@@ -610,13 +641,14 @@ function startQuizScreen() {
 function extractBancaName(bancaStr) {
   if (!bancaStr) return "Outras";
   const upper = bancaStr.toUpperCase();
+  if (upper.includes("AVALIA")) return "Instituto Avalia";
+  if (upper.includes("AOCP")) return "Instituto AOCP";
   if (upper.includes("FGV")) return "FGV";
   if (upper.includes("IBFC")) return "IBFC";
   if (upper.includes("USP")) return "USP";
   if (upper.includes("CEBRASPE") || upper.includes("CESPE")) return "CEBRASPE";
   if (upper.includes("FCC")) return "FCC";
   if (upper.includes("VUNESP")) return "VUNESP";
-  if (upper.includes("AOCP")) return "AOCP";
   return bancaStr.trim();
 }
 
@@ -632,16 +664,44 @@ function toggleTheme() {
   localStorage.setItem(STORAGE_KEYS.THEME, next);
 }
 
+function getEditalQuestions(edital, customList) {
+  const msBank = Array.isArray(window.BANCO_MS403) ? window.BANCO_MS403 : [];
+  if (edital === "ms403") {
+    const customMs = customList.filter(q => q.edital === "ms403");
+    return [...msBank, ...customMs];
+  }
+  const customLegado = customList.filter(q => q.edital !== "ms403");
+  return [...DEFAULT_QUESTIONS, ...customLegado];
+}
+
 function loadPersistedData() {
   try {
     state.answers = JSON.parse(localStorage.getItem(STORAGE_KEYS.ANSWERS)) || {};
     state.eliminated = JSON.parse(localStorage.getItem(STORAGE_KEYS.ELIMINATED)) || {};
     state.notes = JSON.parse(localStorage.getItem(STORAGE_KEYS.NOTES)) || {};
+    const savedEdital = localStorage.getItem(STORAGE_KEYS.EDITAL);
+    const msBank = Array.isArray(window.BANCO_MS403) ? window.BANCO_MS403 : [];
+    state.activeEdital = savedEdital || (msBank.length > 0 ? "ms403" : "legado");
     const custom = JSON.parse(localStorage.getItem(STORAGE_KEYS.CUSTOM_QUESTIONS)) || [];
-    state.allQuestions = [...DEFAULT_QUESTIONS, ...custom];
+    state.allQuestions = getEditalQuestions(state.activeEdital, custom);
   } catch {
+    state.activeEdital = "legado";
     state.allQuestions = [...DEFAULT_QUESTIONS];
   }
+}
+
+function switchEdital(edital) {
+  state.activeEdital = edital;
+  localStorage.setItem(STORAGE_KEYS.EDITAL, edital);
+  let custom = [];
+  try {
+    custom = JSON.parse(localStorage.getItem(STORAGE_KEYS.CUSTOM_QUESTIONS)) || [];
+  } catch { custom = []; }
+  state.allQuestions = getEditalQuestions(edital, custom);
+  state.filters = { simulado: "todos", disciplina: "todas", banca: "todas", assunto: "todos", origem: "todas", status: "todos" };
+  refreshAllFilterControls();
+  applyFilters();
+  renderHomeChipsAndSummary();
 }
 
 function saveState(key, data) {
@@ -704,7 +764,83 @@ function populateAssuntoFilter() {
   fillSelect(el.homeAssuntoSelect);
 }
 
+function renderSimuladosGrid() {
+  if (!el.simuladosGrid) return;
+  el.simuladosGrid.innerHTML = "";
+  for (let sim = 1; sim <= 7; sim++) {
+    const qs = state.allQuestions.filter(q => q.simulado === sim);
+    const total = qs.length;
+    const answered = qs.filter(q => Boolean(state.answers[q.id])).length;
+    const hits = qs.filter(q => state.answers[q.id]?.isCorrect).length;
+    const acc = answered > 0 ? Math.round((hits / answered) * 100) : 0;
+    const progPct = total > 0 ? Math.round((answered / total) * 100) : 0;
+
+    const card = document.createElement("button");
+    card.type = "button";
+    card.className = "sim-card";
+    card.innerHTML = `
+      <div class="sim-card-top">
+        <span>SIMULADO ${String(sim).padStart(2, "0")}</span>
+        <span class="sim-card-pct">${answered > 0 ? `${acc}%` : `${total}q`}</span>
+      </div>
+      <div class="sim-card-meta">${answered}/${total} resolvidas</div>
+      <div class="sim-progress-track"><div class="sim-progress-fill" style="width:${progPct}%"></div></div>
+    `;
+    card.addEventListener("click", () => startSimulado(sim));
+    el.simuladosGrid.appendChild(card);
+  }
+}
+
+function startSimulado(simNum) {
+  state.filters = { simulado: simNum, disciplina: "todas", banca: "todas", assunto: "todos", origem: "todas", status: "todos" };
+  populateAssuntoFilter();
+  applyFilters();
+  renderHomeChipsAndSummary();
+  startQuizScreen();
+}
+
+function shuffleArray(arr) {
+  const copy = [...arr];
+  for (let i = copy.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [copy[i], copy[j]] = [copy[j], copy[i]];
+  }
+  return copy;
+}
+
+function startProportionalBattery(totalSize) {
+  const weights = totalSize === 40 ? MS403_WEIGHTS_40 : MS403_WEIGHTS_20;
+  const chosen = [];
+
+  Object.entries(weights).forEach(([disc, count]) => {
+    const pool = state.allQuestions.filter(q => q.disciplina === disc);
+    const unanswered = shuffleArray(pool.filter(q => !state.answers[q.id]));
+    const wrong = shuffleArray(pool.filter(q => state.answers[q.id] && !state.answers[q.id].isCorrect));
+    const right = shuffleArray(pool.filter(q => state.answers[q.id]?.isCorrect));
+    const ordered = [...unanswered, ...wrong, ...right];
+    chosen.push(...ordered.slice(0, count));
+  });
+
+  if (chosen.length === 0) return;
+  state.filteredQuestions = chosen;
+  state.currentIndex = 0;
+  state.selectedOption = null;
+  startQuizScreen();
+}
+
 function renderHomeChipsAndSummary() {
+  if (el.editalSwitcher) {
+    el.editalSwitcher.querySelectorAll(".edital-tab").forEach(btn => {
+      btn.classList.toggle("active", btn.dataset.edital === state.activeEdital);
+    });
+  }
+  if (el.ms403Hub) {
+    el.ms403Hub.hidden = state.activeEdital !== "ms403";
+  }
+  if (state.activeEdital === "ms403") {
+    renderSimuladosGrid();
+  }
+
   // 1. Chips de Matéria
   const disciplinas = [...new Set(state.allQuestions.map(q => q.disciplina))];
   el.homeDisciplinaChips.innerHTML = "";
@@ -793,9 +929,10 @@ function updateStartButtonLabel() {
 }
 
 function applyFilters() {
-  const { disciplina, banca, assunto, origem, status } = state.filters;
+  const { simulado, disciplina, banca, assunto, origem, status } = state.filters;
 
   state.filteredQuestions = state.allQuestions.filter(q => {
+    if (simulado !== "todos" && q.simulado !== Number(simulado)) return false;
     if (disciplina !== "todas" && q.disciplina !== disciplina) return false;
     if (banca !== "todas" && extractBancaName(q.banca) !== banca) return false;
     if (assunto !== "todos" && q.assunto !== assunto) return false;
@@ -1158,11 +1295,39 @@ function bindEvents() {
   });
 
   el.btnClearFilters.addEventListener("click", () => {
-    state.filters = { disciplina: "todas", banca: "todas", assunto: "todos", origem: "todas", status: "todos" };
+    state.filters = { simulado: "todos", disciplina: "todas", banca: "todas", assunto: "todos", origem: "todas", status: "todos" };
     populateAssuntoFilter();
     applyFilters();
     renderHomeChipsAndSummary();
   });
+
+  // Edital Switcher & Atalhos MS 403
+  if (el.editalSwitcher) {
+    el.editalSwitcher.querySelectorAll(".edital-tab").forEach(btn => {
+      btn.addEventListener("click", () => switchEdital(btn.dataset.edital));
+    });
+  }
+  if (el.btnQuickDaily20) {
+    el.btnQuickDaily20.addEventListener("click", () => startProportionalBattery(20));
+  }
+  if (el.btnQuickExam40) {
+    el.btnQuickExam40.addEventListener("click", () => startProportionalBattery(40));
+  }
+  if (el.btnQuickErrors) {
+    el.btnQuickErrors.addEventListener("click", () => {
+      state.filters = { simulado: "todos", disciplina: "todas", banca: "todas", assunto: "todos", origem: "todas", status: "erradas" };
+      applyFilters();
+      if (state.filteredQuestions.length > 0) startQuizScreen();
+      else alert("Você ainda não tem questões erradas neste edital! Excelente sinal.");
+    });
+  }
+  if (el.btnShowAllSimulados) {
+    el.btnShowAllSimulados.addEventListener("click", () => {
+      state.filters = { simulado: "todos", disciplina: "todas", banca: "todas", assunto: "todos", origem: "todas", status: "todos" };
+      applyFilters();
+      startQuizScreen();
+    });
+  }
 
   el.btnResponder.addEventListener("click", submitAnswer);
 
@@ -1233,14 +1398,55 @@ function bindEvents() {
   });
   el.btnClearCustomQuestions.addEventListener("click", () => {
     localStorage.removeItem(STORAGE_KEYS.CUSTOM_QUESTIONS);
-    state.allQuestions = [...DEFAULT_QUESTIONS];
+    state.allQuestions = getEditalQuestions(state.activeEdital, []);
     refreshAllFilterControls();
     applyFilters();
     showImportFeedback("Questões customizadas removidas. Banco padrão restaurado.", true);
   });
 
+  // Sincronização de Progresso (PC <-> Celular)
+  if (el.btnExportProgress) {
+    el.btnExportProgress.addEventListener("click", () => {
+      const payload = {
+        answers: state.answers,
+        eliminated: state.eliminated,
+        notes: state.notes
+      };
+      const code = JSON.stringify(payload);
+      el.progressSyncArea.value = code;
+      if (navigator.clipboard) navigator.clipboard.writeText(code).catch(() => {});
+      showSyncFeedback("Progresso copiado! Cole no outro dispositivo e clique em Restaurar.", true);
+    });
+  }
+  if (el.btnImportProgress) {
+    el.btnImportProgress.addEventListener("click", () => {
+      try {
+        const parsed = JSON.parse(el.progressSyncArea.value.trim());
+        state.answers = { ...state.answers, ...(parsed.answers || {}) };
+        state.eliminated = { ...state.eliminated, ...(parsed.eliminated || {}) };
+        state.notes = { ...state.notes, ...(parsed.notes || {}) };
+        saveState(STORAGE_KEYS.ANSWERS, state.answers);
+        saveState(STORAGE_KEYS.ELIMINATED, state.eliminated);
+        saveState(STORAGE_KEYS.NOTES, state.notes);
+        updateGlobalStats();
+        renderHomeChipsAndSummary();
+        renderCurrentQuestion();
+        showSyncFeedback("Progresso mesclado e restaurado com sucesso!", true);
+      } catch (e) {
+        showSyncFeedback("Código inválido: " + e.message, false);
+      }
+    });
+  }
+
   // Print
   el.btnPrintSimulado.addEventListener("click", printSimulado);
+}
+
+function showSyncFeedback(msg, isOk) {
+  if (!el.progressSyncFeedback) return;
+  el.progressSyncFeedback.hidden = false;
+  el.progressSyncFeedback.className = "import-feedback " + (isOk ? "is-ok" : "is-err");
+  el.progressSyncFeedback.textContent = msg;
 }
 
 function escapeHtml(str) {

@@ -1468,3 +1468,195 @@ body {
     margin-bottom: 12px;
   }
 }
+
+/* ==========================================================================
+   PSS MS 2026 — SELETOR DE EDITAL, ATALHOS DIÁRIOS & 7 SIMULADOS
+   ========================================================================== */
+
+.edital-switcher {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.edital-tab {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  padding: 12px 14px;
+  background: var(--bg-surface);
+  border: 1.5px solid var(--border-color);
+  border-radius: 8px;
+  color: var(--text-primary);
+  cursor: pointer;
+  text-align: left;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.edital-tab.active {
+  border-color: var(--accent-primary);
+  background: var(--selected-bg);
+}
+
+.edital-tab-title {
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.edital-tab-sub {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.ms403-hub {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.quick-actions-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.quick-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 3px;
+  padding: 13px 14px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  color: var(--text-primary);
+  cursor: pointer;
+  text-align: left;
+  transition: transform 0.12s ease, border-color 0.15s ease;
+}
+
+.quick-btn:hover {
+  border-color: var(--accent-primary);
+  transform: translateY(-1px);
+}
+
+.quick-btn-primary {
+  background: var(--accent-primary);
+  color: var(--accent-primary-fg);
+  border-color: var(--accent-primary);
+}
+
+.quick-btn-primary .quick-btn-desc {
+  color: var(--accent-primary-fg);
+  opacity: 0.82;
+}
+
+.quick-btn-title {
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.quick-btn-desc {
+  font-size: 0.74rem;
+  color: var(--text-muted);
+}
+
+.simulados-box {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  padding: 16px;
+}
+
+.simulados-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.simulados-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 10px;
+}
+
+.sim-card {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 12px;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  color: var(--text-primary);
+  cursor: pointer;
+  text-align: left;
+  transition: border-color 0.15s ease, transform 0.12s ease;
+}
+
+.sim-card:hover {
+  border-color: var(--accent-primary);
+  transform: translateY(-1px);
+}
+
+.sim-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.sim-card-pct {
+  color: var(--accent-taupe);
+}
+
+.sim-card-meta {
+  font-size: 0.74rem;
+  color: var(--text-muted);
+}
+
+.sim-progress-track {
+  width: 100%;
+  height: 5px;
+  background: var(--bg-muted);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.sim-progress-fill {
+  height: 100%;
+  background: var(--hit-border);
+  transition: width 0.2s ease;
+}
+
+.modal-divider {
+  border: 0;
+  border-top: 1px solid var(--border-color);
+  margin: 18px 0 14px;
+}
+
+.modal-subhead {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.8rem;
+  letter-spacing: 0.04em;
+  margin-bottom: 6px;
+  color: var(--text-primary);
+}
+
+.json-textarea-sm {
+  min-height: 74px;
+}
+
+@media (max-width: 680px) {
+  .edital-switcher,
+  .quick-actions-row {
+    grid-template-columns: 1fr;
+  }
+}

@@ -58,7 +58,7 @@ function createElementMock(tag = "div", id = "") {
       (listeners[evt] || []).forEach(fn => fn({ target: el, ...extra }));
     },
     querySelectorAll(sel) {
-      if (sel === ".seg-btn" || sel === ".modality-btn") return children;
+      if (sel === ".seg-btn" || sel === ".modality-btn" || sel === ".edital-tab") return children;
       return [];
     }
   };
@@ -83,9 +83,18 @@ const ids = [
   "btnBottomMap", "drawerBackdrop", "btnCloseDrawer", "questionGrid",
   "btnOpenImport", "importModalBackdrop", "btnCloseImport", "jsonInputArea",
   "importFeedback", "btnConfirmImport", "btnExportJson",
-  "btnClearCustomQuestions", "btnPrintSimulado", "printSimuladoArea"
+  "btnClearCustomQuestions", "btnPrintSimulado", "printSimuladoArea",
+  "editalSwitcher", "ms403Hub", "simuladosGrid", "btnQuickDaily20",
+  "btnQuickExam40", "btnQuickErrors", "btnShowAllSimulados",
+  "progressSyncArea", "progressSyncFeedback", "btnExportProgress", "btnImportProgress"
 ];
 ids.forEach(id => { elementsById[id] = createElementMock("div", id); });
+
+["ms403", "legado"].forEach(ed => {
+  const b = createElementMock("button");
+  b.dataset.edital = ed;
+  elementsById.editalSwitcher.appendChild(b);
+});
 
 ["todas", "real", "ia"].forEach(origem => {
   const b1 = createElementMock("button");
@@ -121,8 +130,11 @@ const sandbox = {
   confirm: () => true
 };
 
+const bancoCode = fs.readFileSync(path.join(__dirname, "banco_ms403.js"), "utf8");
 const appCode = fs.readFileSync(path.join(__dirname, "app.js"), "utf8");
+sandbox.window.BANCO_MS403 = [];
 vm.createContext(sandbox);
+vm.runInContext(bancoCode, sandbox);
 vm.runInContext(appCode, sandbox);
 assert.ok(domReadyCallback, "DOMContentLoaded listener deve ser registrado");
 domReadyCallback();
@@ -134,19 +146,52 @@ function test(name, fn) {
   console.log(`  [PASS] ${name}`);
 }
 
-console.log("\n=== SMOKE TEST: D - CONCURSOS WEB APP ===\n");
+console.log("\n=== SMOKE TEST: D - CONCURSOS WEB APP (PSS MS 403 + LEGADO) ===\n");
 
-test("Abre inicialmente no Menu Inicial (Home) com 26 questões e quiz oculto", () => {
+test("Abre inicialmente no Edital PSS MS 2026 (Analista 403) com 560 questões e 7 simulados", () => {
   assert.strictEqual(elementsById.homeScreen.hidden, false);
-  assert.strictEqual(elementsById.quizScreen.hidden, true);
-  assert.strictEqual(elementsById.bottomNav.hidden, true);
-  assert.strictEqual(elementsById.btnStartQuiz.textContent, "INICIAR CADERNO (26 QUESTÕES)");
-  // 4 chips de matéria (Todas + 3 matérias) e 4 chips de banca (Todas + IBFC + USP + FGV)
-  assert.strictEqual(elementsById.homeDisciplinaChips.children.length, 4);
-  assert.strictEqual(elementsById.homeBancaChips.children.length, 4);
+  assert.strictEqual(elementsById.ms403Hub.hidden, false);
+  assert.strictEqual(elementsById.simuladosGrid.children.length, 7);
+  assert.strictEqual(elementsById.btnStartQuiz.textContent, "INICIAR CADERNO (560 QUESTÕES)");
 });
 
-test("Menu Inicial filtra por Matéria, Modalidade e Banca e inicia o caderno", () => {
+test("Atalhos Bateria Diária (20q) e Simulado Padrão Prova (40q) respeitam proporções do edital", () => {
+  elementsById.btnQuickDaily20.dispatch("click");
+  assert.strictEqual(elementsById.quizScreen.hidden, false);
+  assert.strictEqual(elementsById.navPositionLabel.textContent, "1 / 20");
+  elementsById.btnBackHome.dispatch("click");
+
+  elementsById.btnQuickExam40.dispatch("click");
+  assert.strictEqual(elementsById.navPositionLabel.textContent, "1 / 40");
+  elementsById.btnBackHome.dispatch("click");
+});
+
+test("Card do Simulado 01 abre exatamente 80 questões", () => {
+  elementsById.simuladosGrid.children[0].dispatch("click");
+  assert.strictEqual(elementsById.quizScreen.hidden, false);
+  assert.strictEqual(elementsById.navPositionLabel.textContent, "1 / 80");
+  elementsById.btnBackHome.dispatch("click");
+});
+
+test("Sincronização de Progresso (Exportar/Importar PC <-> Celular) funciona", () => {
+  elementsById.simuladosGrid.children[0].dispatch("click");
+  elementsById.optionsList.children[0].children[0].dispatch("click");
+  elementsById.btnResponder.dispatch("click");
+  elementsById.btnExportProgress.dispatch("click");
+  const exported = elementsById.progressSyncArea.value;
+  assert.ok(exported.includes("MS-"));
+  elementsById.progressSyncArea.value = exported;
+  elementsById.btnImportProgress.dispatch("click");
+  assert.ok(elementsById.progressSyncFeedback.textContent.includes("restaurado com sucesso"));
+  elementsById.btnBackHome.dispatch("click");
+});
+
+test("Alterna para o Edital Legado (Fisioterapia & EBSERH) com 26 questões e filtros originais", () => {
+  const tabLegado = elementsById.editalSwitcher.children.find(b => b.dataset.edital === "legado");
+  tabLegado.dispatch("click");
+  assert.strictEqual(elementsById.ms403Hub.hidden, true);
+  assert.strictEqual(elementsById.btnStartQuiz.textContent, "INICIAR CADERNO (26 QUESTÕES)");
+
   // Selecionar matéria 'Fisioterapia Específica' (chip índice 3)
   elementsById.homeDisciplinaChips.children[3].dispatch("click");
   assert.strictEqual(elementsById.btnStartQuiz.textContent, "INICIAR CADERNO (8 QUESTÕES)");
@@ -161,9 +206,7 @@ test("Menu Inicial filtra por Matéria, Modalidade e Banca e inicia o caderno", 
   chipFgv.dispatch("click");
   assert.strictEqual(elementsById.btnStartQuiz.textContent, "INICIAR CADERNO (2 QUESTÕES)");
 
-  // Clicar em Iniciar Caderno
   elementsById.btnStartQuiz.dispatch("click");
-  assert.strictEqual(elementsById.homeScreen.hidden, true);
   assert.strictEqual(elementsById.quizScreen.hidden, false);
   assert.strictEqual(elementsById.navPositionLabel.textContent, "1 / 2");
 });
@@ -183,10 +226,10 @@ test("Riscar alternativa (tesoura), responder e salvar anotação funcionam", ()
   firstOpt.children[1].dispatch("click");
   assert.ok(elementsById.optionsList.children[0].classList.contains("is-eliminated"));
 
-  // FIS-05 tem gabarito 1
+  // FIS-05 tem gabarito 1 (1 acerto prévio do teste de sync + 1 agora = 2)
   elementsById.optionsList.children[1].children[0].dispatch("click");
   elementsById.btnResponder.dispatch("click");
-  assert.strictEqual(elementsById.statHits.textContent, 1);
+  assert.strictEqual(elementsById.statHits.textContent, 2);
 
   elementsById.qNotesInput.value = "Anotação importante sobre 3 MHz";
   elementsById.qNotesInput.dispatch("input");

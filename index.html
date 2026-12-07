@@ -128,7 +128,45 @@
       <div class="home-hero">
         <span class="mono-label">PLATAFORMA DE ESTUDO DIRECIONADO</span>
         <h1 class="home-title">Monte seu caderno de questões</h1>
-        <p class="home-subtitle">Escolha a matéria, a modalidade (Reais ou IA) e a banca antes de iniciar a bateria.</p>
+        <p class="home-subtitle">Escolha o edital, um dos 7 simulados completos ou monte um caderno personalizado.</p>
+      </div>
+
+      <!-- SELETOR DE EDITAL / FOCO -->
+      <div class="edital-switcher" id="editalSwitcher" role="group" aria-label="Selecionar Edital">
+        <button type="button" class="edital-tab active" data-edital="ms403">
+          <span class="edital-tab-title">PSS MS 2026 — Analista 403</span>
+          <span class="edital-tab-sub">Instituto Avalia · 560 questões (7×80)</span>
+        </button>
+        <button type="button" class="edital-tab" data-edital="legado">
+          <span class="edital-tab-title">Fisioterapia &amp; EBSERH</span>
+          <span class="edital-tab-sub">Banco clássico</span>
+        </button>
+      </div>
+
+      <!-- ATALHOS RÁPIDOS & 7 SIMULADOS (PSS MS 403) -->
+      <div class="ms403-hub" id="ms403Hub">
+        <div class="quick-actions-row">
+          <button type="button" class="quick-btn quick-btn-primary" id="btnQuickDaily20">
+            <span class="quick-btn-title">Bateria Diária (20q)</span>
+            <span class="quick-btn-desc">10 SUS + 10 Básicas (anti-fadiga)</span>
+          </button>
+          <button type="button" class="quick-btn" id="btnQuickExam40">
+            <span class="quick-btn-title">Simulado Padrão Prova (40q)</span>
+            <span class="quick-btn-desc">20 SUS + 5 Port + 5 Adm + 5 Const + 5 RLM</span>
+          </button>
+          <button type="button" class="quick-btn" id="btnQuickErrors">
+            <span class="quick-btn-title">Revisar Erros &amp; Notas</span>
+            <span class="quick-btn-desc">Foco nos pontos fracos</span>
+          </button>
+        </div>
+
+        <div class="simulados-box">
+          <div class="simulados-header">
+            <span class="setup-label" style="margin-bottom:0;">7 Simulados Completos (80 questões cada · 50% SUS + 50% Gerais)</span>
+            <button type="button" class="text-btn" id="btnShowAllSimulados">Ver Todos (560)</button>
+          </div>
+          <div class="simulados-grid" id="simuladosGrid"></div>
+        </div>
       </div>
 
       <!-- RESUMO RÁPIDO DO ESTUDANTE -->
@@ -385,6 +423,18 @@
           <button type="button" class="btn-secondary" id="btnClearCustomQuestions">Restaurar Padrão</button>
           <button type="button" class="btn-primary" id="btnConfirmImport">Importar Questões</button>
         </div>
+
+        <hr class="modal-divider">
+        <h4 class="modal-subhead">SINCRONIZAR PROGRESSO (PC ↔ CELULAR)</h4>
+        <p class="modal-desc">
+          Como seu progresso fica salvo neste navegador, use os botões abaixo para transferir suas respostas, eliminações e anotações entre o PC e o celular.
+        </p>
+        <textarea id="progressSyncArea" class="json-textarea json-textarea-sm" placeholder='Cole aqui o código de progresso exportado do outro dispositivo...'></textarea>
+        <div class="import-feedback" id="progressSyncFeedback" hidden></div>
+        <div class="modal-actions">
+          <button type="button" class="btn-secondary" id="btnExportProgress">Copiar Meu Progresso</button>
+          <button type="button" class="btn-primary" id="btnImportProgress">Restaurar Progresso</button>
+        </div>
       </div>
     </div>
   </div>
@@ -392,6 +442,7 @@
   <!-- ÁREA EXCLUSIVA DE IMPRESSÃO (SIMULADO A4) -->
   <section id="printSimuladoArea" class="print-only" aria-hidden="true"></section>
 
+  <script src="banco_ms403.js"></script>
   <script src="app.js"></script>
 </body>
 </html>
