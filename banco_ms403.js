@@ -124,19 +124,19 @@ window.BANCO_MS403 = [
     "edital": "ms403",
     "simulado": 1,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "LC nº 141/2012 — Restituição por Desvio de Finalidade (Art. 27)",
+    "assunto": "LC nº 141/2012 — Desvio de Finalidade e Devolução de Recursos Federais (Art. 27)",
     "origem": "ia",
     "banca": "Instituto Avalia (Simulado MS-403)",
-    "enunciado": "Nos termos do art. 27 da Lei Complementar nº 141/2012, quando os órgãos de controle interno ou o Ministério da Saúde detectarem que recursos transferidos da saúde estão sendo utilizados em ações diversas das previstas no art. 3º ou em objeto diverso do pactuado, darão ciência ao Tribunal de Contas e ao Ministério Público competentes com vistas:",
+    "enunciado": "Nos termos do art. 27 da Lei Complementar nº 141/2012, quando os órgãos de controle interno do ente beneficiário, do ente transferidor ou o Ministério da Saúde detectarem que recursos federais previstos no art. 198, § 3º, II, da CF/88 estão sendo utilizados em ações diversas das previstas no art. 3º ou em objeto de saúde diverso do originalmente pactuado, darão ciência ao Tribunal de Contas e ao Ministério Público competentes, com vistas à responsabilização nas esferas cabíveis e:",
     "alternativas": [
-      "à compensação automática do valor desviado mediante desconto nas cotas do Fundo de Participação, sem obrigatoriedade de devolução ao Fundo de Saúde local.",
-      "à transferência direta do valor apurado às entidades filantrópicas privadas do território, substituindo a atuação do Tribunal de Contas e do Ministério Público.",
-      "ao recolhimento imediato dos valores à conta única do Tesouro Nacional, vedada sua reaplicação no ente beneficiário e dispensada a apuração de responsabilidades.",
-      "ao parcelamento do montante histórico em até sessenta prestações mensais junto à Comissão Intergestores Bipartite, sem incidência de atualização monetária.",
-      "à devolução imediata dos valores ao Fundo de Saúde do ente beneficiário, atualizados por índice oficial, e à responsabilização cabível."
+      "à compensação obrigatória do montante irregular mediante retenção proporcional nas parcelas subsequentes das transferências fundo a fundo do Ministério da Saúde, atualizadas por índice oficial até a recomposição do objeto.",
+      "ao recolhimento imediato dos valores à conta específica do Fundo Estadual de Saúde para execução supletiva do objeto originalmente pactuado, devidamente atualizados por índice oficial definido pela Comissão Intergestores Tripartite.",
+      "à recomposição dos valores ao Fundo de Saúde do ente da Federação beneficiário até o término do exercício financeiro imediatamente subsequente ao da constatação, atualizados por índice oficial adotado pelo ente recebedor.",
+      "à imediata restituição dos referidos recursos ao Fundo Nacional de Saúde, na condição de fundo de origem do ente transferidor, devidamente atualizados pela taxa referencial do Sistema Especial de Liquidação e de Custódia.",
+      "à imediata devolução dos recursos ao Fundo de Saúde do ente beneficiário, atualizados por índice oficial do ente transferidor, visando cumprir o objetivo do repasse."
     ],
     "gabarito": 4,
-    "comentario": "A alternativa correta reproduz literalmente o art. 27, incisos I e II, da LC nº 141/2012: detectada a aplicação irregular ou em objeto de saúde diverso do pactuado, dá-se ciência ao Tribunal de Contas e ao Ministério Público competentes com vistas (I) à imediata devolução dos recursos ao Fundo de Saúde do ente da Federação beneficiário, devidamente atualizados por índice oficial adotado pelo ente transferidor, visando ao cumprimento do objetivo do repasse, e (II) à responsabilização nas esferas competentes. Atenção à pegadinha clássica: o recurso volta ao Fundo de Saúde do ente beneficiário (e não à conta única do Tesouro Nacional!)."
+    "comentario": "Pegadinha clássica do art. 27, inciso I, da LC nº 141/2012: embora o recurso tenha origem federal, a devolução imediata NÃO é feita de volta ao Fundo Nacional de Saúde, nem fica para o exercício seguinte (regra do art. 24 § 2º/art. 25), nem permite retenção compensatória nas transferências regulares (vedada pelo art. 22). O valor retorna imediatamente ao FUNDO DE SAÚDE DO ENTE BENEFICIÁRIO, atualizado por índice oficial adotado pelo ENTE TRANSFERIDOR, para que o objetivo assistencial do repasse seja cumprido em favor da população local."
   },
   {
     "id": "MS-SUS-008",
@@ -200,570 +200,570 @@ window.BANCO_MS403 = [
     "edital": "ms403",
     "simulado": 1,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.080/1990 — Atendimento Domiciliar",
+    "assunto": "Lei nº 8.080/1990 — Atendimento e Internação Domiciliares (Art. 19-I)",
     "origem": "ia",
     "banca": "Inédita (Padrão IBFC)",
-    "enunciado": "Um paciente em pós-operatório ortopédico de grande porte recebe indicação para atendimento e internação domiciliares pelo SUS, nos termos do art. 19-I da Lei nº 8.080/1990. Para a implementação regular dessa modalidade assistencial, a legislação estabelece que:",
+    "enunciado": "Acerca do subsistema de atendimento e internação domiciliares no âmbito do Sistema Único de Saúde, disciplinado no art. 19-I da Lei nº 8.080/1990, analise as afirmativas a seguir:\n\nI. Nessa modalidade assistencial incluem-se, principalmente, os procedimentos médicos, de enfermagem, fisioterapêuticos, psicológicos e de assistência social necessários ao cuidado integral dos pacientes em seu domicílio.\nII. O atendimento e a internação domiciliares serão realizados por equipes multidisciplinares que atuarão nos níveis da medicina preventiva, terapêutica e reabilitadora.\nIII. O atendimento e a internação domiciliares poderão ser realizados por indicação médica ou de profissional de enfermagem da atenção primária, exigida a concordância expressa do paciente ou, na sua impossibilidade, de qualquer familiar.\n\nEstá correto o que se afirma em:",
     "alternativas": [
-      "a equipe assistencial será composta por médico e enfermeiro, restringindo-se o fisioterapeuta e o assistente social ao nível ambulatorial.",
-      "o atendimento domiciliar substitui os níveis preventivo e reabilitador da rede pública, priorizando a administração de terapia medicamentosa intensiva.",
-      "a modalidade depende de indicação médica, acompanhada de expressa concordância do paciente e de sua família, com atuação de equipes multidisciplinares.",
-      "os procedimentos fisioterapêuticos e psicológicos executados no domicílio exigem coparticipação parcial quando ultrapassarem o período de trinta dias.",
-      "a concordância da família pode ser suprida por autorização do diretor técnico hospitalar nos casos em que houver risco elevado de reinternação precoce."
+      "I, apenas.",
+      "II e III, apenas.",
+      "I, II e III.",
+      "I e III, apenas.",
+      "I e II, apenas."
     ],
-    "gabarito": 2,
-    "comentario": "A alternativa correta reproduz o art. 19-I, §§ 1º a 3º, da Lei nº 8.080/1990: a modalidade inclui procedimentos médicos, de enfermagem, fisioterapêuticos, psicológicos e de assistência social, realizados por equipes multidisciplinares (medicina preventiva, terapêutica e reabilitadora), e só poderá ser realizada por indicação médica, com expressa concordância do paciente e de sua família. As demais erram ao excluir categorias profissionais, suprimir níveis assistenciais, dispensar concordância familiar ou criar coparticipação vedada no SUS."
+    "gabarito": 4,
+    "comentario": "As afirmativas I e II reproduzem fielmente os §§ 1º e 2º do art. 19-I da Lei nº 8.080/1990. A afirmativa III contém duas sutilezas incorretas frente à literalidade do § 3º do art. 19-I: a modalidade SÓ poderá ser realizada por INDICAÇÃO MÉDICA (não inclui indicação autônoma de enfermagem no texto legal) e exige EXPRESSA CONCORDÂNCIA DO PACIENTE E DE SUA FAMÍLIA (cumulativamente na letra da lei)."
   },
   {
     "id": "MS-SUS-012",
     "edital": "ms403",
     "simulado": 1,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.080/1990 — Fontes de Financiamento e Receitas do SUS (Art. 32)",
+    "assunto": "Lei nº 8.080/1990 — Recursos de Outras Fontes e Gestão Financeira (Art. 32)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia / AOCP)",
-    "enunciado": "De acordo com o art. 32 da Lei nº 8.080/1990, além dos recursos provenientes do Orçamento da Seguridade Social, são considerados de outras fontes para o financiamento do SUS os recursos originários de:",
+    "enunciado": "À luz do art. 32 da Lei nº 8.080/1990, informe se é verdadeiro (V) ou falso (F) o que se afirma a seguir sobre os recursos de outras fontes e o financiamento suplementar no âmbito do SUS:\n\n( ) Consideram-se de outras fontes os recursos provenientes de taxas, multas, emolumentos e preços públicos arrecadados no âmbito do SUS, bem como rendas eventuais, inclusive comerciais e industriais.\n( ) As ações de saneamento que venham a ser executadas supletivamente pelo SUS serão financiadas por recursos tarifários específicos e outros da União, Estados, Distrito Federal, Municípios e, em particular, do Sistema Financeiro da Habitação (SFH).\n( ) As receitas geradas no âmbito do SUS serão recolhidas ao Fundo Nacional de Saúde para posterior rateio quadrimestral entre as esferas de poder onde foram arrecadadas.\n( ) As atividades de pesquisa e desenvolvimento científico e tecnológico em saúde serão cofinanciadas pelo SUS, pelas universidades e pelo orçamento fiscal, além de recursos de instituições de fomento e financiamento ou de origem externa e receita própria das instituições executoras.\n\nAssinale a alternativa que apresenta a sequência correta.",
     "alternativas": [
-      "transferências automáticas de operadoras de planos privados de saúde, calculadas sobre o lucro líquido anual como compensação pela gratuidade da atenção básica.",
-      "serviços prestados sem prejuízo da assistência à saúde, ajudas, contribuições, doações, donativos e rendas eventuais, inclusive comerciais e industriais.",
-      "emolumentos cartorários estaduais vinculados à justiça eleitoral, somados à arrecadação integral de contribuições sindicais compulsórias dos profissionais de saúde.",
-      "taxas de coparticipação cobradas diretamente dos usuários em exames de alta complexidade, acrescidas de multas trabalhistas aplicadas pelo Ministério do Trabalho.",
-      "receitas de pedágios rodoviários federais e concessões aeroportuárias, vinculadas obrigatoriamente em percentual mínimo de dez por cento ao Fundo Nacional de Saúde."
+      "V - V - F - V.",
+      "F - F - V - V.",
+      "V - F - V - V.",
+      "V - V - V - F.",
+      "F - V - F - V."
     ],
-    "gabarito": 1,
-    "comentario": "A alternativa correta reproduz o art. 32, incisos I, II e IV, da Lei nº 8.080/1990, que enumera como recursos de outras fontes: serviços prestados sem prejuízo da assistência à saúde; ajudas, contribuições, doações e donativos; alienações patrimoniais e rendimentos de capital; taxas, multas, emolumentos e preços públicos arrecadados no âmbito do SUS; e rendas eventuais, inclusive comerciais e industriais. As demais inventam cobranças de coparticipação vedadas ou fontes estranhas ao art. 32."
+    "gabarito": 0,
+    "comentario": "A sequência correta é V - V - F - V. 1ª (V): art. 32, V e VI. 2ª (V): literalidade do art. 32, § 1º (destaque ao SFH). 3ª (F): pelo art. 32, § 2º, as receitas geradas no âmbito do SUS serão creditadas DIRETAMENTE em contas especiais, movimentadas pela sua direção, NA ESFERA DE PODER ONDE FOREM ARRECADADAS (não vão ao FNS para rateio!). 4ª (V): literalidade do art. 32, § 5º."
   },
   {
     "id": "MS-SUS-013",
     "edital": "ms403",
     "simulado": 1,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "LC nº 141/2012 — Despesas NÃO Consideradas ASPS (Art. 4º)",
+    "assunto": "LC nº 141/2012 — Fronteira entre Despesas Computáveis e Vedadas em ASPS (Arts. 3º e 4º)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia / AOCP)",
-    "enunciado": "De acordo com o art. 4º da Lei Complementar nº 141/2012, NÃO constituirão despesas com ações e serviços públicos de saúde (ASPS), para fins de apuração dos percentuais mínimos constitucionais, EXCETO:",
+    "enunciado": "A Lei Complementar nº 141/2012 estabelece distinções estritas entre ações computáveis (art. 3º) e ações vedadas (art. 4º) para fins de apuração dos percentuais mínimos em ações e serviços públicos de saúde (ASPS). Assinale a alternativa que apresenta uma despesa LEGALMENTE COMPUTÁVEL como ASPS.",
     "alternativas": [
-      "merenda escolar e outros programas de alimentação, ainda que executados em unidades do próprio SUS.",
-      "saneamento básico urbano financiado e mantido com recursos provenientes de taxas ou tarifas públicas.",
-      "pagamento de aposentadorias e pensões, inclusive dos servidores da área de saúde vinculados ao ente.",
-      "assistência à saúde prestada a grupos fechados que não atenda ao princípio do acesso universal.",
-      "manejo ambiental vinculado diretamente ao controle de vetores de doenças transmissíveis no território."
+      "Ações de preservação e recuperação ambiental em bacias hidrográficas de abastecimento humano executadas pelo órgão ambiental municipal em cooperação técnica com a vigilância sanitária local.",
+      "Saneamento básico de pequenas comunidades rurais e periféricas executado por companhia estadual de água e esgoto, desde que financiado mediante tarifas sociais subsidiadas e homologado pela Comissão Intergestores Bipartite.",
+      "Saneamento básico dos distritos sanitários especiais indígenas e de comunidades remanescentes de quilombos, bem como saneamento básico de domicílios ou de pequenas comunidades, desde que aprovado pelo Conselho de Saúde do ente.",
+      "Programas suplementares de alimentação e nutrição destinados a escolares da rede básica situados em áreas de vulnerabilidade epidemiológica, desde que executados diretamente por equipes de Unidades Básicas de Saúde.",
+      "Remuneração de servidores efetivos integrantes das carreiras da saúde que estejam regularmente cedidos para funções técnicas de gestão ambiental ou de defesa civil no âmbito do mesmo ente federativo."
     ],
-    "gabarito": 4,
-    "comentario": "A alternativa correta aponta a exceção solicitada: o manejo ambiental vinculado diretamente ao controle de vetores de doenças é expressamente considerado despesa com ASPS pelo art. 3º, inciso VII, da LC nº 141/2012. As demais descrevem despesas expressamente vedadas pelo art. 4º (incisos I, III, IV e X) da mesma Lei Complementar."
+    "gabarito": 2,
+    "comentario": "Questão de alta precisão sobre os arts. 3º e 4º da LC nº 141/2012: apenas a hipótese do art. 3º, incisos VI (saneamento básico de domicílios ou pequenas comunidades, desde que aprovado pelo CONSELHO DE SAÚDE — e não pela CIB!) e VII (distritos sanitários especiais indígenas e comunidades remanescentes de quilombos) é computável. As demais incidem nas vedações expressas do art. 4º: saneamento mantido por taxas/tarifas (IV), pessoal ativo da saúde em atividade alheia à área (II), merenda/programas de alimentação escolar ainda que executados em unidades do SUS (III) e ações ambientais realizadas por órgãos de meio ambiente (VI)."
   },
   {
     "id": "MS-SUS-014",
     "edital": "ms403",
     "simulado": 1,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "LC nº 141/2012 — Diretrizes dos Planos de Saúde e LDO (Art. 30)",
+    "assunto": "LC nº 141/2012 — Planejamento Orçamentário e Planos de Aplicação dos Fundos (Art. 30)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia / AOCP)",
-    "enunciado": "Nos termos do art. 30 da Lei Complementar nº 141/2012, os planos plurianuais, as leis de diretrizes orçamentárias, as leis orçamentárias e os planos de aplicação dos fundos de saúde serão elaborados de modo a dar cumprimento à lei, cabendo aos gestores do SUS:",
+    "enunciado": "Conforme o art. 30 da Lei Complementar nº 141/2012, acerca da elaboração dos planos plurianuais, das leis de diretrizes orçamentárias, das leis orçamentárias e dos planos de aplicação dos recursos dos fundos de saúde, analise as assertivas abaixo:\n\nI. Os planos e metas regionais resultantes das pactuações intermunicipais constituirão a base para os planos e metas estaduais, que promoverão a equidade inter-regional.\nII. Os planos e metas estaduais constituirão a base para o plano e metas nacionais, que promoverão a equidade interestadual.\nIII. Caberá à Comissão Intergestores Tripartite editar as normas gerais de contabilidade pública específicas para compatibilização entre os planos de aplicação dos fundos de saúde e a Lei de Diretrizes Orçamentárias.\nIV. Os entes da Federação observarão, na elaboração das peças orçamentárias e dos planos de aplicação dos fundos de saúde, o processo de planejamento ascendente e as metas da Programação Anual de Saúde.\n\nEstão corretas:",
     "alternativas": [
-      "encaminhar o Relatório Anual de Gestão ao Poder Legislativo em periodicidade quadrienal, coincidindo com a realização da Conferência de Saúde.",
-      "submeter a proposta orçamentária da saúde à aprovação prévia do Ministério da Fazenda antes de encaminhá-la ao Conselho de Saúde correspondente.",
-      "aplicar os rendimentos financeiros das disponibilidades do Fundo de Saúde na amortização da dívida pública consolidada do respectivo ente federativo.",
-      "compatibilizar as metas anuais de saúde da Programação Anual de Saúde (PAS) com a Lei de Diretrizes Orçamentárias (LDO) e a Lei Orçamentária Anual (LOA).",
-      "elaborar os Planos de Saúde em caráter técnico reservado, dispensada a oitiva do Conselho de Saúde quando houver contingenciamento fiscal vigente."
+      "I, II, III e IV.",
+      "I, II e IV, apenas.",
+      "II, III e IV, apenas.",
+      "I e IV, apenas.",
+      "I, II e III, apenas."
     ],
-    "gabarito": 3,
-    "comentario": "A alternativa correta reflete o art. 30 e o art. 36 da LC nº 141/2012, que determinam a compatibilização entre os instrumentos de planejamento do SUS (Plano de Saúde e Programação Anual de Saúde) e as peças orçamentárias (PPA, LDO e LOA), com participação do Conselho de Saúde. As demais erram ao afastar o Conselho de Saúde, desviar rendimentos do fundo ou atribuir periodicidade quadrienal ao RAG (que é anual)."
+    "gabarito": 1,
+    "comentario": "As assertivas I, II e IV refletem exatamente a lógica ascendente positivada no art. 30, caput e §§ 2º e 3º, da LC nº 141/2012 (pactuações intermunicipais -> planos estaduais para equidade inter-regional -> plano nacional para equidade interestadual). A assertiva III é falsa porque, nos termos do art. 32 da LC nº 141/2012, cabe ao ÓRGÃO CENTRAL DE CONTABILIDADE DA UNIÃO (Secretaria do Tesouro Nacional), e não à CIT, editar e atualizar as normas gerais de consolidação das contas públicas e rotinas contábeis."
   },
   {
     "id": "MS-SUS-015",
     "edital": "ms403",
     "simulado": 1,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.080/1990 — Incorporação de Tecnologias no SUS / CONITEC (Arts. 19-Q a 19-R)",
+    "assunto": "Lei nº 8.080/1990 — Processo Administrativo de Incorporação na Conitec (Arts. 19-Q e 19-R)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia / AOCP)",
-    "enunciado": "Conforme os arts. 19-Q e 19-R da Lei nº 8.080/1990, a incorporação, a exclusão ou a alteração pelo SUS de novos medicamentos, produtos e procedimentos, bem como a constituição ou alteração de protocolo clínico ou diretriz terapêutica, são atribuições do Ministério da Saúde, assessorado pela:",
+    "enunciado": "Sobre o processo administrativo de incorporação, exclusão ou alteração de novos medicamentos, produtos e procedimentos, bem como de constituição ou alteração de protocolo clínico ou diretriz terapêutica no SUS (arts. 19-Q e 19-R da Lei nº 8.080/1990), assinale a alternativa correta.",
     "alternativas": [
-      "Comissão Nacional de Incorporação de Tecnologias no SUS (Conitec), devendo o processo ser concluído em até 180 dias, prorrogável por mais 90 dias.",
-      "Agência Nacional de Vigilância Sanitária (Anvisa), em procedimento concluído no prazo de 120 dias, prorrogável por igual período mediante justificativa.",
-      "Fundação Oswaldo Cruz (Fiocruz), com deliberação final submetida ao Conselho Nacional de Saúde no prazo improrrogável de 90 dias úteis.",
-      "Agência Nacional de Saúde Suplementar (ANS), devendo o processo administrativo ser concluído em prazo máximo de 360 dias corridos, improrrogáveis.",
-      "Comissão Intergestores Tripartite (CIT), mediante processo simplificado sem prazo máximo legal e dispensada a realização de consulta pública prévia."
+      "Compete à Comissão Intergestores Tripartite, após parecer técnico da Conitec, devendo ser concluído em prazo não superior a 180 dias corridos, incluída obrigatoriamente a realização de audiência pública em todos os processos.",
+      "Compete à Conitec em caráter deliberativo final, devendo ser concluído em prazo não superior a 180 dias úteis contado da publicação da consulta pública, admitida prorrogação por 90 dias úteis mediante despacho motivado.",
+      "Compete ao Ministério da Saúde, assessorado pela Conitec e pela Anvisa, devendo ser concluído em prazo não superior a 120 dias corridos contado do protocolo do pedido, prorrogável uma única vez por mais 60 dias corridos.",
+      "Compete ao Ministério da Saúde, assessorado pela Conitec, devendo ser concluído em prazo não superior a 180 dias contado do protocolo do pedido, admitida prorrogação por 90 dias corridos quando as circunstâncias exigirem.",
+      "Compete ao Ministério da Saúde, assessorado pela Conitec, devendo ser concluído em prazo improrrogável de 180 dias corridos contado do protocolo do pedido, ficando a consulta pública restrita aos casos de exclusão tecnológica."
     ],
-    "gabarito": 0,
-    "comentario": "A alternativa correta reproduz os arts. 19-Q e 19-R da Lei nº 8.080/1990: o Ministério da Saúde é assessorado pela Conitec, e o processo administrativo deve ser concluído em prazo não superior a 180 dias, contados da data do protocolo do pedido, admitida prorrogação por 90 dias corridos quando as circunstâncias exigirem, com realização obrigatória de consulta pública. As demais erram o órgão assessor, os prazos legais ou dispensam consulta pública."
+    "gabarito": 3,
+    "comentario": "Todas as alternativas parecem técnicas, mas apenas a correta respeita integralmente o art. 19-Q, caput, e o art. 19-R, caput e § 1º, da Lei nº 8.080/1990: a atribuição decisória é do MINISTÉRIO DA SAÚDE, ASSESSORADO pela Conitec (a Conitec não decide sozinha em caráter final); o prazo é de até 180 dias contados da data em que foi PROTOCOLADO O PEDIDO, prorrogável por 90 DIAS CORRIDOS (não dias úteis, nem 120+60, nem improrrogável); a consulta pública é regra geral (art. 19-R, § 1º, III), enquanto a audiência pública ocorre SE a relevância da matéria justificar (IV)."
   },
   {
     "id": "MS-SUS-106",
     "edital": "ms403",
     "simulado": 1,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.080/1990 — Campo de atuação do SUS (saúde bucal e assistência toxicológica)",
+    "assunto": "Lei nº 8.080/1990 — Conceito Legal de Assistência Toxicológica (Art. 6º, § 5º — Lei nº 14.715/2023)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Com as alterações promovidas na Lei nº 8.080/1990 em 2023, o campo de atuação do SUS passou a incluir expressamente a assistência toxicológica. De acordo com o art. 6º, § 5º, dessa lei, entende-se por assistência toxicológica:",
+    "enunciado": "Nos termos literais do art. 6º, § 5º, da Lei nº 8.080/1990 (incluído pela Lei nº 14.715/2023), entende-se por assistência toxicológica, no campo de atuação do Sistema Único de Saúde, o conjunto de ações e serviços de:",
     "alternativas": [
-      "a atividade de vigilância sanitária destinada à fiscalização de agrotóxicos em estabelecimentos rurais e industriais, sem abranger o diagnóstico e o tratamento clínico dos pacientes.",
-      "o fornecimento gratuito de soros antiofídicos e antídotos para acidentes ocupacionais devidamente notificados no sistema da Previdência Social pelos empregadores.",
-      "o conjunto de ações hospitalares de urgência voltadas à desintoxicação clínica de dependentes químicos expostos a substâncias entorpecentes ilícitas em áreas urbanas.",
-      "a política nacional de assistência farmacêutica básica voltada à distribuição controlada de medicamentos psicotrópicos e antimicrobianos nas farmácias da atenção primária.",
-      "prevenção, diagnóstico e tratamento das intoxicações agudas e crônicas por substâncias químicas, medicamentos e toxinas de animais peçonhentos e plantas tóxicas."
+      "acolhimento de urgência, descontaminação clínica e acompanhamento farmacoterapêutico das intoxicações agudas e subagudas por fármacos, cosméticos, agrotóxicos e plantas medicinais.",
+      "prevenção, diagnóstico e tratamento das intoxicações agudas e crônicas decorrentes da exposição a substâncias químicas, medicamentos e toxinas de animais peçonhentos e de plantas tóxicas.",
+      "vigilância, notificação compulsória e tratamento hospitalar das intoxicações exógenas agudas decorrentes de agrotóxicos, produtos químicos industriais, medicamentos controlados e metais pesados.",
+      "prevenção, diagnóstico laboratorial e reabilitação clínica das intoxicações agudas provocadas por substâncias psicoativas, medicamentos, saneantes domissanitários e animais peçonhentos.",
+      "monitoramento epidemiológico, diagnóstico e dispensação de antídotos para intoxicações ocupacionais e ambientais causadas por agentes químicos, biológicos, radioativos e toxinas naturais."
     ],
-    "gabarito": 4,
-    "comentario": "A alternativa correta reproduz o art. 6º, § 5º, da Lei nº 8.080/1990 (incluído pela Lei nº 14.715/2023): assistência toxicológica é o conjunto de ações e serviços de prevenção, diagnóstico e tratamento das intoxicações agudas e crônicas decorrentes da exposição a substâncias químicas, medicamentos e toxinas de animais peçonhentos e de plantas tóxicas. As demais restringem indevidamente o escopo clínico, o público ou confundem o conceito com vigilância sanitária ou assistência farmacêutica."
+    "gabarito": 1,
+    "comentario": "Veja como as 5 alternativas soam 100% médicas e institucionais! Apenas a correta reproduz os exatos termos legais do art. 6º, § 5º, da Lei nº 8.080/1990: (1) prevenção, diagnóstico e tratamento; (2) intoxicações AGUDAS E CRÔNICAS (não só agudas/subagudas); e (3) decorrentes da exposição a substâncias químicas, medicamentos e toxinas de animais peçonhentos e de plantas tóxicas."
   },
   {
     "id": "MS-SUS-107",
     "edital": "ms403",
     "simulado": 1,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.080/1990 — Acompanhante em Procedimentos com Sedação e Renúncia (Art. 19-J, §§ 2º e 3º)",
+    "assunto": "Lei nº 8.080/1990 — Acompanhante sob Sedação, Renúncia e Centro Cirúrgico/UTI (Art. 19-J)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "De acordo com o art. 19-J, §§ 2º e 3º, da Lei nº 8.080/1990 (com redação dada pela Lei nº 14.737/2023), nos atendimentos que envolvam sedação ou rebaixamento do nível de consciência da mulher, caso ela não indique acompanhante, bem como na hipótese de a paciente optar por renunciar a esse direito:",
+    "enunciado": "Sobre o direito da mulher a acompanhante nos serviços de saúde públicos e privados, disciplinado no art. 19-J da Lei nº 8.080/1990 (com a redação dada pela Lei nº 14.737/2023), informe se é verdadeiro (V) ou falso (F):\n\n( ) No caso de atendimento que envolva qualquer tipo de sedação ou rebaixamento do nível de consciência, caso a paciente não indique acompanhante, a unidade de saúde responsável pelo atendimento indicará pessoa para acompanhá-la, preferencialmente profissional de saúde do sexo feminino, sem custo adicional para a paciente.\n( ) A paciente poderá recusar o acompanhante indicado para procedimentos sob sedação mediante assinatura de documento escrito com, no mínimo, 24 horas de antecedência, que ficará arquivado em seu prontuário.\n( ) No caso de atendimento realizado em centro cirúrgico ou unidade de terapia intensiva com restrições relacionadas à segurança ou à saúde dos pacientes, devidamente justificadas pelo corpo clínico, somente será admitido acompanhante que seja profissional de saúde.\n( ) Em casos de urgência e emergência, os profissionais de saúde ficam impedidos de iniciar o atendimento clínico ou cirúrgico enquanto não chegar o acompanhante indicado pela paciente ou por seu representante legal.\n\nA sequência correta é:",
     "alternativas": [
-      "o acompanhante será indicado pelo Conselho de Saúde local em escala mensal, exigindo-se assinatura em cartório com antecedência mínima de 72 horas para eventual renúncia.",
-      "o diretor clínico designará qualquer servidor administrativo presente no plantão, bastando declaração verbal da paciente no momento da admissão para formalizar a renúncia.",
-      "a presença de acompanhante fica automaticamente dispensada na sala cirúrgica, podendo a paciente renunciar verbalmente no ato da triagem sem registro em prontuário.",
-      "a unidade indicará acompanhante, preferencialmente profissional de saúde do sexo feminino, podendo a renúncia ocorrer por escrito com 24 horas de antecedência.",
-      "o procedimento deverá ser adiado até que um familiar de primeiro grau compareça à unidade, sendo vedada a renúncia ao direito de acompanhante em procedimentos sob sedação."
+      "F - V - V - F.",
+      "V - F - F - V.",
+      "V - F - V - F.",
+      "V - V - V - F.",
+      "V - V - F - F."
     ],
     "gabarito": 3,
-    "comentario": "A alternativa correta reproduz as regras específicas dos §§ 2º e 3º do art. 19-J da Lei nº 8.080/1990 (Lei nº 14.737/2023): em atendimento com sedação ou rebaixamento do nível de consciência, caso a paciente não indique acompanhante, a unidade de saúde indicará pessoa para acompanhá-la, preferencialmente profissional de saúde do sexo feminino, sem custo adicional, podendo a mulher renunciar a esse direito mediante documento escrito com no mínimo 24 horas de antecedência (arquivado no prontuário). As demais alteram prazos, forma da renúncia ou impedem o procedimento."
+    "comentario": "A sequência correta é V - V - V - F. Os três primeiros itens reproduzem fielmente as regras da Lei nº 14.737/2023 no art. 19-J da Lei nº 8.080/1990. O 4º item é FALSO porque o § 5º do art. 19-J dispõe exatamente o oposto: em casos de urgência e emergência, os profissionais de saúde ficam AUTORIZADOS a agir na proteção e defesa da saúde e da vida da paciente, AINDA QUE NA AUSÊNCIA DO ACOMPANHANTE REQUERIDO!"
   },
   {
     "id": "MS-SUS-108",
     "edital": "ms403",
     "simulado": 1,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.080/1990 — Princípios Organizativos e Doutrinários do SUS (Art. 7º)",
+    "assunto": "Lei nº 8.080/1990 — Princípios e Diretrizes Legais do SUS (Art. 7º)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Nos termos dos incisos I a XIII do art. 7º da Lei nº 8.080/1990, assinale a alternativa que apresenta CORRETAMENTE um princípio expresso que rege as ações e serviços públicos de saúde e os serviços privados contratados ou conveniados que integram o SUS.",
+    "enunciado": "À luz literal do art. 7º da Lei nº 8.080/1990, analise os itens abaixo acerca dos princípios que regem as ações e serviços públicos de saúde e os serviços privados contratados ou conveniados que integram o SUS:\n\nI. Descentralização político-administrativa, com direção única em cada esfera de governo, com ênfase na descentralização dos serviços para os municípios e na regionalização e hierarquização da rede de serviços de saúde.\nII. Conjugação dos recursos financeiros, tecnológicos, materiais e humanos da União, dos Estados, do Distrito Federal e dos Municípios na prestação de serviços de assistência à saúde da população.\nIII. Organização dos serviços públicos de modo a evitar duplicidade de meios para fins idênticos, admitida a duplicidade estrutural apenas nas unidades de referência macrorregional de alta complexidade.\nIV. Utilização da epidemiologia para o estabelecimento de prioridades, a alocação de recursos e a orientação programática.\n\nEstão corretos apenas os itens:",
     "alternativas": [
-      "Organização dos serviços públicos com duplicidade deliberada de meios para fins idênticos, visando ampliar a concorrência entre unidades.",
-      "Centralização político-administrativa das decisões operacionais na esfera federal, com direção colegiada nas esferas estaduais e municipais.",
-      "Utilização da epidemiologia para o estabelecimento de prioridades, a alocação de recursos e a orientação programática.",
-      "Restrição da divulgação de informações sobre o potencial dos serviços de saúde aos gestores e aos conselhos de classe profissionais.",
-      "Prestação de assistência à saúde condicionada à comprovação prévia de contribuição previdenciária regular nos últimos doze meses."
+      "I, II e IV.",
+      "II, III e IV.",
+      "I, III e IV.",
+      "I, II e III.",
+      "I e IV."
     ],
-    "gabarito": 2,
-    "comentario": "A alternativa correta reproduz a literalidade do art. 7º, inciso VII, da Lei nº 8.080/1990 (utilização da epidemiologia para o estabelecimento de prioridades, a alocação de recursos e a orientação programática). As demais invertem princípios do art. 7º: universalidade independe de contribuição (I), o inciso XIII determina evitar duplicidade de meios para fins idênticos, o inciso VI garante divulgação ampla ao usuário e o inciso IX estabelece descentralização político-administrativa com direção única em cada esfera."
+    "gabarito": 0,
+    "comentario": "Os itens I (inciso IX, 'a' e 'b'), II (inciso XI) e IV (inciso VII) são literais. O item III enxerta uma exceção inexistente na parte final do inciso XIII do art. 7º ('organização dos serviços públicos de modo a evitar duplicidade de meios para fins idênticos' — não há ressalva autorizando duplicidade estrutural em alta complexidade!)."
   },
   {
     "id": "MS-SUS-109",
     "edital": "ms403",
     "simulado": 1,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.080/1990 — Competências da Direção Estadual do SUS (Art. 17)",
+    "assunto": "Lei nº 8.080/1990 — Fronteira de Competências: União vs. Estados vs. Municípios (Arts. 16 a 18)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "De acordo com a repartição de competências prevista no art. 17 da Lei nº 8.080/1990, compete à direção ESTADUAL do Sistema Único de Saúde (SUS):",
+    "enunciado": "A distinção entre os verbos de competência das direções nacional (art. 16), estadual (art. 17) e municipal (art. 18) é uma das cobranças mais frequentes da banca. Assinale a alternativa que atribui CORRETAMENTE a competência à respectiva esfera de direção do SUS.",
     "alternativas": [
-      "executar diretamente, em caráter privativo, os serviços de vigilância sanitária municipal, de alimentação e nutrição e de saneamento básico em todos os distritos locais.",
-      "promover a descentralização para os Municípios dos serviços e das ações de saúde, bem como coordenar a rede estadual de laboratórios de saúde pública e hemocentros.",
-      "planejar, organizar, controlar e avaliar as ações e os serviços de saúde de abrangência local, gerindo e executando diretamente os serviços públicos de atenção primária.",
-      "definir e coordenar os sistemas nacionais de vigilância epidemiológica e sanitária, bem como estabelecer normas gerais sobre controle de fronteiras, portos e aeroportos.",
-      "formular e aprovar, de forma isolada, a Relação Nacional de Medicamentos Essenciais (RENAME) e os protocolos clínicos terapêuticos válidos em todo o território nacional."
+      "Compete à direção municipal prestar apoio técnico e financeiro aos distritos sanitários vizinhos e coordenar a rede regional de laboratórios de saúde pública e de hemocentros.",
+      "Compete à direção estadual celebrar contratos e convênios com entidades prestadoras de serviços privados de saúde em âmbito local, bem como controlar e fiscalizar os procedimentos desses serviços privados.",
+      "Compete à direção nacional coordenar e, em caráter complementar, executar ações e serviços de vigilância epidemiológica, de vigilância sanitária, de alimentação e nutrição e de saúde do trabalhador.",
+      "Compete à direção estadual elaborar normas gerais para regular as relações entre o SUS e os serviços privados contratados de assistência à saúde, submetendo os valores de remuneração ao Conselho Estadual de Saúde.",
+      "Compete à direção estadual acompanhar, controlar e avaliar as redes hierarquizadas do SUS, identificar estabelecimentos hospitalares de referência e gerir sistemas públicos de alta complexidade, de referência estadual e regional."
     ],
-    "gabarito": 1,
-    "comentario": "A alternativa correta reproduz o art. 17, incisos I e VIII, da Lei nº 8.080/1990 (competências da direção estadual: promover a descentralização para os Municípios e gerir/coordenar laboratórios públicos e hemocentros). A segunda e quarta descrevem atribuições municipais (art. 18); a terceira e quinta descrevem atribuições da direção nacional/Ministério da Saúde (art. 16 e Decreto 7.508/2011)."
+    "gabarito": 4,
+    "comentario": "Treino clássico de troca de esferas (arts. 16, 17, 18 e 26 da Lei nº 8.080/1990): a correta reúne literalmente os incisos II e IX do art. 17 (direção estadual). Nas demais: 'coordenar e, em caráter complementar, executar vigilância/alimentação/saúde do trabalhador' é ESTADO (art. 17, IV — a União define e coordena os sistemas nacionais, art. 16, III, e executa excepcionalmente em agravos inusitados, parágrafo único); 'celebrar contratos e convênios com privados e fiscalizar seus procedimentos' é MUNICÍPIO (art. 18, X e XI); 'coordenar a rede estadual de laboratórios e hemocentros' é ESTADO (art. 17, VIII, enquanto Município gere laboratórios e hemocentros municipais, art. 18, VIII); e 'elaborar normas para regular relações com privados / aprovar valores no CNS' é DIREÇÃO NACIONAL (art. 16, XIV e art. 26)."
   },
   {
     "id": "MS-SUS-110",
     "edital": "ms403",
     "simulado": 1,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.080/1990 — Assistência Terapêutica Integral e PCDT (Arts. 19-M e 19-N)",
+    "assunto": "Lei nº 8.080/1990 — Assistência Terapêutica Integral, Falta de PCDT e Pactuação (Arts. 19-M a 19-U)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Nos termos dos arts. 19-M e 19-N da Lei nº 8.080/1990, a assistência terapêutica integral no âmbito do Sistema Único de Saúde (SUS) consiste em:",
+    "enunciado": "A respeito do Capítulo VIII da Lei nº 8.080/1990 (arts. 19-M a 19-U), que dispõe sobre a assistência terapêutica e a incorporação de tecnologia em saúde, analise as afirmativas:\n\nI. A assistência terapêutica integral consiste na dispensação de medicamentos e produtos de interesse para a saúde cuja prescrição esteja em conformidade com as diretrizes terapêuticas definidas em protocolo clínico (ou nas relações instituídas na falta deste) e na oferta de procedimentos terapêuticos em regime domiciliar, ambulatorial e hospitalar constantes de tabelas elaboradas pelo gestor federal do SUS.\nII. Na falta de protocolo clínico ou de diretriz terapêutica instituído pelo Ministério da Saúde, a dispensação será realizada com base nas relações de medicamentos instituídas pelo gestor federal do SUS ou nas relações suplementares instituídas pelos gestores estaduais, distrital e municipais, observadas as competências estabelecidas na lei.\nIII. A responsabilidade financeira pelo fornecimento de medicamentos, produtos de interesse para a saúde ou procedimentos de que trata esse capítulo será pactuada na Comissão Intergestores Bipartite (CIB) de cada unidade federada.\nIV. São conceituados legalmente como produtos de interesse para a saúde as órteses, as próteses, as bolsas coletoras e os equipamentos médicos.\n\nEstão corretas:",
     "alternativas": [
-      "dispensação de medicamentos e produtos conforme diretrizes terapêuticas e oferta de procedimentos em regime domiciliar, ambulatorial e hospitalar.",
-      "padronização de órteses, próteses e insumos hospitalares de uso restrito às unidades de terapia intensiva, definida diretamente pelos Conselhos Municipais de Saúde sem norma federal.",
-      "fornecimento irrestrito de qualquer medicamento experimental ou importado sem registro sanitário nacional, desde que prescrito por médico particular conveniado a operadora privada.",
-      "dispensação de medicamentos constantes em listas estaduais independentemente de protocolos clínicos, mediante coparticipação financeira proporcional à renda familiar do usuário.",
-      "oferta de procedimentos cirúrgicos eletivos de alta complexidade em unidades hospitalares federais, excluídos os regimes de atendimento ambulatorial e de internação domiciliar."
+      "I, II e III, apenas.",
+      "II, III e IV, apenas.",
+      "I, II e IV, apenas.",
+      "I e IV, apenas.",
+      "I, II, III e IV."
     ],
-    "gabarito": 0,
-    "comentario": "A alternativa correta reproduz o art. 19-M, incisos I e II, da Lei nº 8.080/1990: a assistência terapêutica integral consiste na dispensação de medicamentos e produtos de interesse para a saúde em conformidade com diretrizes terapêuticas definidas em protocolo clínico (ou listas específicas) e na oferta de procedimentos terapêuticos em regime domiciliar, ambulatorial e hospitalar constantes de tabelas elaboradas pelo gestor federal. O art. 19-T veda dispensação de medicamento sem registro na Anvisa (ressalvada exceção legal), e as demais distorcem os regimes ou criam coparticipação vedada."
+    "gabarito": 2,
+    "comentario": "As afirmativas I (art. 19-M, I e II), II (art. 19-P) e IV (art. 19-N, I) são literais. A afirmativa III troca apenas uma sigla no art. 19-U da Lei nº 8.080/1990: a responsabilidade financeira pelo fornecimento de medicamentos, produtos ou procedimentos será pactuada na COMISSÃO INTERGESTORES TRIPARTITE (CIT), e não na CIB!"
   },
   {
     "id": "MS-SUS-111",
     "edital": "ms403",
     "simulado": 1,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.142/1990 — Conferência de Saúde e Conselho de Saúde",
+    "assunto": "Lei nº 8.142/1990 — Conferência de Saúde vs. Conselho de Saúde (Art. 1º)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "A participação da comunidade na gestão do SUS é disciplinada pela Lei nº 8.142/1990 por meio da Conferência de Saúde e do Conselho de Saúde em cada esfera de governo. Acerca dessas instâncias colegiadas, é correto afirmar que:",
+    "enunciado": "Com base exclusivamente no texto literal do art. 1º e seus parágrafos da Lei nº 8.142/1990, assinale a alternativa correta sobre as instâncias colegiadas do SUS.",
     "alternativas": [
-      "as decisões deliberadas pelo Conselho de Saúde produzem eficácia imediata, dispensando homologação pelo chefe do poder constituído em cada esfera.",
-      "o Conselho de Saúde reúne-se ordinariamente a cada quatro anos com os segmentos sociais para avaliar a situação de saúde e propor diretrizes gerais.",
-      "o Conselho de Saúde tem natureza consultiva e temporária, sendo convocado ordinariamente pelo Poder Legislativo ou pela Comissão Intergestores Regional.",
-      "a Conferência de Saúde reúne-se a cada quatro anos para avaliar a situação de saúde e propor diretrizes para a formulação da política nos níveis correspondentes.",
-      "a Conferência de Saúde possui caráter permanente e deliberativo, reunindo-se mensalmente para homologar a movimentação financeira do fundo de saúde."
+      "O Conselho Nacional de Secretários de Saúde (CONASS) e o Conselho Nacional de Secretários Municipais de Saúde (CONASEMS) terão representação assegurada nos Conselhos Estaduais de Saúde e na Comissão Intergestores Tripartite.",
+      "As Conferências de Saúde terão sua organização e normas de funcionamento definidas em decreto do Poder Executivo, enquanto os Conselhos de Saúde terão suas normas definidas em regimento próprio aprovado pela respectiva Casa Legislativa.",
+      "A Conferência de Saúde reunir-se-á a cada quatro anos para formular estratégias e controlar a execução da política de saúde nos níveis correspondentes, convocada ordinariamente pelo Conselho de Saúde ou, extraordinariamente, pelo Poder Executivo.",
+      "A Conferência de Saúde reunir-se-á a cada quatro anos para avaliar a situação de saúde e propor as diretrizes para a formulação da política de saúde nos níveis correspondentes, convocada pelo Poder Executivo ou, extraordinariamente, por esta ou pelo Conselho de Saúde.",
+      "O Conselho de Saúde, em caráter permanente e deliberativo, atua na formulação de estratégias e no controle da execução da política de saúde, cujas decisões serão homologadas pelo dirigente máximo do órgão de direção única do SUS em cada esfera."
     ],
     "gabarito": 3,
-    "comentario": "A alternativa correta reproduz o art. 1º, § 1º, da Lei nº 8.142/1990 (Conferência de Saúde a cada 4 anos para avaliar a situação de saúde e propor diretrizes). As duas primeiras invertem as atribuições da Conferência e do Conselho; a quarta erra porque o Conselho tem caráter permanente e deliberativo (art. 1º, § 2º); e a quinta erra porque as decisões do Conselho serão homologadas pelo chefe do poder legalmente constituído em cada esfera de governo."
+    "comentario": "Olhe o nível dos distratores: (1) a segunda inverte a função da Conferência ('avaliar situação e propor diretrizes') com a do Conselho ('formular estratégias e controlar execução') e inverte quem convoca ordinária/extraordinariamente; (2) a terceira troca 'chefe do poder legalmente constituído em cada esfera do governo' (Presidente/Governador/Prefeito) por 'dirigente máximo do órgão de direção única do SUS' (Ministro/Secretário de Saúde) — pegadinha clássica!; (3) a quarta viola o § 5º (AMBOS têm organização e normas em regimento próprio, aprovadas pelo respectivo CONSELHO); e (4) a quinta troca 'Conselho Nacional de Saúde' (art. 1º, § 3º) por 'Conselhos Estaduais de Saúde'."
   },
   {
     "id": "MS-SUS-112",
     "edital": "ms403",
     "simulado": 1,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.142/1990 — Paridade, Representação no CNS e Regimento (Art. 1º, §§ 2º a 5º)",
+    "assunto": "Lei nº 8.142/1990 — Controle Social, Paridade, Homologação e Regimento (Art. 1º, §§ 2º a 5º)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Considerando estritamente as disposições literais da Lei nº 8.142/1990 sobre a composição, a representação e o funcionamento dos Conselhos e das Conferências de Saúde, assinale a alternativa correta.",
+    "enunciado": "Sobre o Conselho de Saúde e a Conferência de Saúde previstos no art. 1º, §§ 2º a 5º, da Lei nº 8.142/1990, informe se é verdadeiro (V) ou falso (F):\n\n( ) O Conselho de Saúde é órgão colegiado composto por representantes do governo, prestadores de serviço, profissionais de saúde e usuários, atuando inclusive nos aspectos econômicos e financeiros da execução da política de saúde.\n( ) A representação dos usuários nos Conselhos de Saúde será paritária em relação ao conjunto dos demais segmentos, não se estendendo essa exigência legal de paridade às Conferências de Saúde.\n( ) O Conselho Nacional de Secretários de Saúde (CONASS) e o Conselho Nacional de Secretários Municipais de Saúde (CONASEMS) terão representação no Conselho Nacional de Saúde.\n( ) As Conferências de Saúde e os Conselhos de Saúde terão sua organização e normas de funcionamento definidas em regimento próprio, aprovadas pelo respectivo Conselho.\n\nA sequência correta é:",
     "alternativas": [
-      "Os profissionais de saúde e os prestadores de serviço detêm representação paritária entre si que exclui representantes do governo das deliberações sobre aspectos econômicos e financeiros.",
-      "A organização e as normas de funcionamento das Conferências de Saúde e dos Conselhos de Saúde são fixadas por resolução do Ministério da Saúde, dispensada aprovação pelo respectivo Conselho.",
-      "A representação dos usuários nos Conselhos de Saúde e Conferências será paritária em relação ao conjunto dos demais segmentos, tendo o CONASS e o CONASEMS representação no Conselho Nacional de Saúde.",
-      "A representação dos usuários nos Conselhos de Saúde corresponderá a um terço das vagas do colegiado, ficando a definição do regimento interno a cargo de decreto privativo do Poder Executivo.",
-      "O CONASS e o CONASEMS possuem assento nas Comissões Intergestores Bipartite e Tripartite, mas não dispõem de representação assegurada por lei no Conselho Nacional de Saúde."
+      "F - V - V - V.",
+      "V - V - V - F.",
+      "V - F - V - V.",
+      "V - F - F - V.",
+      "V - V - F - V."
     ],
     "gabarito": 2,
-    "comentario": "A alternativa correta combina fielmente os §§ 3º e 4º do art. 1º da Lei nº 8.142/1990: a representação dos usuários nos Conselhos de Saúde e Conferências será paritária em relação ao conjunto dos demais segmentos (§ 4º), e o CONASS e o CONASEMS terão representação no Conselho Nacional de Saúde (§ 3º). As demais contrariam a paridade, negam a representação no CNS, excluem o governo do controle econômico-financeiro (§ 2º) ou violam o § 5º (regimento próprio aprovado pelo respectivo Conselho)."
+    "comentario": "A sequência correta é V - F - V - V. O 2º item cai numa armadilha muito cobrada sobre o art. 1º, § 4º, da Lei nº 8.142/1990: o texto legal diz expressamente que 'A representação dos usuários nos Conselhos de Saúde E CONFERÊNCIAS será paritária em relação ao conjunto dos demais segmentos' (estende-se, sim, às Conferências!). Note também a sutileza verdadeira do 4º item (§ 5º): o regimento próprio TANTO da Conferência quanto do Conselho é aprovado pelo respectivo CONSELHO!"
   },
   {
     "id": "MS-SUS-113",
     "edital": "ms403",
     "simulado": 1,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.142/1990 — Requisitos para recebimento de recursos (Art. 4º)",
+    "assunto": "Lei nº 8.142/1990 — Os Seis Requisitos do Art. 4º e Remissão Legal",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "De acordo com o art. 4º da Lei nº 8.142/1990, para receberem os recursos previstos no art. 3º destinados à cobertura de ações e serviços de saúde, os Municípios, os Estados e o Distrito Federal deverão contar com determinados requisitos. NÃO consta no rol legal do art. 4º dessa lei:",
+    "enunciado": "Nos termos do art. 4º da Lei nº 8.142/1990, para receberem os recursos de que trata o art. 3º da mesma lei, os Municípios, os Estados e o Distrito Federal deverão contar com seis requisitos expressos. Assinale a alternativa que apresenta uma exigência DIVERGENTE da literalidade do art. 4º.",
     "alternativas": [
-      "Aprovação prévia das contas anuais do chefe do Poder Executivo pelo Tribunal de Contas da União antes de cada parcela mensal.",
-      "Contrapartida de recursos para a saúde no respectivo orçamento e Comissão de elaboração do Plano de Carreira, Cargos e Salários.",
-      "Conselho de Saúde, com composição paritária de acordo com o disposto na legislação e no regulamento aplicável.",
-      "Plano de Saúde e relatórios de gestão que permitam o controle financeiro e operacional previsto na Lei nº 8.080/1990.",
-      "Fundo de Saúde regularmente instituído na respectiva esfera de governo para recebimento e movimentação dos recursos."
+      "Plano de Carreira, Cargos e Salários (PCCS) devidamente implantado por lei específica no prazo máximo de três anos, contado da instituição do respectivo Fundo de Saúde.",
+      "Administração dos recursos concernentes, respectivamente, pelos Estados ou pela União, na hipótese de não atendimento dos requisitos pelos Municípios, pelos Estados ou pelo Distrito Federal.",
+      "Plano de saúde e contrapartida de recursos para a saúde no respectivo orçamento.",
+      "Fundo de Saúde e Conselho de Saúde, com composição paritária de acordo com o Decreto nº 99.438, de 7 de agosto de 1990.",
+      "Relatórios de gestão que permitam o controle de que trata o § 4º do art. 33 da Lei nº 8.080, de 19 de setembro de 1990."
     ],
     "gabarito": 0,
-    "comentario": "A alternativa correta aponta o requisito inexistente no art. 4º da Lei nº 8.142/1990: a lei não condiciona cada repasse mensal à aprovação prévia das contas anuais do prefeito ou governador pelo TCU. Os seis incisos do art. 4º exigem exatamente: I - Fundo de Saúde; II - Conselho de Saúde (composição paritária); III - plano de saúde; IV - relatórios de gestão; V - contrapartida no orçamento; e VI - Comissão de elaboração do PCCS (prazo de 2 anos para implantação)."
+    "comentario": "Pegadinha dupla no inciso VI do art. 4º da Lei nº 8.142/1990: primeiro, o requisito literal é contar com 'COMISSÃO de elaboração do Plano de Carreira, Cargos e Salários (PCCS)', previsto o prazo de DOIS ANOS (e não três anos!) para sua implantação! Todas as demais alternativas reproduzem literalmente os incisos I a V e o parágrafo único do art. 4º (inclusive a referência expressa ao Decreto nº 99.438/1990 e ao § 4º do art. 33 da Lei nº 8.080/1990)."
   },
   {
     "id": "MS-SUS-114",
     "edital": "ms403",
     "simulado": 1,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.142/1990 — Aplicação dos Recursos do Art. 2º, Inciso IV e Parágrafo Único",
+    "assunto": "Lei nº 8.142/1990 — Alocação dos Recursos do Fundo Nacional de Saúde (Art. 2º)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Nos termos do art. 2º, parágrafo único, da Lei nº 8.142/1990, os recursos do Fundo Nacional de Saúde alocados como cobertura das ações e serviços de saúde a serem implementados pelos Municípios, Estados e Distrito Federal (inciso IV) serão destinados:",
+    "enunciado": "Acerca da alocação dos recursos do Fundo Nacional de Saúde (FNS) disciplinada no art. 2º e seu parágrafo único da Lei nº 8.142/1990, analise as afirmativas:\n\nI. Os recursos do FNS serão alocados como despesas de custeio e de capital do Ministério da Saúde, seus órgãos e entidades, da administração direta e indireta.\nII. Os recursos do FNS serão alocados como investimentos previstos em lei orçamentária, de iniciativa do Poder Legislativo e aprovados pelo Congresso Nacional, bem como investimentos previstos no Plano Quinquenal do Ministério da Saúde.\nIII. Os recursos do FNS alocados para cobertura das ações e serviços de saúde a serem implementados pelos Municípios, Estados e Distrito Federal destinar-se-ão exclusivamente ao custeio assistencial ambulatorial e hospitalar, vedada sua aplicação em investimentos na rede de serviços.\n\nEstá correto o que se afirma em:",
     "alternativas": [
-      "a investimentos previstos no Plano Quinquenal do Ministério da Saúde destinados à manutenção da sede central do órgão federal.",
-      "a investimentos na rede de serviços, à cobertura assistencial ambulatorial e hospitalar e às demais ações de saúde.",
-      "à concessão de subvenções econômicas para hospitais privados com fins lucrativos situados em regiões de baixa densidade demográfica.",
-      "ao financiamento de obras de infraestrutura urbana de mobilidade e ao custeio de programas de merenda escolar na rede municipal.",
-      "ao pagamento de despesas de custeio administrativo do Ministério da Saúde e à amortização de encargos da dívida previdenciária federal."
+      "I e III, apenas.",
+      "I e II, apenas.",
+      "II e III, apenas.",
+      "I, II e III.",
+      "I, apenas."
     ],
     "gabarito": 1,
-    "comentario": "A alternativa correta reproduz a literalidade do parágrafo único do art. 2º da Lei nº 8.142/1990: os recursos referidos no inciso IV do art. 2º serão destinados a investimentos na rede de serviços, à cobertura assistencial ambulatorial e hospitalar e às demais ações de saúde. As demais confundem com os incisos I e III do art. 2º (despesas próprias do MS) ou listam destinações vedadas."
+    "comentario": "I e II reproduzem literalmente os incisos I, II e III do art. 2º da Lei nº 8.142/1990. A afirmativa III contradiz frontalmente o parágrafo único do art. 2º: os recursos referidos no inciso IV (cobertura de Municípios, Estados e DF) 'serão destinados a INVESTIMENTOS NA REDE DE SERVIÇOS, à cobertura assistencial ambulatorial e hospitalar e às demais ações de saúde'!"
   },
   {
     "id": "MS-SUS-115",
     "edital": "ms403",
     "simulado": 1,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.142/1990 — Destinação de recursos aos Municípios e Estados (Art. 3º)",
+    "assunto": "Lei nº 8.142/1990 — Proporção Mínima Municipal e Remanejamento Consorcial (Art. 3º)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Nos termos do art. 3º, § 2º, da Lei nº 8.142/1990, os recursos do Fundo Nacional de Saúde destinados à cobertura das ações e serviços de saúde a serem implementados pelos Municípios, Estados e Distrito Federal serão destinados na seguinte proporção:",
+    "enunciado": "Sobre a sistemática de repasse regular e automático dos recursos referidos no inciso IV do art. 2º da Lei nº 8.142/1990, prevista no art. 3º dessa lei, assinale a alternativa correta.",
     "alternativas": [
-      "pelo menos oitenta por cento aos Estados, afetando-se o restante aos Municípios.",
-      "sessenta por cento aos Estados e quarenta por cento aos Municípios, segundo o PIB local.",
-      "cinquenta por cento aos Municípios e cinquenta por cento aos Estados, em partes iguais.",
-      "noventa por cento aos Municípios das capitais e dez por cento aos demais Municípios.",
-      "pelo menos setenta por cento aos Municípios, afetando-se o restante aos Estados."
+      "Os recursos serão destinados, pelo menos setenta e cinco por cento, aos Municípios e ao Distrito Federal, afetando-se o restante aos Estados, mediante rateio aprovado previamente pelo Conselho Nacional de Saúde.",
+      "Os recursos serão destinados, pelo menos setenta por cento, aos Municípios que contem com gestão plena hospitalar, ficando as parcelas dos demais Municípios sob administração direta das respectivas Secretarias Estaduais de Saúde.",
+      "Os recursos serão destinados na razão de sessenta por cento aos Municípios e quarenta por cento aos Estados, admitido o remanejamento de parcelas entre Municípios limítrofes apenas mediante convênio homologado pela CIB.",
+      "Os recursos serão destinados, pelo menos oitenta por cento, aos Municípios, afetando-se os vinte por cento restantes ao cofinanciamento estadual das redes regionais de média e alta complexidade.",
+      "Destinam-se pelo menos setenta por cento aos Municípios e o restante aos Estados, podendo os Municípios instituir consórcio de saúde e remanejar entre si parcelas desses recursos."
     ],
     "gabarito": 4,
-    "comentario": "A alternativa correta reproduz a literalidade do art. 3º, § 2º, da Lei nº 8.142/1990: os recursos referidos no artigo serão destinados, pelo menos 70% (setenta por cento), aos Municípios, afetando-se o restante aos Estados. As demais alternativas alteram os percentuais ou invertem a prioridade municipal."
+    "comentario": "Cinco alternativas com estrutura simétrica e percentuais próximos (60%, 70%, 75%, 80%): pela literalidade do art. 3º, §§ 2º e 3º, da Lei nº 8.142/1990, destinam-se PELO MENOS 70% (setenta por cento) aos Municípios (sem restringir a 'gestão plena hospitalar'), afetando-se o restante aos Estados, e os Municípios poderão estabelecer consórcio para execução de ações e serviços de saúde, remanejando entre si parcelas desses recursos."
   },
   {
     "id": "MS-SUS-116",
     "edital": "ms403",
     "simulado": 1,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Decreto nº 7.508/2011 — Regiões de Saúde Interestaduais, Fronteiriças e Referência (Arts. 4º e 6º)",
+    "assunto": "Decreto nº 7.508/2011 — Regiões de Saúde: Instituição, Requisitos e Referência (Arts. 4º a 7º)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "De acordo com os arts. 4º e 6º do Decreto nº 7.508/2011, acerca da instituição e da função das Regiões de Saúde na organização do Sistema Único de Saúde, é correto afirmar que:",
+    "enunciado": "A respeito das Regiões de Saúde disciplinadas nos arts. 4º a 7º do Decreto nº 7.508/2011, informe se é verdadeiro (V) ou falso (F):\n\n( ) As Regiões de Saúde serão instituídas pelo Estado, em articulação com os Municípios, respeitadas as diretrizes gerais pactuadas na Comissão Intergestores Tripartite (CIT).\n( ) Poderão ser instituídas Regiões de Saúde interestaduais, compostas por Municípios limítrofes, por ato conjunto dos respectivos Estados em articulação com os Municípios.\n( ) A instituição de Regiões de Saúde situadas em áreas de fronteira com outros países deverá respeitar as normas que regem as relações internacionais, cabendo à Comissão Intergestores Bipartite (CIB) pactuar com exclusividade suas diretrizes nacionais e de financiamento.\n( ) A Região de Saúde será referência para as transferências de recursos entre os entes federativos.\n\nA sequência correta é:",
     "alternativas": [
-      "Regiões de Saúde interestaduais podem ser criadas por ato conjunto dos Estados, servindo a Região como referência para transferências entre entes.",
-      "a criação de uma Região de Saúde pelo Estado independe de articulação com os Municípios e prescinde de observância das diretrizes pactuadas na Comissão Intergestores Tripartite.",
-      "é vedada a instituição de Regiões de Saúde que envolvam Municípios de Estados distintos, devendo a pactuação interestadual ocorrer mediante convênio direto com a União.",
-      "as Regiões de Saúde servem como delimitação geográfica para fins estatísticos do Mapa da Saúde, não constituindo referência para as transferências de recursos entre os entes federativos.",
-      "a instituição de Regiões de Saúde situadas em áreas de fronteira com outros países compete diretamente ao Município limítrofe, dispensadas as normas que regem as relações internacionais."
+      "F - V - F - V.",
+      "V - V - F - V.",
+      "V - F - V - V.",
+      "V - F - F - V.",
+      "V - V - V - F."
     ],
-    "gabarito": 0,
-    "comentario": "A alternativa correta combina os arts. 4º, § 1º, e 6º do Decreto nº 7.508/2011: podem ser instituídas Regiões de Saúde interestaduais, compostas por Municípios limítrofes, por ato conjunto dos respectivos Estados em articulação com os Municípios (§ 1º), e a Região de Saúde será referência para as transferências de recursos entre os entes federativos (art. 6º). As demais negam a região interestadual, desrespeitam o § 2º (regiões fronteiriças observam normas de relações internacionais), negam o art. 6º ou afastam a articulação com Municípios e diretrizes da CIT (art. 4º, caput)."
+    "gabarito": 1,
+    "comentario": "A sequência correta é V - V - F - V. O 3º item começa verdadeiro (art. 4º, § 2º), mas escorrega na parte final ao atribuir à CIB uma competência que o art. 32, inciso III, do Decreto nº 7.508/2011 reserva EXCLUSIVAMENTE à COMISSÃO INTERGESTORES TRIPARTITE (CIT): pactuar as diretrizes nacionais, do financiamento e das questões operacionais das Regiões de Saúde situadas em fronteiras com outros países! Os demais itens reproduzem os arts. 4º (caput e § 1º) e 6º."
   },
   {
     "id": "MS-SUS-117",
     "edital": "ms403",
     "simulado": 1,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Decreto nº 7.508/2011 — Portas de Entrada do SUS",
+    "assunto": "Decreto nº 7.508/2011 — Portas de Entrada vs. Mínimo da Região de Saúde (Art. 9º vs. Art. 5º)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Nos termos do art. 9º do Decreto nº 7.508/2011, são consideradas Portas de Entrada às ações e aos serviços de saúde nas Redes de Atenção à Saúde os serviços:",
+    "enunciado": "Uma das confusões mais exploradas pela banca no Decreto nº 7.508/2011 é a troca entre os cinco componentes mínimos da Região de Saúde (art. 5º) e as quatro Portas de Entrada nas Redes de Atenção à Saúde (art. 9º). Assinale a alternativa que relaciona CORRETAMENTE ambos os institutos.",
     "alternativas": [
-      "de atenção primária, de atenção ambulatorial especializada, de assistência farmacêutica e de vigilância sanitária.",
-      "de atenção hospitalar de alta complexidade, de vigilância epidemiológica, de atenção primária e de regulação estadual.",
-      "de atenção primária, de atenção de urgência e emergência, de atenção psicossocial e especiais de acesso aberto.",
-      "de atenção primária, de atenção hospitalar geral, de vigilância em saúde e de apoio diagnóstico laboratorial.",
-      "de atenção ambulatorial especializada, de urgência e emergência, de terapia intensiva e de atenção psicossocial."
+      "Os serviços especiais de acesso aberto e a vigilância em saúde figuram simultaneamente no rol das quatro Portas de Entrada do art. 9º e nos cinco componentes mínimos exigidos pelo art. 5º para a instituição de uma Região de Saúde.",
+      "A atenção primária, a atenção de urgência e emergência, a atenção psicossocial e a assistência farmacêutica compõem as quatro Portas de Entrada originárias do art. 9º, vedada a criação de novas Portas de Entrada pelas Comissões Intergestores.",
+      "Os serviços de atenção hospitalar e os ambulatoriais especializados passam a integrar automaticamente o rol de Portas de Entrada sempre que o Município não dispuser de serviços especiais de acesso aberto instalados em seu território.",
+      "A atenção psicossocial constitui Porta de Entrada originária das Redes de Atenção à Saúde, mas não integra o rol mínimo de cinco ações e serviços exigidos pelo art. 5º para a instituição formal de uma Região de Saúde pelo Estado.",
+      "A atenção ambulatorial especializada e hospitalar e a vigilância em saúde integram o mínimo da Região de Saúde, mas não o rol originário das quatro Portas de Entrada do art. 9º, sendo a primeira referenciada."
     ],
-    "gabarito": 2,
-    "comentario": "A alternativa correta reproduz o rol taxativo do art. 9º do Decreto nº 7.508/2011: são Portas de Entrada os serviços I - de atenção primária; II - de atenção de urgência e emergência; III - de atenção psicossocial; e IV - especiais de acesso aberto (sendo possível criar novas portas mediante justificativa técnica e pactuação nas Comissões Intergestores, art. 9º, parágrafo único). As demais misturam componentes do art. 5º (Região de Saúde) ou serviços de média/alta complexidade."
+    "gabarito": 4,
+    "comentario": "Questão definitiva para nunca mais confundir o art. 5º com o art. 9º do Decreto nº 7.508/2011! Art. 5º (5 áreas da Região de Saúde): atenção primária + urgência e emergência + atenção psicossocial + atenção ambulatorial especializada e hospitalar + vigilância em saúde. Art. 9º (4 Portas de Entrada): atenção primária + urgência e emergência + atenção psicossocial + serviços especiais de acesso aberto (podendo os entes criar novas portas mediante justificativa técnica e pactuação nas Comissões Intergestores, parágrafo único). E pelo art. 10, a atenção hospitalar e ambulatorial especializada são REFERENCIADAS pelas Portas de Entrada!"
   },
   {
     "id": "MS-SUS-118",
     "edital": "ms403",
     "simulado": 1,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Decreto nº 7.508/2011 — Contrato Organizativo da Ação Pública da Saúde — COAP (Arts. 33 a 36)",
+    "assunto": "Decreto nº 7.508/2011 — Contrato Organizativo da Ação Pública da Saúde — COAP (Arts. 33 a 41)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Considerando as regras relativas à celebração, ao fundamento e ao controle do Contrato Organizativo da Ação Pública da Saúde (COAP) previstas nos arts. 33 a 39 do Decreto nº 7.508/2011, assinale a alternativa correta.",
+    "enunciado": "Acerca do Contrato Organizativo da Ação Pública da Saúde (COAP), regulamentado nos arts. 33 a 41 do Decreto nº 7.508/2011, analise as afirmativas a seguir:\n\nI. O objeto do COAP é a organização e a integração das ações e dos serviços de saúde, sob a responsabilidade dos entes federativos em uma Região de Saúde, com a finalidade de garantir a integralidade da assistência aos usuários.\nII. O COAP resultará da integração dos planos de saúde dos entes federativos na Rede de Atenção à Saúde, tendo como fundamento as pactuações estabelecidas pela Comissão Intergestores Tripartite (CIT).\nIII. As normas de elaboração e fluxos do COAP serão pactuadas pela Comissão Intergestores Bipartite (CIB), cabendo à Comissão Intergestores Regional (CIR) coordenar a sua implementação e exercer a auditoria das metas.\nIV. A humanização do atendimento do usuário será fator determinante para o estabelecimento das metas de saúde previstas no COAP.\n\nEstão corretas:",
     "alternativas": [
-      "É firmado entre a Secretaria Estadual de Saúde e os hospitais privados com fins lucrativos para substituir os contratos administrativos de prestação de serviços complementares.",
-      "Dispensa a identificação das necessidades de saúde locais e regionais e a definição de critérios de avaliação, bastando o repasse automático dos recursos federais.",
-      "Possui caráter sigiloso quanto às metas e aos indicadores de desempenho, ficando seu monitoramento restrito ao Poder Judiciário estadual e ao Ministério Público.",
-      "Compete aos Conselhos Municipais de Saúde, com exclusão do Ministério da Saúde e do Sistema Nacional de Auditoria, controlar e fiscalizar o cumprimento do COAP.",
-      "Resulta da integração dos planos de saúde dos entes federativos na Rede de Atenção à Saúde, tendo como fundamento as pactuações estabelecidas pela Comissão Intergestores Tripartite."
+      "I, II e IV, apenas.",
+      "II, III e IV, apenas.",
+      "I, II, III e IV.",
+      "I, III e IV, apenas.",
+      "I e II, apenas."
     ],
-    "gabarito": 4,
-    "comentario": "A alternativa correta reproduz o art. 34 do Decreto nº 7.508/2011: o COAP resultará da integração dos planos de saúde dos entes federativos na Rede de Atenção à Saúde, tendo como fundamento as pactuações estabelecidas pela CIT. As demais erram porque o COAP é acordo entre entes federativos (art. 33), exige transparência e publicidade, contém disposições essenciais sobre metas/indicadores/financiamento (art. 35) e tem controle de cumprimento exercido também pelo MS por meio do Sistema Nacional de Auditoria (arts. 38-39)."
+    "gabarito": 0,
+    "comentario": "I (art. 33, parágrafo único), II (art. 34) e IV (art. 38) são literais! A afirmativa III troca exatamente os órgãos do art. 39 e do art. 40 do Decreto nº 7.508/2011: as normas de elaboração e fluxos do COAP serão pactuadas pela CIT (e não pela CIB), cabendo à SECRETARIA DE SAÚDE ESTADUAL coordenar a sua implementação (e não à CIR), enquanto o controle e a fiscalização cabem ao Sistema Nacional de Auditoria e Avaliação do SUS!"
   },
   {
     "id": "MS-SUS-119",
     "edital": "ms403",
     "simulado": 1,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Decreto nº 7.508/2011 — Mapa da Saúde e Planejamento",
+    "assunto": "Decreto nº 7.508/2011 — Definições Legais e Abrangência do Mapa da Saúde (Art. 2º e Arts. 16-17)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Segundo o art. 2º, inciso V, do Decreto nº 7.508/2011, a descrição geográfica da distribuição de recursos humanos e de ações e serviços de saúde ofertados pelo SUS e pela iniciativa privada, considerando-se a capacidade instalada existente, os investimentos e o desempenho aferido a partir dos indicadores de saúde do sistema, denomina-se:",
+    "enunciado": "Sobre o Mapa da Saúde e os conceitos operacionais definidos nos arts. 2º, 16 e 17 do Decreto nº 7.508/2011, assinale a alternativa correta.",
     "alternativas": [
-      "Relatório Anual de Gestão.",
-      "Mapa da Saúde.",
-      "Protocolo Clínico Terapêutico.",
-      "Contrato Organizativo de Saúde.",
-      "Região de Saúde."
+      "O Mapa da Saúde consiste na descrição geográfica da distribuição de recursos humanos e de ações e serviços ofertados pela rede pública própria do SUS e pelas instituições privadas filantrópicas conveniadas, excluídos os estabelecimentos privados estritamente suplementares.",
+      "A Rede de Atenção à Saúde define-se como o espaço geográfico contínuo constituído por agrupamentos de Municípios limítrofes delimitado a partir de identidades culturais, econômicas e sociais e infraestrutura de transportes compartilhados.",
+      "O Mapa da Saúde descreve geograficamente os recursos humanos e as ações e serviços ofertados pelo SUS e pela iniciativa privada, complementar ou não ao SUS, considerando capacidade instalada, investimentos e indicadores.",
+      "Os Serviços Especiais de Acesso Aberto correspondem às unidades ambulatoriais especializadas de média complexidade que atendem mediante referenciamento prévio da atenção primária, compondo a retaguarda do Mapa da Saúde.",
+      "O Mapa da Saúde é atualizado bienalmente pelo Ministério da Saúde em conjunto com a RENAME, substituindo o Plano de Saúde municipal na identificação das necessidades locais para fins de repasse fundo a fundo."
     ],
-    "gabarito": 1,
-    "comentario": "A alternativa correta reproduz o art. 2º, inciso V, do Decreto nº 7.508/2011 (Mapa da Saúde). Atenção à pegadinha frequente: o Mapa da Saúde abrange tanto as ações e serviços ofertados pelo SUS quanto os ofertados pela INICIATIVA PRIVADA. As demais designam outros instrumentos ou conceitos distintos."
+    "gabarito": 2,
+    "comentario": "Pegadinha campeã de provas (art. 2º, V c/c art. 16 do Decreto nº 7.508/2011): o Mapa da Saúde inclui os recursos humanos e as ações e serviços ofertados pelo SUS E PELA INICIATIVA PRIVADA — DE FORMA COMPLEMENTAR OU NÃO AO SUS! (Quem não leu o decreto quase sempre marca a segunda alternativa achando que o SUS só mapeia a rede privada conveniada!). A quarta confunde Serviços Especiais de Acesso Aberto (que são Portas de Entrada, art. 2º, IV e art. 9º, IV) com ambulatórios referenciados, e a quinta traz a definição de Região de Saúde (art. 2º, I), e não de Rede de Atenção à Saúde (art. 2º, VI)."
   },
   {
     "id": "MS-SUS-120",
     "edital": "ms403",
     "simulado": 1,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Decreto nº 7.508/2011 — Comissões Intergestores (CIT, CIB, CIR) e COAP",
+    "assunto": "Decreto nº 7.508/2011 — Comissões Intergestores: Vinculação e Competências (Arts. 30 a 32)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "De acordo com o art. 30 do Decreto nº 7.508/2011, acerca das Comissões Intergestores como instâncias de pactuação consensual da gestão compartilhada do SUS, assinale a alternativa correta.",
+    "enunciado": "Com relação às Comissões Intergestores disciplinadas nos arts. 30 a 32 do Decreto nº 7.508/2011, assinale a afirmativa INCORRETA.",
     "alternativas": [
-      "A CIT, a CIB e a CIR possuem composição paritária entre representantes dos usuários do SUS e gestores públicos, funcionando como órgãos deliberativos de controle social.",
-      "A CIR atua no âmbito regional vinculada diretamente ao Ministério da Saúde, competindo-lhe aprovar a incorporação de novos medicamentos e protocolos clínicos na RENAME.",
-      "A CIB atua no âmbito da União vinculada ao Conselho Nacional de Saúde, enquanto a CIT coordena as ações regionais vinculada às Secretarias Municipais de Saúde das capitais.",
-      "A CIT vincula-se ao Ministério da Saúde (União), enquanto a CIB (Estado) e a CIR (âmbito regional) vinculam-se à Secretaria Estadual de Saúde.",
-      "As pactuações celebradas no âmbito da CIT, da CIB e da CIR têm natureza meramente consultiva, dependendo de homologação prévia do Poder Judiciário para produzir efeitos."
+      "As Comissões Intergestores pactuarão a organização e o funcionamento das ações e serviços de saúde integrados em redes de atenção à saúde, sendo a CIT vinculada ao Ministério da Saúde no âmbito da União e a CIB vinculada à Secretaria Estadual de Saúde no âmbito do Estado.",
+      "Serão pactuadas nas Comissões Intergestores, entre outras matérias, as diretrizes gerais sobre Regiões de Saúde, integração de limites geográficos, referência e contrarreferência e demais aspectos vinculados à integração das ações e serviços de saúde entre os entes federativos.",
+      "Compete exclusivamente à Comissão Intergestores Tripartite (CIT) pactuar as diretrizes gerais para a composição da RENASES e os critérios para o planejamento integrado das ações e serviços de saúde da Região de Saúde em razão do compartilhamento da gestão.",
+      "A Comissão Intergestores Regional (CIR), no âmbito regional, vincula-se administrativamente e operacionalmente ao consórcio público de saúde constituído pelos Municípios integrantes da Região de Saúde, devendo observar as diretrizes da CIT.",
+      "Nas Comissões Intergestores, os gestores públicos de saúde poderão ser representados pelo Conselho Nacional de Secretários de Saúde (CONASS), pelo Conselho Nacional de Secretarias Municipais de Saúde (CONASEMS) e pelo Conselho Estadual de Secretarias Municipais de Saúde (COSEMS)."
     ],
     "gabarito": 3,
-    "comentario": "A alternativa correta reproduz o art. 30, incisos I a III, do Decreto nº 7.508/2011: CIT (âmbito da União, vinculada ao MS), CIB (âmbito do Estado, vinculada à SES) e CIR (âmbito regional, vinculada à SES para efeitos administrativos e operacionais — detalhe clássico de prova!). As demais confundem Comissões Intergestores (só gestores) com Conselhos de Saúde (têm usuários), invertem vinculações ou negam o caráter pactuado consensual."
+    "comentario": "A alternativa INCORRETA traz duas armadilhas clássicas sobre o art. 30, inciso III, do Decreto nº 7.508/2011: a CIR vincula-se à SECRETARIA ESTADUAL DE SAÚDE (e não a consórcio público municipal!) para efeitos administrativos e operacionais, devendo observar as diretrizes da CIB (e não diretamente da CIT, conforme a redação literal do inciso III)! Todas as demais alternativas reproduzem literalmente o art. 30 (caput, I, II e parágrafo único), o art. 31, II e o art. 32, I e II."
   },
   {
     "id": "MS-SUS-121",
     "edital": "ms403",
     "simulado": 1,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Decreto nº 1.232/1994 — Critérios Transitórios do Ministério da Saúde (Art. 2º, § 2º)",
+    "assunto": "Decreto nº 1.232/1994 — Regra Transitória e Condições de Habilitação (Arts. 1º e 2º)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Nos termos do art. 2º, § 2º, do Decreto nº 1.232/1994, enquanto não forem estabelecidas, com base nas características epidemiológicas e de organização dos serviços assistenciais previstas no art. 35 da Lei nº 8.080/1990, as normas operacionais do SUS para fins de transferência de recursos aos Municípios, prevalecerão:",
+    "enunciado": "Sobre a disciplina das transferências regulares e automáticas estabelecida nos arts. 1º e 2º do Decreto nº 1.232/1994, analise as afirmativas:\n\nI. Os recursos do Orçamento da Seguridade Social alocados ao Fundo Nacional de Saúde e destinados à cobertura dos serviços e ações de saúde a serem implementados pelos Estados, Distrito Federal e Municípios serão a estes transferidos, obedecida a programação financeira do Tesouro Nacional, independentemente de convênio ou instrumento congênere.\nII. Enquanto não forem estabelecidas, com base nas características epidemiológicas e de organização dos serviços assistenciais previstas no art. 35 da Lei nº 8.080/1990, as normas operacionais de que trata o § 1º do art. 2º do decreto, prevalecerão os critérios estabelecidos pelo Ministério da Saúde.\nIII. A apresentação de plano de saúde aprovado pelo respectivo Conselho de Saúde, do qual conste a contrapartida de recursos no orçamento local, é exigida dos Municípios, ficando os Estados e o Distrito Federal sujeitos apenas à comprovação da existência do respectivo fundo de saúde.\n\nEstá correto o que se afirma em:",
     "alternativas": [
-      "os índices de arrecadação de ICMS apurados pela Receita Federal.",
-      "os critérios estabelecidos pelo Ministério da Saúde.",
-      "os critérios definidos unilateralmente pelo Tribunal de Contas da União.",
-      "os parâmetros aprovados pelas Assembleias Legislativas estaduais.",
-      "as diretrizes fixadas em resolução do Conselho Nacional de Justiça."
+      "I, apenas.",
+      "II e III, apenas.",
+      "I e III, apenas.",
+      "I, II e III.",
+      "I e II, apenas."
     ],
-    "gabarito": 1,
-    "comentario": "A alternativa correta reproduz a literalidade do art. 2º, § 2º, do Decreto nº 1.232/1994: enquanto não forem estabelecidas, com base nas características epidemiológicas e de organização dos serviços assistenciais previstas no art. 35 da Lei nº 8.080/1990, as normas operacionais de que trata o § 1º, prevalecerão os critérios estabelecidos pelo Ministério da Saúde. As demais atribuem essa definição transitória a órgãos estranhos ao decreto."
+    "gabarito": 4,
+    "comentario": "I e II reproduzem literalmente o art. 1º e o art. 2º, § 2º, do Decreto nº 1.232/1994. A afirmativa III falha diante do caput do art. 2º: a existência de fundo de saúde e a apresentação de plano de saúde aprovado pelo respectivo Conselho de Saúde, DO QUAL CONSTE A CONTRAPARTIDA DE RECURSOS NO ORÇAMENTO DO ESTADO, DO DISTRITO FEDERAL OU DO MUNICÍPIO, aplicam-se às TRÊS esferas recebedoras (Estados, DF e Municípios)!"
   },
   {
     "id": "MS-SUS-122",
     "edital": "ms403",
     "simulado": 1,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Decreto nº 1.232/1994 — Requisitos para transferência de recursos (Art. 2º)",
+    "assunto": "Decreto nº 1.232/1994 — Exigências para Transferência aos Municípios (Art. 2º, caput e § 1º)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "De acordo com o art. 2º (caput e § 1º) do Decreto nº 1.232/1994, a transferência regular e automática de recursos do Fundo Nacional de Saúde aos Municípios relaciona-se às seguintes exigências, EXCETO:",
+    "enunciado": "Nos termos estritos do art. 2º, caput e § 1º, do Decreto nº 1.232/1994, a transferência regular e automática de recursos pelo Fundo Nacional de Saúde aos Municípios exige o cumprimento cumulativo das seguintes condições, EXCETO:",
     "alternativas": [
-      "existência de fundo de saúde regularmente instituído no âmbito do ente federativo beneficiário.",
-      "apresentação de plano de saúde aprovado pelo respectivo Conselho de Saúde, constando a contrapartida orçamentária.",
-      "existência de rede própria ou contratada de serviços de saúde apta a propiciar a atenção integral à população.",
-      "instalação de Comissão de Controle Interno Municipal vinculada diretamente à Câmara de Vereadores local.",
-      "indicação, pelas Comissões Bipartites, da relação de Municípios aptos após consolidação dos planos municipais."
+      "existência de rede própria ou contratada de serviços de saúde apta a propiciar a atenção integral à saúde da população, segundo diretrizes fixadas pelas normas operacionais do SUS.",
+      "apresentação de plano de saúde aprovado pelo respectivo Conselho de Saúde, do qual conste a contrapartida de recursos no Orçamento do Município.",
+      "aprovação prévia da programação anual de desembolso pela Comissão Intergestores Regional (CIR) e certificação semestral de adimplência no SIOPS pelo Tribunal de Contas do Estado.",
+      "consolidação dos planos municipais de saúde na esfera regional e estadual e indicação da relação de Municípios pelas Comissões Bipartites.",
+      "existência de fundo de saúde regularmente instituído."
     ],
-    "gabarito": 3,
-    "comentario": "A alternativa correta aponta a exceção solicitada: o art. 2º do Decreto nº 1.232/1994 não exige a instalação de Comissão de Controle Interno Municipal vinculada ao Poder Legislativo local. As demais alternativas reproduzem fielmente os requisitos do caput e do § 1º do art. 2º do Decreto nº 1.232/1994."
+    "gabarito": 2,
+    "comentario": "Agora sim um distrator de exceção digno do Instituto Avalia: CIR e SIOPS não existiam no Decreto nº 1.232/1994 (CIR veio no Decreto nº 7.508/2011 e SIOPS foi positivado em lei na LC nº 141/2012, além de não haver 'certificação semestral prévia pelo TCE' como condição do art. 2º do Dec. 1.232). As outras quatro opções decompõem palavra por palavra o caput e o § 1º do art. 2º do Decreto nº 1.232/1994."
   },
   {
     "id": "MS-SUS-123",
     "edital": "ms403",
     "simulado": 1,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Decreto nº 1.232/1994 — Fiscalização e controle dos recursos (Art. 3º)",
+    "assunto": "Decreto nº 1.232/1994 — Fiscalização dos Recursos Transferidos pelo FNS (Art. 3º)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Segundo o art. 3º do Decreto nº 1.232/1994, os recursos transferidos pelo Fundo Nacional de Saúde serão movimentados, em cada esfera de governo, sob a fiscalização do respectivo Conselho de Saúde:",
+    "enunciado": "De acordo com a literalidade do art. 3º do Decreto nº 1.232/1994, os recursos transferidos pelo Fundo Nacional de Saúde na modalidade regular e automática serão movimentados, em cada esfera de governo:",
     "alternativas": [
-      "sob supervisão privativa do Ministério Público Estadual, dispensada a prestação de contas perante os órgãos federais.",
-      "afastando a competência fiscalizatória do Tribunal de Contas da União assim que os valores ingressam no fundo municipal.",
-      "sem prejuízo da fiscalização exercida pelos órgãos do sistema de Controle Interno do Poder Executivo e do Tribunal de Contas da União.",
-      "mediante auditoria prévia do Conselho Nacional de Saúde antes de qualquer liquidação de despesa com fornecedores locais.",
-      "substituindo a atuação do Tribunal de Contas da União e dos órgãos de Controle Interno do Poder Executivo federal."
+      "sob a fiscalização do respectivo Conselho de Saúde, sem prejuízo da fiscalização exercida pelos órgãos do sistema de Controle Interno do Poder Executivo e do Tribunal de Contas da União.",
+      "sob a fiscalização conjunta do respectivo Conselho de Saúde e da Comissão Intergestores Bipartite, sem prejuízo do controle externo exercido pelas Assembleias Legislativas e Câmaras Municipais.",
+      "sob a fiscalização do Conselho Nacional de Saúde e da Comissão Intergestores Tripartite, sem prejuízo da atuação supletiva dos Tribunais de Contas dos Estados e dos Municípios.",
+      "sob a fiscalização do Sistema Nacional de Auditoria do Ministério da Saúde, ficando a atuação do Tribunal de Contas da União restrita às transferências formalizadas mediante convênio.",
+      "sob a fiscalização do respectivo Conselho de Saúde e do Tribunal de Contas local, cessando a competência fiscalizatória do Tribunal de Contas da União após o ingresso financeiro no fundo subnacional."
     ],
-    "gabarito": 2,
-    "comentario": "A alternativa correta reproduz a literalidade do art. 3º do Decreto nº 1.232/1994: os recursos transferidos pelo FNS serão movimentados, em cada esfera de governo, sob a fiscalização do respectivo Conselho de Saúde, sem prejuízo da fiscalização exercida pelos órgãos do sistema de Controle Interno do Poder Executivo e do Tribunal de Contas da União. As demais afastam o Controle Interno/TCU ou criam exigência prévia inexistente."
+    "gabarito": 0,
+    "comentario": "Pegadinha clássica de jurisdição de controle: por se tratar de recursos federais oriundos do Orçamento da Seguridade Social / FNS (mesmo transferidos fundo a fundo, sem convênio!), o art. 3º do Decreto nº 1.232/1994 mantém expressamente a fiscalização tríplice: (1) RESPECTIVO Conselho de Saúde (local/estadual); (2) órgãos do sistema de Controle Interno do Poder Executivo; e (3) TRIBUNAL DE CONTAS DA UNIÃO (TCU — não cessa com o ingresso no fundo municipal nem fica restrito a convênios!)."
   },
   {
     "id": "MS-SUS-124",
     "edital": "ms403",
     "simulado": 1,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Decreto nº 1.232/1994 — Margens de preferência nas licitações (Art. 3º-A)",
+    "assunto": "Decreto nº 1.232/1994 — Margens de Preferência nas Contratações com Recursos do FNS (Art. 3º-A)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Com a inclusão do art. 3º-A ao Decreto nº 1.232/1994 pelo Decreto nº 12.218/2024, os editais de licitação e os contratos para a aquisição de bens manufaturados e serviços que utilizem os recursos transferidos pelo FNS na forma do art. 1º:",
+    "enunciado": "O Decreto nº 12.218/2024 acrescentou o art. 3º-A ao Decreto nº 1.232/1994, atualizando as regras de compras públicas custeadas com recursos transferidos fundo a fundo pelo Fundo Nacional de Saúde. Nos termos literais desse novo dispositivo, os editais de licitação e os contratos para a aquisição de bens manufaturados e serviços que utilizem recursos de que trata o art. 1º:",
     "alternativas": [
-      "poderão prever margens de preferência estabelecidas nas resoluções da Comissão Interministerial de Contratações Públicas (CICS).",
-      "dependem de autorização prévia do Senado Federal e do Tribunal de Contas da União para aplicar margens de preferência em compras estaduais e municipais.",
-      "ficam impedidos de adotar qualquer margem de preferência para produtos manufaturados nacionais, sob pena de nulidade do certame.",
-      "deverão contratar fornecedores estrangeiros sempre que o produto importado apresentar diferença de preço superior a cinco por cento no pregão.",
-      "admitem margens de preferência nas licitações conduzidas diretamente pelo Ministério da Saúde, vedada sua extensão a Estados, Distrito Federal e Municípios."
+      "deverão aplicar obrigatoriamente as margens de preferência normal e adicional definidas em portaria conjunta do Ministério da Saúde e do Ministério do Desenvolvimento, Indústria, Comércio e Serviços para insumos estratégicos do SUS.",
+      "deverão observar as margens de preferência pactuadas na Comissão Intergestores Tripartite (CIT) sempre que o valor estimado da contratação superar o limite de licitação internacional da Lei nº 14.133/2021.",
+      "poderão prever a aplicação de margens de preferência exclusivamente para medicamentos e equipamentos médicos produzidos no País, conforme resoluções aprovadas pela Comissão Nacional de Incorporação de Tecnologias no SUS (Conitec).",
+      "poderão prever a aplicação das margens de preferência estabelecidas nas resoluções da Comissão Interministerial de Contratações Públicas para o Desenvolvimento Sustentável (CICS), instituída pelo Decreto nº 11.890/2024.",
+      "poderão prever margens de preferência estabelecidas pela CICS apenas nas contratações centralizadas conduzidas pelo Ministério da Saúde, não se aplicando aos editais publicados por Estados e Municípios."
     ],
-    "gabarito": 0,
-    "comentario": "A alternativa correta reproduz a literalidade do art. 3º-A do Decreto nº 1.232/1994 (incluído pelo Decreto nº 12.218/2024): editais e contratos para aquisição de bens manufaturados e serviços com recursos do art. 1º poderão prever a aplicação das margens de preferência estabelecidas nas resoluções da CICS (instituída pelo Decreto nº 11.890/2024). As demais negam a faculdade, impõem compra estrangeira, exigem autorização do Senado ou restringem à União."
+    "gabarito": 3,
+    "comentario": "Cinco opções altamente técnicas sobre o Decreto nº 12.218/2024 (art. 3º-A do Decreto nº 1.232/1994): (1) é FACULTATIVO ('poderão prever', não 'deverão'); (2) abrange 'bens manufaturados e serviços' que utilizem recursos do art. 1º (ou seja, recursos transferidos a Estados, DF e Municípios, não só compras centralizadas do MS e não restrito a medicamentos!); e (3) remete às resoluções da CICS (Decreto nº 11.890/2024), e não à Conitec, CIT ou portaria conjunta."
   },
   {
     "id": "MS-SUS-125",
     "edital": "ms403",
     "simulado": 1,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Decreto nº 1.232/1994 — Consolidação dos Planos Municipais e Indicação pela CIB (Art. 2º, § 1º)",
+    "assunto": "Decreto nº 1.232/1994 — Papel das Comissões Bipartites na Habilitação Municipal (Art. 2º, § 1º)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "No procedimento previsto no art. 2º, § 1º, do Decreto nº 1.232/1994 para a efetivação das transferências de recursos do Fundo Nacional de Saúde aos Municípios, cabe às Comissões Intergestores Bipartites (CIB):",
+    "enunciado": "Segundo a redação literal do art. 2º, § 1º, do Decreto nº 1.232/1994, no fluxo de habilitação dos Municípios às transferências regulares e automáticas do Fundo Nacional de Saúde:",
     "alternativas": [
-      "nomear os representantes dos usuários nos Conselhos Municipais de Saúde quando houver vacância ou atraso na homologação do plano municipal.",
-      "editar resoluções normativas fixando os percentuais de margem de preferência para aquisição de bens manufaturados nacionais nas licitações do SUS.",
-      "executar diretamente os serviços hospitalares de média complexidade nos Municípios que ainda não instituíram fundo municipal de saúde.",
-      "julgar e aprovar anualmente as contas do Fundo Nacional de Saúde em substituição ao controle exercido pelo Congresso Nacional e pelo TCU.",
-      "indicar a relação de Municípios que, além de cumprirem as exigências do caput, contem com rede própria ou contratada apta à atenção integral."
+      "os planos municipais de saúde serão homologados pelas Comissões Intergestores Regionais (CIR), ficando a transferência do FNS condicionada à comprovação de rede hospitalar exclusivamente própria apta a propiciar atendimento de média e alta complexidade.",
+      "os planos municipais são consolidados na esfera regional e estadual, condicionando-se o repasse à indicação, pelas Comissões Bipartites, dos Municípios que cumpram o caput e tenham rede própria ou contratada apta à atenção integral.",
+      "os Municípios que contarem com fundo de saúde e plano aprovado pelo Conselho Municipal recebem os repasses diretamente do FNS, cabendo às Comissões Bipartites atuar apenas em caráter recursal quando houver suspensão de transferências pelo Ministério da Saúde.",
+      "os planos estaduais e municipais de saúde serão consolidados na esfera federal, ficando a transferência do FNS aos Estados e Municípios condicionada à indicação anual, pela Comissão Intergestores Tripartite, dos entes que cumpram os indicadores mínimos de atenção básica.",
+      "a Comissão Intergestores Bipartite consolidará os relatórios anuais de gestão municipais e definirá os valores individuais de cada parcela mensal a ser debitada à conta do Fundo Nacional de Saúde, independentemente das normas operacionais do SUS."
     ],
-    "gabarito": 4,
-    "comentario": "A alternativa correta reproduz fielmente o art. 2º, § 1º, do Decreto nº 1.232/1994: os planos municipais de saúde são consolidados na esfera regional e estadual e a transferência pelo FNS aos Municípios fica condicionada à indicação, pelas Comissões Bipartites (CIB), da relação de Municípios que cumpram as exigências do caput e contem com rede própria ou contratada apta a propiciar a atenção integral à saúde. As demais atribuem funções executivas, de controle externo, da CICS (art. 3º-A) ou de nomeação de conselheiros à CIB."
+    "gabarito": 1,
+    "comentario": "Repare nas sutilezas dos distratores frente ao art. 2º, § 1º, do Decreto nº 1.232/1994: (1) a consolidação dos planos municipais ocorre na esfera REGIONAL E ESTADUAL (não federal); (2) a indicação pela CIB refere-se à relação de MUNICÍPIOS (não Estados); (3) admite-se rede PRÓPRIA OU CONTRATADA apta a propiciar atenção integral (não exclusivamente própria!); e (4) a indicação pela CIB é condição prévia expressa no § 1º, segundo diretrizes das normas operacionais do SUS."
   },
   {
     "id": "MS-SUS-126",
     "edital": "ms403",
     "simulado": 1,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "LC nº 141/2012 — Percentuais mínimos de aplicação em ASPS (Estados, DF, Municípios e União)",
+    "assunto": "LC nº 141/2012 e CF/88 (EC nº 86/2015) — Pisos Constitucionais das Três Esferas",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Considerando a Lei Complementar nº 141/2012 (arts. 6º a 8º) e a regra constitucional vigente para a União introduzida pela Emenda Constitucional nº 86/2015 (art. 198, § 2º, I, da CF/88), os percentuais mínimos anuais de aplicação em ASPS correspondem a:",
+    "enunciado": "Um analista do Ministério da Saúde precisa verificar a conformidade da aplicação mínima anual em ações e serviços públicos de saúde (ASPS) pela União, por um Estado, por um Município e pelo Distrito Federal no exercício corrente. Considerando a Lei Complementar nº 141/2012 em conjunto com a redação vigente do art. 198, § 2º, I, da Constituição Federal (EC nº 86/2015), assinale a alternativa correta.",
     "alternativas": [
-      "12% para Estados e DF (receita corrente bruta estadual), 12% para Municípios e DF (receita tributária municipal) e 18% da Receita Corrente Líquida para a União.",
-      "12% para Estados e DF (impostos estaduais e transferências), 15% para Municípios e DF (impostos municipais e transferências) e 15% da Receita Corrente Líquida para a União.",
-      "18% para Estados e DF (impostos estaduais e transferências), 25% para Municípios e DF (impostos municipais e transferências) e 15% do Produto Interno Bruto para a União.",
-      "10% para Estados e DF (arrecadação exclusiva de ICMS), 15% para Municípios e DF (arrecadação exclusiva de IPTU e ISS) e 12% da Receita Corrente Bruta para a União.",
-      "15% para Estados e DF (impostos estaduais e transferências), 12% para Municípios e DF (impostos municipais e transferências) e 10% da Receita Corrente Líquida para a União."
+      "União: mínimo de 15% da RCL do exercício; Estados: 12% de impostos e transferências líquidas das cotas municipais; Municípios: 15% da base de impostos e transferências; e DF: 12% na base estadual e não segregável e 15% na municipal.",
+      "A União aplica no mínimo 15% da Receita Corrente Líquida do respectivo exercício, podendo deduzir desse piso as despesas com inativos do Ministério da Saúde; os Estados aplicam 12% e os Municípios 15%, computando-se no piso municipal os repasses fundo a fundo recebidos da União.",
+      "A União aplica no mínimo 12% da Receita Corrente Líquida do respectivo exercício; os Estados, 12% de impostos e transferências líquidas; os Municípios, 15% de impostos e transferências constitucionais; e o DF, 12% sobre toda a sua arrecadação de impostos estaduais e municipais.",
+      "A União aplica no mínimo 15% da Receita Corrente Líquida do exercício anterior; os Estados, 12% dos impostos estaduais sem dedução das cotas-partes municipais; os Municípios, 15% dos impostos próprios excluído o FPM; e o DF, 15% sobre os impostos não segregáveis.",
+      "A União aplica o valor empenhado no exercício anterior acrescido da variação nominal do PIB; os Estados, 12% da Receita Corrente Líquida estadual; os Municípios, 15% da Receita Corrente Líquida municipal; e o DF, 13,5% sobre o total de sua arrecadação tributária direta."
     ],
-    "gabarito": 1,
-    "comentario": "A alternativa correta reúne com precisão os percentuais vigentes: Estados e DF (parcela estadual) aplicam no mínimo 12% da arrecadação dos impostos e transferências constitucionais (art. 6º LC 141); Municípios e DF (parcela municipal) aplicam no mínimo 15% (art. 7º LC 141); e a União aplica no mínimo 15% da Receita Corrente Líquida do respectivo exercício (art. 198, § 2º, I, CF/88, redação da EC nº 86/2015, que substituiu a regra original do PIB do art. 5º da LC 141). As demais trocam percentuais ou bases de cálculo."
+    "gabarito": 0,
+    "comentario": "Questão completa de nível Analista 403 cobrindo TODAS as pegadinhas numéricas e de base: (1) União = 15% da RCL do RESPECTIVO exercício financeiro (art. 198, § 2º, I, CF — não do exercício anterior, não 12%, e sempre vedado computar inativos, art. 4º, I, LC 141); (2) Estados = 12% de impostos e transferências constitucionais, DEDUZIDAS as parcelas transferidas aos Municípios (não é sobre a RCL!); (3) Municípios = 15% de impostos e transferências (inclui FPM, exclui repasses fundo a fundo do SUS pelo art. 10); e (4) DF = 12% base estadual + 15% base municipal + 12% nos impostos que não possam ser segregados (arts. 6º, 7º e 8º da LC 141)."
   },
   {
     "id": "MS-SUS-127",
     "edital": "ms403",
     "simulado": 1,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "LC nº 141/2012 — Aplicação Mínima pelo Distrito Federal (Art. 8º)",
+    "assunto": "LC nº 141/2012 — Regras Específicas do Distrito Federal e Pisos Locais Superiores (Arts. 8º e 11)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Nos termos literais do art. 8º da Lei Complementar nº 141/2012, o Distrito Federal aplicará anualmente em ações e serviços públicos de saúde, sobre o produto da arrecadação direta dos impostos que não possam ser segregados em base estadual e em base municipal, o percentual mínimo de:",
+    "enunciado": "Com base nos arts. 6º a 11 da Lei Complementar nº 141/2012, analise as afirmativas a seguir:\n\nI. O Distrito Federal aplicará, anualmente, em ações e serviços públicos de saúde, no mínimo, 12% do produto da arrecadação direta dos impostos que não possam ser segregados em base estadual e em base municipal.\nII. Os Estados, o Distrito Federal e os Municípios deverão observar o disposto nas respectivas Constituições ou Leis Orgânicas sempre que os percentuais nelas estabelecidos forem superiores aos fixados na LC nº 141/2012 para aplicação em ASPS.\nIII. Para efeito da apuração da aplicação dos recursos mínimos estabelecidos na LC nº 141/2012, serão consideradas as despesas com ASPS custeadas com receitas de taxas, contribuições de melhoria e transferências voluntárias celebradas entre entes federativos.\n\nEstá correto o que se afirma em:",
     "alternativas": [
-      "10% (dez por cento), sujeito à revisão quadrienal pela Câmara Legislativa.",
-      "13,5% (treze vírgula cinco por cento), correspondente à média estadual e municipal.",
-      "12% (doze por cento), nos termos expressos do art. 8º da Lei Complementar.",
-      "18% (dezoito por cento), em paridade com o mínimo constitucional da área de educação.",
-      "15% (quinze por cento), em equivalência direta ao percentual fixado aos Municípios."
+      "I, apenas.",
+      "I e II, apenas.",
+      "I, II e III.",
+      "I e III, apenas.",
+      "II e III, apenas."
     ],
-    "gabarito": 2,
-    "comentario": "A alternativa correta reproduz a pegadinha literal do art. 8º da LC nº 141/2012: o Distrito Federal aplicará, anualmente, em ASPS, no mínimo 12% (doze por cento) do produto da arrecadação direta dos impostos que não possam ser segregados em base estadual e em base municipal (além de 12% sobre a base estadual e 15% sobre a base municipal segregável, nos termos dos arts. 6º e 7º). Muitos candidatos erram marcando 15% ou a média 13,5%."
+    "gabarito": 1,
+    "comentario": "I (art. 8º) e II (art. 11) são literais! A afirmativa III viola o art. 10 c/c art. 4º, IV e IX, da LC nº 141/2012: para efeito da apuração dos recursos mínimos constitucionais, consideram-se apenas as despesas com ASPS custeadas com a receita resultante dos IMPOSTOS e TRANSFERÊNCIAS CONSTITUCIONAIS previstos nos arts. 6º a 9º (excluídas taxas, tarifas e transferências voluntárias ou fundo a fundo oriundas de outros entes)."
   },
   {
     "id": "MS-SUS-128",
     "edital": "ms403",
     "simulado": 1,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "LC nº 141/2012 — Descumprimento do Mínimo e Condicionamento de Repasses (Art. 26)",
+    "assunto": "LC nº 141/2012 — Condicionamento de Transferências Constitucionais (Art. 26)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Nos termos do art. 26 da Lei Complementar nº 141/2012 (c/c art. 160, parágrafo único, II, da CF/88), verificado o descumprimento do percentual mínimo de aplicação em ações e serviços públicos de saúde por Estado, Distrito Federal ou Município, sem prejuízo da obrigação de compensação no exercício seguinte, a legislação prevê:",
+    "enunciado": "Nos termos do art. 26 da Lei Complementar nº 141/2012 (regulamentando o art. 160, parágrafo único, II, da CF/88), para fins de efetivação do condicionamento da entrega de recursos de transferências constitucionais (como FPE e FPM) em razão do descumprimento da aplicação dos percentuais mínimos em saúde por Estado, Distrito Federal ou Município:",
     "alternativas": [
-      "a conversão automática do déficit apurado em empréstimo compulsório cobrado dos contribuintes do ente federativo no exercício subsequente.",
-      "a intervenção militar federal imediata na Secretaria de Saúde local, decretada diretamente pelo Ministro da Saúde sem controle judicial.",
-      "a transferência provisória da arrecadação do ICMS e do ISS para a conta do Fundo Nacional de Saúde até a aprovação de nova Lei Orçamentária.",
-      "a dispensa definitiva da entrega de recursos do Fundo Nacional de Saúde ao ente inadimplente pelo prazo fixo de quatro anos.",
-      "o condicionamento da entrega de recursos constitucionais (FPE/FPM) e a restrição a transferências voluntárias."
+      "a União reterá definitivamente as cotas do FPE ou do FPM equivalentes ao déficit apurado e as incorporará ao orçamento próprio do Fundo Nacional de Saúde para financiamento federal direto de programas estratégicos.",
+      "o bloqueio alcançará simultaneamente as cotas do FPE ou do FPM e os repasses regulares fundo a fundo do Ministério da Saúde destinados à atenção primária e à vigilância em saúde até a quitação integral do passivo.",
+      "os valores retidos das transferências constitucionais do Município inadimplente serão transferidos automaticamente ao Fundo Estadual de Saúde para aplicação supletiva pelo prazo mínimo de dois exercícios financeiros.",
+      "dependerá de comprovação via SIOPS ou decisão de Tribunal de Contas, destinando-se os recursos condicionados à conta específica do Fundo de Saúde do próprio ente inadimplente para aplicação em ASPS.",
+      "o condicionamento somente poderá ser aplicado após o trânsito em julgado de ação civil pública de improbidade administrativa proposta pelo Ministério Público Federal contra o chefe do Poder Executivo local."
     ],
-    "gabarito": 4,
-    "comentario": "A alternativa correta reflete o art. 26 da LC nº 141/2012 combinado com o art. 160, parágrafo único, II, da CF/88: o descumprimento do mínimo constitucional em saúde sujeita o ente ao condicionamento da entrega de recursos constitucionais (FPE/FPM) e à suspensão/restrição de transferências voluntárias da União, além da obrigatoriedade de compensação da diferença no exercício imediatamente subsequente (art. 25). As demais inventam penalidades estranhas à lei."
+    "gabarito": 3,
+    "comentario": "Compare este nível com a versão antiga: ZERO caricatura e 5 opções altamente técnicas! Conforme o art. 26 (§§ 1º a 4º) da LC nº 141/2012, o condicionamento da entrega de recursos constitucionais (art. 159 CF — FPE/FPM) NÃO significa confiscar o dinheiro para o FNS nem enviá-lo ao Estado (isso é regra do art. 4º da Lei 8.142 para recursos do FNS, não para FPM!), nem permite bloquear transferências fundo a fundo do SUS (vedado pelo art. 22!), nem exige trânsito em julgado judicial: a parcela condicionada da transferência constitucional é direcionada para depósito na conta específica do FUNDO DE SAÚDE DO PRÓPRIO ENTE para garantir a aplicação do montante faltante em ASPS!"
   },
   {
     "id": "MS-SUS-129",
     "edital": "ms403",
     "simulado": 1,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "LC nº 141/2012 — Vedação de Contrapartida Adicional nas Transferências Fundo a Fundo (Art. 22)",
+    "assunto": "LC nº 141/2012 — Transferência Obrigatória e Vedação de Restrição ou Contrapartida (Art. 22)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Nos termos do art. 22 da Lei Complementar nº 141/2012, no que diz respeito às transferências regulares e automáticas de recursos de saúde da União para Estados, Distrito Federal e Municípios, e dos Estados para os Municípios, é correto afirmar que:",
+    "enunciado": "Acerca do regime jurídico das transferências fundo a fundo de recursos da União destinados a ações e serviços públicos de saúde, o art. 22 da Lei Complementar nº 141/2012 estabelece que:",
     "alternativas": [
-      "é vedada a restrição à entrega desses recursos e a exigência de contrapartida específica, ressalvado o mínimo constitucional.",
-      "os Estados podem reter as transferências regulares aos Municípios sempre que houver divergência partidária ou atraso na entrega de obras de infraestrutura viária.",
-      "a transferência de recursos dos Estados aos Municípios independe de previsão orçamentária e exige a celebração de convênio individualizado para cada programa assistencial.",
-      "os recursos transferidos fundo a fundo podem ser livremente contingenciados pelo Tesouro Nacional caso haja queda na arrecadação de contribuições previdenciárias.",
-      "cada repasse fundo a fundo da União exige contrapartida financeira adicional mínima de trinta por cento em dinheiro depositada previamente pelo Município beneficiário."
+      "as transferências fundo a fundo do Ministério da Saúde equiparam-se às transferências voluntárias da Lei de Responsabilidade Fiscal, ficando suspensas automaticamente quando o ente subnacional ultrapassar o limite prudencial de despesa com pessoal.",
+      "os recursos transferidos na modalidade regular e automática constituem receita originária desvinculada do ente recebedor, podendo o Poder Executivo local contingenciá-los temporariamente para cumprimento de meta de resultado primário.",
+      "a vedação de restrição à entrega aplica-se exclusivamente aos recursos destinados ao custeio da atenção básica, admitindo-se a suspensão por inadimplência tributária nos repasses de média e alta complexidade e de vigilância em saúde.",
+      "a entrega regular dos recursos federais do art. 198, § 3º, II, da CF/88 exige comprovação prévia de adimplência fiscal do Município no CAUC/SIAFI e depósito de contrapartida específica de dez por cento para cada bloco de financiamento.",
+      "é vedada restrição à entrega desses recursos regulares e automáticos — considerados transferência obrigatória para custeio de ASPS — e vedada exigência de contrapartida adicional além dos mínimos constitucionais."
     ],
-    "gabarito": 0,
-    "comentario": "A alternativa correta reproduz o art. 22 da LC nº 141/2012: é vedada a exigência de restrição à entrega dos recursos referidos no inciso II do § 3º do art. 198 da CF na modalidade regular e automática prevista na lei, os quais são considerados transferência obrigatória destinada ao custeio de ações e serviços públicos de saúde, sendo vedada a exigência de contrapartida específica para transferências fundo a fundo (sem prejuízo do cumprimento dos percentuais mínimos constitucionais próprios de cada ente). As demais violam o caráter obrigatório e regular desses repasses."
+    "gabarito": 4,
+    "comentario": "Essa é uma das questões mais importantes de Finanças Públicas da Saúde (art. 22 da LC nº 141/2012 c/c art. 25, § 1º, IV, 'b' da LRF): as transferências fundo a fundo do SUS têm natureza de TRANSFERÊNCIA OBRIGATÓRIA (constitucional/legal), e NÃO de transferência voluntária! Por isso, o art. 22 veda exigir restrições típicas do CAUC/LRF (como limite de pessoal ou certidão fiscal) e veda exigir contrapartida específica adicional além do cumprimento do piso constitucional próprio de 12%/15% (sem distinção entre atenção básica e MAC, e mantendo vinculação estrita às ASPS)."
   },
   {
     "id": "MS-SUS-130",
     "edital": "ms403",
     "simulado": 1,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "LC nº 141/2012 — Relatório de Gestão e audiências públicas (Art. 36)",
+    "assunto": "LC nº 141/2012 — Prazos, Conteúdo e Destinatários da Prestação de Contas (Arts. 35 e 36)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Nos termos do art. 36, § 5º, da Lei Complementar nº 141/2012, o gestor do SUS em cada ente da Federação apresentará o relatório detalhado referente ao quadrimestre anterior, em audiência pública na Casa Legislativa do respectivo ente, até o final dos meses de:",
+    "enunciado": "Sobre a periodicidade, o conteúdo mínimo e os destinatários dos instrumentos de transparência e prestação de contas previstos nos arts. 35 e 36 da Lei Complementar nº 141/2012, informe se é verdadeiro (V) ou falso (F):\n\n( ) As receitas correntes e as despesas com ASPS serão apuradas e publicadas em demonstrativo próprio que acompanhará o Relatório Resumido da Execução Orçamentária (RREO), de periodicidade bimestral.\n( ) O gestor do SUS elaborará Relatório detalhado referente ao quadrimestre anterior contendo, no mínimo, montante e fonte dos recursos aplicados, auditorias realizadas ou em fase de execução e oferta e produção de serviços cotejadas com indicadores de saúde.\n( ) O relatório quadrimestral será apresentado pelo gestor do SUS, até o final dos meses de maio, setembro e fevereiro, em audiência pública na Casa Legislativa do respectivo ente da Federação.\n( ) O Relatório de Gestão anual será enviado ao respectivo Conselho de Saúde até o final do mês de fevereiro do ano seguinte ao da execução financeira, coincidindo com a audiência pública do terceiro quadrimestre.\n\nA sequência correta é:",
     "alternativas": [
-      "março, julho e novembro.",
-      "fevereiro, junho e outubro.",
-      "janeiro, maio e setembro.",
-      "maio, setembro e fevereiro.",
-      "abril, agosto e dezembro."
+      "V - V - V - V.",
+      "F - V - V - F.",
+      "V - V - V - F.",
+      "V - F - V - F.",
+      "V - V - F - V."
     ],
-    "gabarito": 3,
-    "comentario": "A alternativa correta reproduz a literalidade do art. 36, § 5º, da LC nº 141/2012: o gestor do SUS apresentará o relatório detalhado do quadrimestre anterior em audiência pública na Casa Legislativa até o final dos meses de maio (1º quadrimestre), setembro (2º quadrimestre) e fevereiro (3º quadrimestre do ano anterior). As demais trazem combinações incorretas de meses."
+    "gabarito": 2,
+    "comentario": "Olhe que armadilha fina no 4º item (muita gente marcaria V - V - V - V!): a audiência pública do 3º quadrimestre na Casa Legislativa realmente ocorre até o final de FEVEREIRO (art. 36, § 5º), MAS o envio do Relatório de Gestão ANUAL (RAG) ao Conselho de Saúde tem prazo até o dia 30 DE MARÇO do ano seguinte ao da execução financeira (art. 36, § 1º)! Os três primeiros itens são 100% verdadeiros."
   },
   {
     "id": "MS-PORT-001",
@@ -1720,114 +1720,114 @@ window.BANCO_MS403 = [
     "edital": "ms403",
     "simulado": 2,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.080/1990 — Capital Estrangeiro na Assistência à Saúde (Art. 23)",
+    "assunto": "Lei nº 8.080/1990 — Participação de Empresas e Capitais Estrangeiros na Saúde (Art. 23)",
     "origem": "ia",
     "banca": "Inédita (Padrão IBFC)",
-    "enunciado": "Conforme o art. 23 da Lei nº 8.080/1990 (com redação dada pela Lei nº 13.097/2015), é permitida a participação direta ou indireta, inclusive controle, de empresas ou de capital estrangeiro na assistência à saúde nos casos previstos em lei, dentre os quais se inclui:",
+    "enunciado": "Nos termos do art. 23 da Lei nº 8.080/1990 (com a redação dada pela Lei nº 13.097/2015), é vedada a participação direta ou indireta de empresas ou de capitais estrangeiros na assistência à saúde, SALVO nos casos expressamente autorizados nesse dispositivo. Assinale a alternativa que indica uma hipótese NÃO contemplada na exceção legal do art. 23.",
     "alternativas": [
-      "explorar a coleta, o processamento e a comercialização onerosa de sangue humano e hemoderivados destinados à exportação para bancos privados.",
-      "assumir a gestão direta de fundos municipais de saúde em Municípios com população inferior a cinquenta mil habitantes mediante contrato de concessão.",
-      "instalar, operacionalizar ou explorar hospital geral, inclusive filantrópico, hospital especializado, policlínica, clínica geral e clínica especializada.",
-      "editar normas gerais de vigilância sanitária aplicáveis à fiscalização de portos, aeroportos e fronteiras sem participação do Ministério da Saúde.",
-      "substituir a direção estadual do SUS na coordenação de hemocentros públicos e laboratórios centrais de vigilância epidemiológica regional."
+      "Serviços de saúde mantidos, sem finalidade lucrativa, por empresas, para atendimento de seus empregados e dependentes, sem qualquer ônus para a seguridade social.",
+      "Pessoas jurídicas destinadas a instalar, operacionalizar ou explorar hospital geral, inclusive filantrópico, hospital especializado, policlínica, clínica geral e clínica especializada.",
+      "Operacionalização ou exploração de laboratórios privados de coleta, processamento e distribuição de sangue, componentes e hemoderivados para rede hospitalar suplementar.",
+      "Ações e pesquisas de planejamento familiar desenvolvidas em conformidade com as diretrizes sanitárias nacionais.",
+      "Doações de organismos internacionais vinculados à Organização das Nações Unidas, de entidades de cooperação técnica e de financiamento e empréstimos."
     ],
     "gabarito": 2,
-    "comentario": "A alternativa correta reproduz o art. 23, inciso II, da Lei nº 8.080/1990 (redação da Lei nº 13.097/2015), que autoriza a participação direta ou indireta, inclusive controle, de empresas ou capital estrangeiro para instalar, operacionalizar ou explorar hospital geral (inclusive filantrópico), hospital especializado, policlínica, clínica geral e clínica especializada (além de doações de organismos internacionais, ações/pesquisas de planejamento familiar e serviços mantidos por empresas sem fim lucrativo para seus empregados). As demais violam vedações constitucionais (comercialização de sangue, art. 199 § 4º) ou competências privativas do poder público."
+    "comentario": "As quatro hipóteses verdadeiras reproduzem literalmente os incisos I, II, III e IV do art. 23 da Lei nº 8.080/1990 (alterado pela Lei nº 13.097/2015). A exceção falsa refere-se à exploração de coleta, processamento e distribuição de sangue e hemoderivados por capital estrangeiro/comercial, matéria submetida à vedação constitucional do art. 199, § 4º, da CF/88 e não contemplada nos incisos I a IV do art. 23."
   },
   {
     "id": "MS-SUS-027",
     "edital": "ms403",
     "simulado": 2,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Decreto nº 1.232/1994 — Suspensão de Repasses",
+    "assunto": "Lei nº 8.142/1990 e Decreto nº 1.232/1994 — Inadimplência de Requisitos do Art. 4º",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia / AOCP)",
-    "enunciado": "À luz do regime jurídico das transferências regulares e automáticas previsto na Lei nº 8.142/1990 e regulamentado pelo Decreto nº 1.232/1994, caso um Município deixe de atender aos requisitos legais exigidos para o recebimento direto de recursos do Fundo Nacional de Saúde:",
+    "enunciado": "Considere que o Município Alfa e o Estado Beta deixaram de cumprir, no mesmo exercício, a exigência legal referente aos relatórios de gestão prevista no art. 4º, inciso IV, da Lei nº 8.142/1990 para o recebimento regular e automático de recursos do Fundo Nacional de Saúde. Nos termos do art. 4º, parágrafo único, da Lei nº 8.142/1990, os recursos concernentes ao Município Alfa e ao Estado Beta serão administrados:",
     "alternativas": [
-      "os recursos originalmente destinados ao Município serão repassados diretamente às entidades filantrópicas privadas sediadas na respectiva Região de Saúde.",
-      "os recursos concernentes serão administrados, respectivamente, pelo Estado ou pela União até a regularização das exigências legais pelo ente federativo.",
-      "a Comissão Intergestores Regional assumirá a titularidade temporária da conta do Fundo Municipal de Saúde mediante termo de ajuste com o Ministério Público.",
-      "o ente municipal fica impedido de celebrar novos instrumentos de pactuação no SUS pelos dois exercícios financeiros subsequentes à constatação da falha.",
-      "o saldo anual correspondente será revertido à reserva de contingência do orçamento fiscal da União para custeio de emendas parlamentares impositivas."
+      "pelo Estado no caso do Município Alfa, ficando os recursos destinados ao Estado Beta suspensos e revertidos à reserva orçamentária da Seguridade Social.",
+      "respectivamente, pelo Estado a que pertence o Município Alfa (se regular) ou pela União, no primeiro caso, e pela União, no caso do Estado Beta.",
+      "pelos respectivos Conselhos de Saúde municipal e estadual em conta bloqueada até a homologação extemporânea dos relatórios pela Comissão Intergestores Bipartite.",
+      "integralmente pelo Fundo Nacional de Saúde em ambos os casos, vedada a administração supletiva de recursos federais por qualquer Estado da Federação.",
+      "pelo consórcio público intermunicipal da Região de Saúde no caso do Município Alfa, e pela Comissão Intergestores Tripartite no caso do Estado Beta."
     ],
     "gabarito": 1,
-    "comentario": "A alternativa correta reflete o art. 4º, parágrafo único, da Lei nº 8.142/1990: o não atendimento pelos Municípios, pelos Estados ou pelo Distrito Federal dos requisitos previstos no caput implicará que os recursos concernentes sejam administrados, respectivamente, pelos Estados ou pela União, evitando a desassistência da população. As demais criam consequências inexistentes na legislação."
+    "comentario": "Aplicação cirúrgica do art. 4º, parágrafo único, da Lei nº 8.142/1990: 'O não atendimento pelos Municípios, ou pelos Estados, ou pelo Distrito Federal, dos requisitos estabelecidos neste artigo, implicará em que os recursos concernentes sejam administrados, respectivamente, pelos Estados ou pela União.' Assim, não há reversão/perda do recurso nem administração por Conselho, CIB/CIT ou exclusivamente pela União quando o Estado estiver regular."
   },
   {
     "id": "MS-SUS-028",
     "edital": "ms403",
     "simulado": 2,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "LC nº 141/2012 — Critérios de Rateio de Recursos (Art. 17)",
+    "assunto": "LC nº 141/2012 — Metodologia de Rateio da União vs. Estados (Arts. 17 e 19)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia / AOCP)",
-    "enunciado": "Conforme o art. 17 da Lei Complementar nº 141/2012, o rateio dos recursos da União vinculados a ASPS e repassados na modalidade fundo a fundo aos Estados, ao Distrito Federal e aos Municípios considerará as necessidades de saúde da população e as dimensões epidemiológica, demográfica, socioeconômica, espacial e de capacidade de oferta, observada ainda:",
+    "enunciado": "Compare as regras de pactuação e aprovação da metodologia de rateio dos recursos vinculados a ASPS previstas nos arts. 17 e 19 da Lei Complementar nº 141/2012:\n\nI. A metodologia de alocação dos recursos federais repassados fundo a fundo aos Estados, ao Distrito Federal e aos Municípios será pactuada na Comissão Intergestores Tripartite (CIT) e aprovada pelo Conselho Nacional de Saúde.\nII. A metodologia de rateio dos recursos dos Estados transferidos aos respectivos Municípios será pactuada na Comissão Intergestores Bipartite (CIB) e aprovada pelo Conselho Estadual de Saúde.\nIII. O Poder Executivo da União e o dos Estados deverão manter os respectivos Conselhos de Saúde e Tribunais de Contas informados sobre o montante de recursos previsto para transferência com base no Plano Nacional e nos Planos Estaduais de Saúde.\n\nAssinale a alternativa correta.",
     "alternativas": [
-      "a repartição em cotas nominais idênticas entre todos os municípios de uma mesma faixa populacional, desconsiderados os indicadores epidemiológicos regionais.",
-      "a prioridade absoluta aos entes federativos com maior capacidade de oferta instalada de média e alta complexidade, segundo portaria da Agência Nacional de Saúde Suplementar.",
-      "a progressiva redução das disparidades regionais, com metodologia pactuada na Comissão Intergestores Tripartite (CIT) e aprovada pelo Conselho Nacional de Saúde.",
-      "a proporcionalidade direta ao número de leitos hospitalares privados credenciados em cada Região de Saúde, conforme pactuação na Comissão Intergestores Bipartite.",
-      "a definição anual por ato unilateral do Ministério da Fazenda, mediante cálculo baseado na arrecadação tributária própria e dispensada a oitiva do Conselho Nacional de Saúde."
+      "Apenas as afirmativas I e II estão corretas.",
+      "Apenas as afirmativas II e III estão corretas.",
+      "Todas as afirmativas (I, II e III) estão corretas.",
+      "Apenas as afirmativas I e III estão corretas.",
+      "Apenas a afirmativa I está correta."
     ],
     "gabarito": 2,
-    "comentario": "A alternativa correta reproduz o art. 17, caput e § 1º, da LC nº 141/2012 (c/c art. 198, § 3º, II, da CF/88): o rateio visa à progressiva redução das disparidades regionais, com metodologia pactuada na CIT e submetida à aprovação do Conselho Nacional de Saúde. As demais violam os critérios legais de equidade regional e governança interfederativa."
+    "comentario": "As três afirmativas são inteiramente verdadeiras e espelham os arts. 17 (§§ 1º e 2º) e 19 (§ 1º) da LC nº 141/2012! Muitos candidatos desconfiam da afirmativa III por mencionar 'Conselhos de Saúde e Tribunais de Contas', mas essa obrigação consta literalmente no § 2º do art. 17 e no § 1º do art. 19 da LC nº 141/2012."
   },
   {
     "id": "MS-SUS-029",
     "edital": "ms403",
     "simulado": 2,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.080/1990 — Telessaúde (Arts. 26-A a 26-H, Lei nº 14.510/2022)",
+    "assunto": "Lei nº 8.080/1990 — Regime Jurídico da Telessaúde (Arts. 26-A a 26-H)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia / AOCP)",
-    "enunciado": "A Lei nº 14.510/2022 incluiu o Título III-A na Lei nº 8.080/1990 para disciplinar a Telessaúde em todo o território nacional. Acerca dos princípios e regras estabelecidos nos arts. 26-A a 26-H da Lei Orgânica da Saúde, assinale a alternativa correta.",
+    "enunciado": "Com relação ao Título III-A da Lei nº 8.080/1990 (arts. 26-A a 26-H, incluídos pela Lei nº 14.510/2022), que disciplina a telessaúde, assinale a afirmativa INCORRETA.",
     "alternativas": [
-      "A telessaúde tem caráter obrigatório na atenção especializada, vedada ao usuário a recusa ao atendimento remoto quando houver fila para consulta presencial.",
-      "Os atos praticados por meio de telessaúde dispensam consentimento livre e esclarecido do paciente quando vinculados a protocolos clínicos padronizados do SUS.",
-      "O exercício da telessaúde em unidade federativa diversa exige inscrição secundária ou complementar do profissional no conselho regional onde reside o paciente.",
-      "A prestação de serviços de telessaúde restringe-se às consultas médicas ambulatoriais, não abrangendo profissões como enfermagem, fisioterapia ou psicologia.",
-      "São assegurados a autonomia do profissional de saúde e o direito de recusa ao atendimento por telessaúde, com garantia de atendimento presencial sempre que solicitado."
+      "É dispensada a inscrição do prestador de serviço de telessaúde no Cadastro Nacional de Estabelecimentos de Saúde (CNES) quando se tratar de pessoa física ou empresa exclusivamente dedicada à intermediação tecnológica sem prestação direta, nos limites regulamentares, sendo vedado exigir presença física prévia em município determinado.",
+      "Ao profissional de saúde são assegurados a liberdade e a completa independência de decidir sobre a utilização ou não da telessaúde, inclusive em relação à primeira consulta, atendimento ou procedimento.",
+      "Compete aos conselhos federais de fiscalização do exercício profissional a normatização ética relativa à prestação dos serviços previstos no Título III-A, aplicando-se os padrões normativos do atendimento presencial no que não colidirem.",
+      "Ato normativo que pretenda restringir a prestação de serviço de telessaúde deverá demonstrar a imprescindibilidade da medida para que sejam evitados danos à saúde dos pacientes.",
+      "É obrigatória a inscrição secundária ou complementar do profissional de saúde no conselho regional da jurisdição onde se encontra o paciente quando os atendimentos por telessaúde tiverem caráter habitual."
     ],
     "gabarito": 4,
-    "comentario": "A alternativa correta reproduz o art. 26-A, incisos I e II, da Lei nº 8.080/1990 (incluído pela Lei nº 14.510/2022): autonomia do profissional de saúde, consentimento livre e informado do paciente, e direito de recusa ao atendimento na modalidade telessaúde, com garantia do atendimento presencial sempre que solicitado. Além disso, o art. 26-E dispensa inscrição secundária ou complementar e o art. 26-B abrange todas as profissões da saúde regulamentadas."
+    "comentario": "A alternativa INCORRETA viola diretamente o art. 26-E da Lei nº 8.080/1990, que dispensa de forma irrestrita a inscrição secundária ou complementar do profissional de saúde que exercer a profissão em outra jurisdição exclusivamente por meio da modalidade telessaúde (mesmo em caráter habitual!). As demais refletem fielmente os arts. 26-A, § 1º (inclusive primeira consulta!), 26-C, 26-F e 26-H da Lei nº 8.080/1990."
   },
   {
     "id": "MS-SUS-030",
     "edital": "ms403",
     "simulado": 2,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.080/1990 — Assistência Toxicológica (Lei nº 14.715/2023)",
+    "assunto": "Lei nº 8.080/1990 — Campo de Atuação do SUS e Alterações de 2023 (Art. 6º)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia / AOCP)",
-    "enunciado": "A Lei nº 14.715/2023 promoveu alteração expressa no art. 6º, inciso I, da Lei nº 8.080/1990 para incluir, no campo de atuação do Sistema Único de Saúde (SUS), a execução de ações de:",
+    "enunciado": "Sobre o campo de atuação do Sistema Único de Saúde definido no art. 6º da Lei nº 8.080/1990, considerando as inclusões promovidas pelas Leis nº 14.572/2023 e nº 14.715/2023, analise as afirmativas:\n\nI. Estão incluídas no campo de atuação do SUS a execução de ações de vigilância sanitária, de vigilância epidemiológica, de saúde do trabalhador, de assistência terapêutica integral (inclusive farmacêutica), de saúde bucal e de assistência toxicológica.\nII. Entende-se por assistência toxicológica o conjunto de ações e serviços de prevenção, diagnóstico e tratamento das intoxicações agudas e crônicas decorrentes da exposição a substâncias químicas, medicamentos e toxinas de animais peçonhentos e de plantas tóxicas.\nIII. Entende-se por saúde bucal o conjunto articulado de ações, restrito ao âmbito da atenção primária e das urgências odontológicas, destinado à prevenção e recuperação odontológica individual.\n\nEstá correto o que se afirma em:",
     "alternativas": [
-      "regulação de planos privados de saúde.",
-      "assistência toxicológica.",
-      "auditoria clínica hospitalar.",
-      "vigilância genômica populacional.",
-      "saúde digital suplementar."
+      "II e III, apenas.",
+      "I e II, apenas.",
+      "I e III, apenas.",
+      "I, II e III.",
+      "I, apenas."
     ],
     "gabarito": 1,
-    "comentario": "A alternativa correta aponta a inclusão promovida pela Lei nº 14.715/2023: a alínea 'f' do inciso I do art. 6º da Lei nº 8.080/1990 incorporou expressamente a assistência toxicológica ao campo de atuação do SUS (juntamente com seu conceito no § 5º do mesmo artigo). As demais alternativas trazem denominações plausíveis, porém não incluídas no art. 6º, inciso I, pela referida lei."
+    "comentario": "I e II reproduzem literalmente o art. 6º, inciso I (alíneas 'a' a 'f') e o § 5º (Lei nº 14.715/2023). A afirmativa III contém dois erros sutis frente ao § 4º do art. 6º (Lei nº 14.572/2023): a saúde bucal abrange 'TODOS OS NÍVEIS DE COMPLEXIDADE' (não é restrita à atenção primária/urgências) e garante promoção, prevenção, recuperação e REABILITAÇÃO odontológica, INDIVIDUAL E COLETIVA."
   },
   {
     "id": "MS-SUS-131",
     "edital": "ms403",
     "simulado": 2,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.080/1990 — Direção Única, Consórcios e Comissões Intersetoriais (Arts. 9º a 13)",
+    "assunto": "Lei nº 8.080/1990 — Direção Única, Consórcios, Distritos e Comissões Intersetoriais (Arts. 9º a 14)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "De acordo com os arts. 9º, 10, 12 e 13 da Lei nº 8.080/1990, no que concerne à direção do Sistema Único de Saúde, aos consórcios intermunicipais e às comissões intersetoriais, é correto afirmar que:",
+    "enunciado": "A respeito da organização, da direção e da gestão do SUS previstas nos arts. 9º a 14 da Lei nº 8.080/1990, analise as afirmativas:\n\nI. Os Municípios poderão constituir consórcios para desenvolver em conjunto as ações e os serviços de saúde que lhes correspondam, aplicando-se aos consórcios administrativos intermunicipais o princípio da direção única.\nII. No nível municipal, o Sistema Único de Saúde poderá organizar-se em distritos de forma a integrar e articular recursos, técnicas e práticas voltados para a cobertura total das ações de saúde.\nIII. As comissões intersetoriais de âmbito nacional, subordinadas ao Ministério da Saúde, terão a finalidade de articular políticas e programas de interesse para a saúde cuja execução envolva áreas compreendidas exclusivamente no âmbito interno do SUS.\nIV. Deverão ser criadas Comissões Permanentes de integração entre os serviços de saúde e as instituições de ensino profissional e superior para propor prioridades, métodos e estratégias para formação e educação continuada dos recursos humanos do SUS.\n\nEstão corretas:",
     "alternativas": [
-      "os Estados são impedidos de instituir distritos sanitários ou consórcios administrativos de saúde, cabendo tal prerrogativa privativamente à União.",
-      "a direção do SUS é exercida em cada esfera de governo de forma colegiada pelas secretarias de fazenda, educação e saúde, dispensando órgão específico único.",
-      "os Municípios poderão constituir consórcios para desenvolver em conjunto as ações e os serviços de saúde que lhes correspondam, aplicando-se a eles o princípio da direção única.",
-      "as comissões intersetoriais subordinadas ao Conselho Nacional de Saúde limitam-se à área de vigilância sanitária, excluindo alimentação, nutrição e saneamento.",
-      "as comissões intersetoriais de âmbito nacional são subordinadas diretamente ao Ministério da Fazenda e têm por finalidade exclusiva aprovar licitações hospitalares."
+      "I e IV, apenas.",
+      "I, II e III, apenas.",
+      "I, II e IV, apenas.",
+      "II, III e IV, apenas.",
+      "I, II, III e IV."
     ],
     "gabarito": 2,
-    "comentario": "A alternativa correta reproduz o art. 10, caput e § 1º, da Lei nº 8.080/1990: os Municípios poderão constituir consórcios para desenvolver em conjunto as ações e os serviços de saúde que lhes correspondam, aplicando-se aos consórcios administrativos intermunicipais o princípio da direção única. As demais erram porque o art. 9º fixa direção única em cada esfera (MS / SES / SMS) e os arts. 12 e 13 subordinam as comissões intersetoriais ao CNS, abrangendo alimentação e nutrição, saneamento e meio ambiente, vigilância sanitária, recursos humanos, ciência e tecnologia e saúde do trabalhador."
+    "comentario": "I (art. 10, caput e § 1º), II (art. 10, § 2º) e IV (art. 14) reproduzem literalmente a Lei nº 8.080/1990. A afirmativa III traz duas trocas cirúrgicas muito cobradas sobre o art. 12: as comissões intersetoriais de âmbito nacional são subordinadas ao CONSELHO NACIONAL DE SAÚDE (e não ao Ministério da Saúde!) e articulam políticas cuja execução envolva áreas NÃO COMPREENDIDAS no âmbito do SUS!"
   },
   {
     "id": "MS-SUS-132",
@@ -1837,453 +1837,453 @@ window.BANCO_MS403 = [
     "assunto": "Lei nº 8.080/1990 — Subsistema de Atenção à Saúde Indígena (Arts. 19-A a 19-H)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Nos termos dos arts. 19-A a 19-H da Lei nº 8.080/1990, sobre a organização e o financiamento do Subsistema de Atenção à Saúde Indígena (SasiSUS), assinale a alternativa correta.",
+    "enunciado": "Sobre o Subsistema de Atenção à Saúde Indígena (arts. 19-A a 19-H da Lei nº 8.080/1990), assinale a afirmativa INCORRETA.",
     "alternativas": [
-      "A participação das populações indígenas nos organismos formuladores e executores das políticas de saúde é vedada pela lei, cabendo a representação apenas à Funai.",
-      "As ações do Subsistema de Atenção à Saúde Indígena devem padronizar protocolos clínicos idênticos aos urbanos, desconsiderando a realidade local e as especificidades culturais.",
-      "O financiamento integral do Subsistema de Atenção à Saúde Indígena compete privativamente aos Municípios onde existam terras indígenas demarcadas, vedado o custeio federal.",
-      "O Subsistema de Atenção à Saúde Indígena funciona de forma desvinculada do SUS, não tendo por base os Distritos Sanitários Especiais Indígenas (DSEI) nem integração à rede de referência.",
-      "Caberá à União, com seus recursos próprios, financiar o Subsistema de Atenção à Saúde Indígena, podendo Estados, Municípios e outras instituições atuar complementarmente."
+      "As populações indígenas terão direito a participar dos organismos colegiados de formulação, acompanhamento e avaliação das políticas de saúde, tais como o Conselho Nacional de Saúde e os Conselhos Estaduais e Municipais de Saúde, quando for o caso.",
+      "O Subsistema de Atenção à Saúde Indígena deverá ser, como o SUS, descentralizado, hierarquizado e regionalizado, tendo como base os Distritos Sanitários Especiais Indígenas, cabendo ao SUS servir de retaguarda e referência ao subsistema.",
+      "Caberá à União, com seus recursos próprios, financiar o Subsistema de Atenção à Saúde Indígena, podendo os Estados, Municípios, outras instituições governamentais e não-governamentais atuar complementarmente no custeio e execução das ações.",
+      "O Subsistema de Atenção à Saúde Indígena será financiado em regime tripartite paritário pela União, pelos Estados e pelos Municípios em cujo território estejam localizadas terras indígenas regularmente homologadas.",
+      "Dever-se-á obrigatoriamente levar em consideração a realidade local e as especificidades da cultura dos povos indígenas e o modelo a ser adotado para a atenção à saúde indígena, que se deve pautar por uma abordagem diferenciada e global."
     ],
-    "gabarito": 4,
-    "comentario": "A alternativa correta reproduz os arts. 19-C e 19-E da Lei nº 8.080/1990: cabe à União, com seus recursos próprios, financiar o Subsistema de Atenção à Saúde Indígena, podendo Estados, Municípios e outras instituições governamentais e não-governamentais atuar complementarmente. As demais violam os arts. 19-F (realidade local e especificidades culturais), 19-G (base nos DSEI e articulação com o SUS) e 19-H (direito de participação das populações indígenas nos organismos colegiados)."
+    "gabarito": 3,
+    "comentario": "A alternativa INCORRETA viola o art. 19-C da Lei nº 8.080/1990: diferentemente do restante do SUS (financiamento tripartite ordinário), no Subsistema de Atenção à Saúde Indígena CABERÁ À UNIÃO, COM SEUS RECURSOS PRÓPRIOS, financiar o subsistema, atuando Estados, Municípios e outras instituições governamentais e não-governamentais apenas COMPLEMENTARMENTE (art. 19-E)! As demais reproduzem literalmente os arts. 19-C, 19-E, 19-F, 19-G e 19-H."
   },
   {
     "id": "MS-SUS-133",
     "edital": "ms403",
     "simulado": 2,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.080/1990 — Competências da União, Estados e Municípios (Arts. 16 a 18)",
+    "assunto": "Lei nº 8.080/1990 — Competências da Direção Municipal do SUS (Art. 18)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "De acordo com a repartição de competências entre as esferas de governo estabelecida nos arts. 16, 17 e 18 da Lei nº 8.080/1990, compete à direção MUNICIPAL do Sistema Único de Saúde (SUS):",
+    "enunciado": "De acordo com o art. 18 da Lei nº 8.080/1990, incluem-se entre as competências específicas da direção MUNICIPAL do Sistema Único de Saúde, EXCETO:",
     "alternativas": [
-      "controlar e fiscalizar procedimentos, produtos e substâncias de interesse para a saúde nos portos, aeroportos e fronteiras internacionais do País.",
-      "coordenar a rede estadual de laboratórios de saúde pública e hemocentros e prestar apoio técnico e financeiro aos demais entes municipais.",
-      "planejar, organizar, controlar e avaliar as ações e os serviços de saúde e gerir e executar os serviços públicos de saúde no âmbito local.",
-      "definir e coordenar os sistemas nacionais de redes integradas de alta complexidade e de vigilância epidemiológica em todo o território brasileiro.",
-      "formular, avaliar e apoiar políticas nacionais de alimentação, nutrição, medicamentos e equipamentos de interesse para a saúde em âmbito federal."
+      "gerir laboratórios públicos de saúde e hemocentros e colaborar com a União e os Estados na execução da vigilância sanitária de portos, aeroportos e fronteiras.",
+      "participar do planejamento, programação e organização da rede regionalizada e hierarquizada do SUS, em articulação com sua direção estadual.",
+      "identificar estabelecimentos hospitalares de referência e gerir sistemas públicos de alta complexidade, de referência estadual e regional.",
+      "executar serviços de vigilância epidemiológica, de vigilância sanitária, de alimentação e nutrição, de saneamento básico e de saúde do trabalhador.",
+      "planejar, organizar, controlar e avaliar as ações e os serviços de saúde e gerir e executar os serviços públicos de saúde."
     ],
     "gabarito": 2,
-    "comentario": "A alternativa correta reproduz o art. 18, inciso I, da Lei nº 8.080/1990 (competência da direção municipal do SUS). A primeira, segunda e quinta são competências da direção nacional (art. 16); a terceira é competência da direção estadual (art. 17, III e VIII)."
+    "comentario": "Cuidado máximo com os incisos VIII e IX do art. 18 vs. incisos VIII e IX do art. 17 da Lei nº 8.080/1990! Muita gente acha que 'gerir laboratórios públicos de saúde e hemocentros' ou 'colaborar na vigilância de portos/aeroportos/fronteiras' não é municipal — MAS SÃO literais do art. 18, incisos VIII e IX! O que NÃO é competência municipal (e sim da direção ESTADUAL, art. 17, IX) é 'identificar estabelecimentos hospitalares de referência e gerir sistemas públicos de alta complexidade, de referência estadual e regional'!"
   },
   {
     "id": "MS-SUS-134",
     "edital": "ms403",
     "simulado": 2,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.080/1990 — Critérios de avaliação da Conitec (Art. 19-Q)",
+    "assunto": "Lei nº 8.080/1990 — Composição, Relatório e Rito da Conitec (Arts. 19-Q e 19-R)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Conforme o art. 19-Q, § 2º, da Lei nº 8.080/1990, o relatório da Comissão Nacional de Incorporação de Tecnologias no SUS (Conitec) sobre a incorporação, a exclusão ou a alteração de tecnologias em saúde levará em consideração, necessariamente:",
+    "enunciado": "Considerando as disposições vigentes dos arts. 19-Q e 19-R da Lei nº 8.080/1990 (incluindo as alterações da Lei nº 15.120/2025), analise as afirmativas sobre a Comissão Nacional de Incorporação de Tecnologias no SUS (Conitec):\n\nI. A Conitec contará com a participação de 1 representante indicado pelo Conselho Nacional de Saúde, 1 especialista indicado pelo Conselho Federal de Medicina, 1 especialista indicado pela Associação Médica Brasileira e 1 representante de organização da sociedade civil constituída há mais de 2 anos e atuante na área da respectiva especialidade ou patologia, assegurado o direito a voto.\nII. O relatório da Conitec levará em consideração necessariamente as evidências científicas sobre a eficácia, a acurácia, a efetividade e a segurança do medicamento, produto ou procedimento, acatadas pelo órgão competente para o registro ou a autorização de uso, e a avaliação econômica comparativa dos benefícios e dos custos em relação às tecnologias já incorporadas.\nIII. As metodologias empregadas na avaliação econômica prevista no § 2º do art. 19-Q serão dispostas em regulamento e amplamente divulgadas, inclusive em relação aos indicadores e parâmetros de custo-efetividade utilizados em combinação com outros critérios.\n\nAssinale a alternativa correta.",
     "alternativas": [
-      "o parecer conclusivo das associações médicas privadas especializadas e a disponibilidade imediata de produção em laboratórios farmacêuticos estaduais.",
-      "as evidências científicas sobre eficácia, acurácia, efetividade e segurança da tecnologia, bem como a avaliação econômica comparativa de benefícios e custos.",
-      "a capacidade financeira isolada dos municípios de maior porte populacional e a dispensa de análise econômica quando se tratar de doença de alta prevalência.",
-      "o menor preço unitário ofertado pelo fabricante no mercado internacional e a existência de registro comercial prévio na Organização Mundial do Comércio.",
-      "a comprovação de demanda judicial reiterada em pelo menos três tribunais regionais federais e a autorização orçamentária prévia da Comissão Intergestores Bipartite."
+      "Apenas as afirmativas I e III estão corretas.",
+      "Apenas as afirmativas II e III estão corretas.",
+      "Apenas a afirmativa II está correta.",
+      "Apenas as afirmativas I e II estão corretas.",
+      "Todas as afirmativas (I, II e III) estão corretas."
     ],
-    "gabarito": 1,
-    "comentario": "A alternativa correta sintetiza com fidelidade os incisos I e II do § 2º do art. 19-Q da Lei nº 8.080/1990: o relatório da Conitec considerará necessariamente as evidências científicas sobre eficácia, acurácia, efetividade e segurança do medicamento, produto ou procedimento (acatadas pelo órgão competente para registro ou autorização de uso) e a avaliação econômica comparativa dos benefícios e dos custos em relação às tecnologias já incorporadas. As demais criam critérios estranhos à lei."
+    "gabarito": 4,
+    "comentario": "Todas as três afirmativas são 100% literais da redação vigente da Lei nº 8.080/1990! I = art. 19-Q, § 1º (com a inclusão da OSC há mais de 2 anos com direito a voto pela Lei nº 15.120/2025); II = art. 19-Q, § 2º, incisos I e II; e III = art. 19-Q, § 3º (incluído pela Lei nº 14.313/2022 sobre transparência dos parâmetros e limiares de custo-efetividade!)."
   },
   {
     "id": "MS-SUS-135",
     "edital": "ms403",
     "simulado": 2,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.080/1990 — Serviços Privados Contratados e Vedações (Art. 26)",
+    "assunto": "Lei nº 8.080/1990 — Participação Complementar e Regime de Contratação Privada (Arts. 24 a 26)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "De acordo com o art. 26 da Lei nº 8.080/1990, no que concerne à remuneração, às normas aplicáveis e às restrições impostas aos serviços privados contratados ou conveniados para atuar complementarmente no SUS, assinale a alternativa correta.",
+    "enunciado": "Sobre a participação complementar dos serviços privados de assistência à saúde no SUS, regida pelos arts. 24 a 26 da Lei nº 8.080/1990, informe se é verdadeiro (V) ou falso (F):\n\n( ) Quando as suas disponibilidades forem insuficientes para garantir a cobertura assistencial à população de uma determinada área, o SUS poderá recorrer aos serviços ofertados pela iniciativa privada, mediante contrato ou convênio, observadas as normas de direito público.\n( ) As entidades filantrópicas e as sem fins lucrativos terão preferência para participar do Sistema Único de Saúde.\n( ) Os critérios e valores para a remuneração de serviços e os parâmetros de cobertura assistencial serão estabelecidos pela Comissão Intergestores Tripartite (CIT), independentemente de aprovação do Conselho Nacional de Saúde.\n( ) Aos proprietários, administradores e dirigentes de entidades ou serviços contratados é vedado exercer cargo de chefia ou função de confiança no Sistema Único de Saúde.\n\nA sequência correta é:",
     "alternativas": [
-      "Os serviços privados contratados pelo SUS podem aplicar tabela própria de preços complementares aos usuários, desde que previamente homologada pela Comissão Intergestores Regional do respectivo Estado.",
-      "Os valores de remuneração dos serviços privados conveniados são fixados unilateralmente pelos Conselhos Municipais de Saúde, sem necessidade de equilíbrio econômico-financeiro ou de parâmetros nacionais.",
-      "As entidades privadas contratadas submetem-se apenas às regras contratuais do Código Civil, ficando dispensadas da observância das normas técnicas e administrativas e dos princípios e diretrizes do SUS.",
-      "Os critérios e valores de remuneração são aprovados no CNS, sendo vedado aos dirigentes de entidades contratadas exercer chefia ou função de confiança no SUS.",
-      "Os proprietários, administradores e dirigentes de entidades privadas contratadas podem exercer cargos de chefia ou funções de confiança no SUS, desde que declarem impedimento nas licitações de sua própria empresa."
+      "V - F - V - V.",
+      "V - V - F - V.",
+      "V - V - V - F.",
+      "F - V - F - V.",
+      "V - V - V - V."
     ],
-    "gabarito": 3,
-    "comentario": "A alternativa correta combina o caput e o § 4º do art. 26 da Lei nº 8.080/1990: os critérios e valores para remuneração de serviços são estabelecidos pela direção nacional do SUS e aprovados no CNS (caput), os serviços contratados submetem-se às normas técnicas/administrativas e princípios do SUS (§ 2º) e aos proprietários, administradores e dirigentes de entidades ou serviços contratados é VEDADO exercer cargo de chefia ou função de confiança no SUS (§ 4º). As demais violam frontalmente esses dispositivos."
+    "gabarito": 1,
+    "comentario": "A sequência correta é V - V - F - V. Olhe a armadilha clássica no 3º item: pelo caput do art. 26 da Lei nº 8.080/1990, os critérios e valores para a remuneração de serviços e os parâmetros de cobertura assistencial serão estabelecidos pela DIREÇÃO NACIONAL DO SUS e APROVADOS NO CONSELHO NACIONAL DE SAÚDE (e não pela CIT sem aprovação do CNS!). Os itens 1º (art. 24), 2º (art. 25) e 4º (art. 26, § 4º) são literais."
   },
   {
     "id": "MS-SUS-136",
     "edital": "ms403",
     "simulado": 2,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.080/1990 — Vedações na Assistência Terapêutica e Registro na Anvisa (Art. 19-T)",
+    "assunto": "Lei nº 8.080/1990 — Vedações do Art. 19-T e Exceções Legais na Assistência Terapêutica",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Nos termos do art. 19-T da Lei nº 8.080/1990, são expressamente vedados, em todas as esferas de gestão do Sistema Único de Saúde (SUS):",
+    "enunciado": "De acordo com o art. 19-T da Lei nº 8.080/1990, são vedados, em todas as esferas de gestão do SUS, o pagamento, o ressarcimento ou o reembolso de medicamento, produto e procedimento clínico ou cirúrgico experimental ou de uso não autorizado pela Anvisa, bem como a dispensação, o pagamento, o ressarcimento ou o reembolso de medicamento e produto, nacional ou importado, sem registro na Anvisa. Considerando o sistema da Lei nº 8.080/1990, assinale a alternativa correta sobre esse regime.",
     "alternativas": [
-      "a realização de consulta pública prévia durante o processo de avaliação de novas tecnologias pela Conitec e a atualização bienal dos protocolos clínicos.",
-      "o pagamento ou reembolso de procedimento experimental não autorizado pela Anvisa e a dispensação de medicamento sem registro na Anvisa, salvo exceções legais.",
-      "a celebração de contratos de fornecimento contínuo de medicamentos essenciais com entidades filantrópicas sem fins lucrativos devidamente registradas.",
-      "a incorporação de medicamentos genéricos produzidos por laboratórios farmacêuticos públicos estaduais e a prescrição de insumos em regime domiciliar.",
-      "o fornecimento de medicamentos constantes na RENAME mediante protocolo clínico oficial e a oferta de procedimentos terapêuticos em regime ambulatorial."
+      "A vedação alcança medicamentos e produtos nacionais ou importados sem registro na Anvisa e procedimentos não autorizados, ressalvadas hipóteses excepcionais autorizadas em lei ou pela agência.",
+      "A vedação de pagamento ou dispensação de medicamento importado sem registro na Anvisa aplica-se apenas à direção municipal e estadual do SUS, podendo o Ministério da Saúde adquiri-los ordinariamente sempre que houver parecer favorável da CIB.",
+      "A vedação do art. 19-T restringe-se à dispensação administrativa direta nas farmácias públicas, permitindo o reembolso administrativo pelo Fundo Municipal de Saúde quando o próprio paciente adquirir no exterior produto experimental.",
+      "O uso off-label (fora da bula) de medicamento registrado na Anvisa jamais pode ser autorizado pela agência nem constar em protocolo clínico do Ministério da Saúde, equiparando-se em qualquer hipótese a procedimento cirúrgico experimental.",
+      "Na falta de protocolo clínico e diretriz terapêutica federal, o art. 19-P autoriza os Municípios a incluir em suas relações suplementares medicamentos sem registro na Anvisa, desde que aprovados pelo Conselho Municipal de Saúde."
     ],
-    "gabarito": 1,
-    "comentario": "A alternativa correta reproduz o art. 19-T, incisos I e II, da Lei nº 8.080/1990: são vedados, em todas as esferas de gestão do SUS, (I) o pagamento, o ressarcimento ou o reembolso de medicamento, produto e procedimento clínico ou cirúrgico experimental, ou de uso não autorizado pela Anvisa; e (II) a dispensação, o pagamento, o ressarcimento ou o reembolso de medicamento e produto, nacional ou importado, sem registro na Anvisa (ressalvadas as exceções legais específicas). As demais alternativas proíbem práticas plenamente admitidas e regulares no SUS."
+    "gabarito": 0,
+    "comentario": "Excelente questão interpretativa/literal sobre o art. 19-T (c/c art. 19-Q § 2º I, que fala em 'registro OU a autorização de uso' pela Anvisa, e art. 29 do Decreto nº 7.508/2011): o art. 19-T vale para TODAS as esferas de gestão do SUS (inclusive União/MS!), veda tanto dispensação quanto pagamento/ressarcimento/reembolso de produtos nacionais ou importados sem registro (e mesmo nas relações suplementares do art. 19-P, o art. 29 do Dec. 7.508 exige registro na Anvisa), admitindo uso autorizado pela Anvisa ou exceções legais expressas (como importação excepcional autorizada por lei/Anvisa)."
   },
   {
     "id": "MS-SUS-137",
     "edital": "ms403",
     "simulado": 2,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.142/1990 — Convocação extraordinária da Conferência de Saúde",
+    "assunto": "Lei nº 8.142/1990 — Convocação Ordinária e Extraordinária da Conferência de Saúde (Art. 1º, § 1º)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Nos termos literais do art. 1º, § 1º, da Lei nº 8.142/1990, a Conferência de Saúde reunir-se-á a cada quatro anos, convocada ordinariamente pelo Poder Executivo. Extraordinariamente, a Conferência de Saúde poderá ser convocada:",
+    "enunciado": "Sobre a periodicidade e a legitimidade para convocação da Conferência de Saúde previstas no art. 1º, § 1º, da Lei nº 8.142/1990, assinale a alternativa correta.",
     "alternativas": [
-      "pelo Tribunal de Contas competente ou pelo Ministério Público da respectiva unidade federada.",
-      "pelo Poder Executivo ou pela Casa Legislativa do respectivo ente federativo.",
-      "pelo Ministro da Saúde ou pela Comissão Intergestores Tripartite, em qualquer esfera.",
-      "pela própria Conferência de Saúde ou pelo respectivo Conselho de Saúde.",
-      "pelo Poder Executivo estadual ou pela Comissão Intergestores Bipartite, mediante decreto."
+      "Reúne-se a cada quatro anos, convocada ordinariamente pelo Secretário ou Ministro da Saúde e, extraordinariamente, pelo Poder Executivo ou por um terço dos membros da Casa Legislativa.",
+      "Reúne-se a cada quatro anos com a representação dos vários segmentos sociais, convocada ordinariamente pelo Poder Executivo ou, extraordinariamente, pela própria Conferência de Saúde ou pelo Conselho de Saúde.",
+      "Reúne-se a cada dois anos nas esferas municipal e estadual e a cada quatro anos na esfera nacional, convocada pelo Poder Executivo ou, extraordinariamente, pelo Conselho de Saúde.",
+      "Reúne-se a cada quatro anos com composição paritária exclusiva de gestores e profissionais, convocada ordinariamente pelo Conselho de Saúde ou, extraordinariamente, pelo Chefe do Poder Executivo.",
+      "Reúne-se a cada quatro anos, podendo ser convocada extraordinariamente pelo Poder Executivo, pelo Conselho de Saúde ou pela Comissão Intergestores correspondente à esfera de governo."
     ],
-    "gabarito": 3,
-    "comentario": "A alternativa correta reproduz a célebre pegadinha literal do art. 1º, § 1º, da Lei nº 8.142/1990: a Conferência de Saúde reúne-se a cada quatro anos, convocada pelo Poder Executivo ou, extraordinariamente, 'por esta' (isto é, pela própria Conferência de Saúde — pronome feminino referente a 'Conferência') ou pelo Conselho de Saúde. Atenção: 'pelo Poder Executivo' refere-se à convocação ordinária, motivo pelo qual bancas exploram essa troca na convocação extraordinária."
+    "gabarito": 1,
+    "comentario": "Cinco alternativas muito próximas para testar a literalidade exata do art. 1º, § 1º, da Lei nº 8.142/1990: periodicidade de 4 anos EM TODAS as esferas (não 2 anos nos municípios!), convocada ordinariamente pelo Poder Executivo ou, extraordinariamente, 'POR ESTA' (= pela própria Conferência de Saúde) ou pelo CONSELHO DE SAÚDE (Comissão Intergestores e Casa Legislativa não convocam Conferência de Saúde!)."
   },
   {
     "id": "MS-SUS-138",
     "edital": "ms403",
     "simulado": 2,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.142/1990 — Destinação dos recursos do Fundo Nacional de Saúde (Art. 2º)",
+    "assunto": "Lei nº 8.142/1990 — Estrutura Completa do Art. 2º e Parágrafo Único",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "De acordo com o art. 2º da Lei nº 8.142/1990, os recursos do Fundo Nacional de Saúde (FNS) serão alocados como: despesas de custeio e de capital do Ministério da Saúde, seus órgãos e entidades da administração direta e indireta; investimentos previstos em lei orçamentária, de iniciativa do Poder Legislativo e aprovados pelo Congresso Nacional; investimentos previstos no Plano Quinquenal do Ministério da Saúde; e:",
+    "enunciado": "Conforme o art. 2º da Lei nº 8.142/1990, os recursos do Fundo Nacional de Saúde (FNS) serão alocados em quatro incisos específicos. Assinale a alternativa que NÃO corresponde literalmente a uma das quatro alocações previstas nos incisos I a IV do art. 2º.",
     "alternativas": [
+      "investimentos previstos em lei orçamentária, de iniciativa do Poder Legislativo e aprovados pelo Congresso Nacional.",
+      "despesas de custeio e de capital do Ministério da Saúde, seus órgãos e entidades, da administração direta e indireta.",
+      "transferências a consórcios privados e entidades filantrópicas aprovadas pela Comissão Intergestores Tripartite.",
       "cobertura das ações e serviços de saúde a serem implementados pelos Municípios, Estados e Distrito Federal.",
-      "amortização ordinária da dívida pública mobiliária federal administrada pela Secretaria do Tesouro Nacional.",
-      "pagamento de débitos previdenciários parcelados de Estados e Municípios perante o regime geral de previdência.",
-      "custeio de planos privados de assistência médica fechados destinados aos servidores públicos federais ativos.",
-      "financiamento de obras gerais de saneamento urbano e drenagem pluvial desvinculadas do controle de endemias."
+      "investimentos previstos no Plano Quinquenal do Ministério da Saúde."
     ],
-    "gabarito": 0,
-    "comentario": "A alternativa correta reproduz o inciso IV do art. 2º da Lei nº 8.142/1990 (cobertura das ações e serviços de saúde a serem implementados pelos Municípios, Estados e Distrito Federal). As demais alternativas listam destinações estranhas ao art. 2º e vedadas ao financiamento do SUS."
+    "gabarito": 2,
+    "comentario": "As quatro opções verdadeiras reproduzem palavra por palavra os incisos I, II, III e IV do art. 2º da Lei nº 8.142/1990. A primeira opção é falsa porque o art. 2º não prevê inciso de transferência direta do FNS a consórcios privados/filantrópicas por resolução da CIT."
   },
   {
     "id": "MS-SUS-139",
     "edital": "ms403",
     "simulado": 2,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.142/1990 — Requisitos para repasse e PCCS (Art. 4º, VI)",
+    "assunto": "Lei nº 8.142/1990 — Requisitos do Art. 4º, PCCS e Administração Supletiva",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Entre os requisitos previstos no art. 4º da Lei nº 8.142/1990 para que Municípios, Estados e Distrito Federal recebam os recursos do Fundo Nacional de Saúde, inclui-se a existência de Comissão de elaboração do Plano de Carreira, Cargos e Salários (PCCS), prevendo a lei para sua implantação o prazo de:",
+    "enunciado": "Analise as proposições abaixo à luz literal dos arts. 3º, 4º e 5º da Lei nº 8.142/1990:\n\nI. Para receberem os recursos de que trata o art. 3º, os Municípios, os Estados e o Distrito Federal deverão contar, entre outros requisitos, com Comissão de elaboração do Plano de Carreira, Cargos e Salários (PCCS), previsto o prazo de dois anos para sua implantação.\nII. O não atendimento pelos Municípios, ou pelos Estados, ou pelo Distrito Federal, dos requisitos estabelecidos no art. 4º implicará que os recursos concernentes sejam revertidos ao Fundo Nacional de Saúde para redistribuição proporcional aos entes adimplentes da mesma Região de Saúde.\nIII. É o Ministério da Saúde, mediante portaria do Ministro de Estado, autorizado a estabelecer condições para aplicação da Lei nº 8.142/1990.\n\nEstá correto o que se afirma em:",
     "alternativas": [
-      "quatro anos.",
-      "seis meses.",
-      "um ano.",
-      "cinco anos.",
-      "dois anos."
+      "I, apenas.",
+      "II e III, apenas.",
+      "I, II e III.",
+      "I e II, apenas.",
+      "I e III, apenas."
     ],
     "gabarito": 4,
-    "comentario": "A alternativa correta reproduz o art. 4º, inciso VI, da Lei nº 8.142/1990: Comissão de elaboração do Plano de Carreira, Cargos e Salários (PCCS), previsto o prazo de dois anos para sua implantação. As demais indicam prazos distintos do previsto na lei."
+    "comentario": "I (art. 4º, VI — prazo de 2 anos para implantação do PCCS) e III (art. 5º — portaria do Ministro da Saúde) são literais! A proposição II traz uma armadilha muito verossímil ('redistribuição proporcional aos entes adimplentes da mesma Região de Saúde'), mas falsa: pelo art. 4º, parágrafo único, os recursos NÃO são redistribuídos a outros municípios, e sim ADMINISTRADOS, respectivamente, pelos Estados ou pela União em prol da própria população local!"
   },
   {
     "id": "MS-SUS-140",
     "edital": "ms403",
     "simulado": 2,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.142/1990 — Regimento e organização dos Conselhos e Conferências (Art. 1º, § 5º)",
+    "assunto": "Lei nº 8.142/1990 — Autonomia Regimental e Homologação das Deliberações (Art. 1º, §§ 2º e 5º)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Nos termos do art. 1º, § 5º, da Lei nº 8.142/1990, as Conferências de Saúde e os Conselhos de Saúde terão sua organização e normas de funcionamento definidas em:",
+    "enunciado": "Considerando as regras de organização interna e eficácia deliberativa das instâncias colegiadas de participação da comunidade previstas no art. 1º, §§ 2º e 5º, da Lei nº 8.142/1990, assinale a alternativa correta.",
     "alternativas": [
-      "decreto regulamentar expedido pelo chefe do Poder Executivo local.",
-      "lei complementar federal única editada pelo Congresso Nacional.",
-      "regimento próprio, aprovadas pelo respectivo Conselho de Saúde.",
-      "portaria conjunta do Ministério da Saúde e do Tribunal de Contas.",
-      "resolução normativa aprovada pela Comissão Intergestores Tripartite."
+      "As Conferências de Saúde e os Conselhos de Saúde terão sua organização e normas de funcionamento definidas em regimento próprio, aprovadas respectivamente pela plenária da Conferência e pelo pleno do Conselho, dispensada homologação externa de atos regimentais e deliberativos.",
+      "As decisões do Conselho de Saúde sobre estratégias assistenciais independem de homologação, exigindo-se homologação pelo chefe do poder legalmente constituído apenas quando implicarem criação ou aumento de despesa orçamentária.",
+      "Os Conselhos de Saúde terão sua organização e normas de funcionamento definidas na lei municipal, estadual ou federal que os instituir, cabendo ao Secretário ou Ministro da Saúde homologar suas deliberações sobre aspectos econômicos e financeiros.",
+      "Têm organização e normas em regimento próprio, aprovadas pelo respectivo Conselho, sendo as decisões do Conselho homologadas pelo chefe do poder legalmente constituído em cada esfera.",
+      "As Conferências de Saúde terão suas normas de funcionamento fixadas no decreto de convocação expedido pelo Chefe do Poder Executivo, enquanto o regimento interno do Conselho de Saúde depende de aprovação da respectiva Comissão Intergestores."
     ],
-    "gabarito": 2,
-    "comentario": "A alternativa correta reproduz o art. 1º, § 5º, da Lei nº 8.142/1990: as Conferências de Saúde e os Conselhos de Saúde terão sua organização e normas de funcionamento definidas em regimento próprio, aprovadas pelo respectivo Conselho. As demais atribuem essa definição a outros instrumentos ou órgãos."
+    "gabarito": 3,
+    "comentario": "Olhe a segunda alternativa — 90% dos candidatos que leram rápido caem nela! Parece super lógico achar que o regimento da Conferência é aprovado pela própria Conferência e o do Conselho pelo Conselho; PORÉM, o art. 1º, § 5º, da Lei nº 8.142/1990 diz textualmente: 'As Conferências de Saúde e os Conselhos de Saúde terão sua organização e normas de funcionamento definidas em regimento próprio, APROVADAS PELO RESPECTIVO CONSELHO'! E o § 2º exige homologação das decisões do Conselho pelo chefe do poder legalmente constituído em cada esfera do governo (sem restringir apenas às decisões que aumentem despesa)."
   },
   {
     "id": "MS-SUS-141",
     "edital": "ms403",
     "simulado": 2,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Decreto nº 7.508/2011 — Instituição de Regiões de Saúde pelo Estado (Art. 4º)",
+    "assunto": "Decreto nº 7.508/2011 — Instituição de Regiões de Saúde e Diretrizes Gerais (Art. 4º)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Nos termos do art. 4º, caput, do Decreto nº 7.508/2011, as Regiões de Saúde serão instituídas pelo Estado, em articulação com os Municípios, respeitadas as diretrizes gerais pactuadas na:",
+    "enunciado": "Nos termos literais do art. 4º, caput e §§ 1º e 2º, do Decreto nº 7.508/2011, sobre a competência e os parâmetros para a instituição das Regiões de Saúde, assinale a alternativa correta.",
     "alternativas": [
-      "Comissão Intergestores Tripartite (CIT).",
-      "Assembleia Legislativa do Estado.",
-      "Conferência Estadual de Saúde (CES).",
-      "Comissão Intergestores Regional (CIR).",
-      "Comissão Intergestores Bipartite (CIB)."
+      "Serão instituídas pela Comissão Intergestores Bipartite (CIB), após aprovação do Conselho Estadual de Saúde, cabendo exclusivamente à União instituir por portaria ministerial as Regiões de Saúde interestaduais e fronteiriças.",
+      "Serão instituídas por ato conjunto do Estado e dos Municípios limítrofes, respeitadas as diretrizes gerais pactuadas na CIB, dependendo as Regiões interestaduais de homologação prévia do Conselho Nacional de Saúde.",
+      "Serão instituídas pelos Municípios agrupados em consórcio público de saúde e homologadas pela Secretaria Estadual de Saúde, respeitadas as diretrizes operacionais definidas pela Comissão Intergestores Bipartite.",
+      "Serão instituídas pelo Estado, ouvida a Comissão Intergestores Regional (CIR), exigindo-se celebração prévia do Contrato Organizativo da Ação Pública da Saúde (COAP) como condição constitutiva da Região de Saúde.",
+      "Serão instituídas pelo Estado, em articulação com os Municípios, sob diretrizes da CIT, admitidas Regiões interestaduais por ato conjunto dos Estados com os Municípios."
     ],
-    "gabarito": 0,
-    "comentario": "A alternativa correta reproduz o art. 4º, caput, do Decreto nº 7.508/2011: as Regiões de Saúde serão instituídas pelo Estado, em articulação com os Municípios, respeitadas as diretrizes gerais pactuadas na Comissão Intergestores Tripartite (CIT) a que se refere o inciso I do art. 30. Pegadinha clássica: quem institui é o Estado (com Municípios), mas as diretrizes gerais são pactuadas na CIT (e não na CIB ou CIR)."
+    "gabarito": 4,
+    "comentario": "Cinco alternativas 100% institucionais que testam quem institui vs. quem pactua diretrizes no art. 4º do Decreto nº 7.508/2011: quem institui a Região de Saúde é o ESTADO, em articulação com os Municípios (não a CIB nem consórcio municipal), respeitadas as diretrizes gerais pactuadas na CIT (e não na CIB!); já a Região de Saúde interestadual é instituída por ATO CONJUNTO dos respectivos Estados em articulação com os Municípios (§ 1º, não por portaria da União), e o COAP pressupõe a Região de Saúde já instituída, não o inverso."
   },
   {
     "id": "MS-SUS-142",
     "edital": "ms403",
     "simulado": 2,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Decreto nº 7.508/2011 — Serviços Especiais de Acesso Aberto (Art. 2º, IV) e Referenciamento (Art. 10)",
+    "assunto": "Decreto nº 7.508/2011 — Portas de Entrada, Acesso Aberto e Referenciamento (Arts. 2º, 9º e 10)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Conforme o art. 2º, inciso IV, combinado com o art. 10 do Decreto nº 7.508/2011, os Serviços Especiais de Acesso Aberto e os serviços de atenção hospitalar e ambulatorial especializada distinguem-se porque:",
+    "enunciado": "À luz dos arts. 2º, 9º e 10 do Decreto nº 7.508/2011, analise as proposições abaixo sobre o acesso às Redes de Atenção à Saúde:\n\nI. Consideram-se Serviços Especiais de Acesso Aberto os serviços de saúde específicos para o atendimento da pessoa que, em razão de agravo ou de situação laboral, necessita de atendimento especial.\nII. Os serviços de atenção hospitalar e os ambulatoriais especializados, entre outros de maior complexidade e densidade tecnológica, serão referenciados pelas Portas de Entrada.\nIII. Mediante justificativa técnica e de acordo com o pactuado nas Comissões Intergestores, os entes federativos poderão criar novas Portas de Entrada às ações e serviços de saúde, considerando as características da Região de Saúde.\nIV. Os Serviços Especiais de Acesso Aberto dependem de encaminhamento prévio da atenção primária para acolhimento inicial do usuário, exceto nos casos de acidente de trabalho grave.\n\nEstão corretas:",
     "alternativas": [
-      "os primeiros funcionam sob gestão privada complementar em caráter lucrativo, enquanto os segundos são geridos diretamente pelo Conselho Municipal de Saúde.",
-      "os primeiros atendem casos cirúrgicos eletivos de alta complexidade mediante agendamento prévio, enquanto os segundos constituem Portas de Entrada de acesso direto.",
-      "os primeiros destinam-se a pessoas que necessitam de atendimento especial por agravo ou situação laboral, enquanto os segundos são referenciados pelas Portas de Entrada.",
-      "ambas as categorias integram o rol taxativo de Portas de Entrada obrigatórias, dispensando qualquer mecanismo de referência e contrarreferência na rede regional.",
-      "os primeiros restringem-se às unidades de pronto atendimento de urgência e emergência, enquanto os segundos ordenam o fluxo de acesso universal na atenção primária."
+      "I, III e IV, apenas.",
+      "I e II, apenas.",
+      "I, II, III e IV.",
+      "I, II e III, apenas.",
+      "II, III e IV, apenas."
     ],
-    "gabarito": 2,
-    "comentario": "A alternativa correta combina o art. 2º, IV (Serviços Especiais de Acesso Aberto: serviços específicos para atendimento da pessoa que, em razão de agravo ou de situação laboral, necessita de atendimento especial — são Portas de Entrada, art. 9º, IV) com o art. 10 (os serviços de atenção hospitalar e ambulatorial especializada, entre outros de maior complexidade e densidade tecnológica, serão REFERENCIADOS pelas Portas de Entrada)."
+    "gabarito": 3,
+    "comentario": "I (art. 2º, IV), II (art. 10) e III (art. 9º, parágrafo único) são literais! O item IV contradiz a própria natureza dos Serviços Especiais de Acesso Aberto: por integrarem expressamente o rol de PORTAS DE ENTRADA (art. 9º, inciso IV), eles proporcionam atendimento inicial direto ('acesso aberto') sem exigir encaminhamento prévio da atenção primária."
   },
   {
     "id": "MS-SUS-143",
     "edital": "ms403",
     "simulado": 2,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Decreto nº 7.508/2011 — Critérios de Ordenamento do Acesso e Proteção Especial (Art. 11, parágrafo único)",
+    "assunto": "Decreto nº 7.508/2011 — Ordenação do Acesso, Risco, Cronologia e Continuidade (Arts. 11 a 13)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Segundo o art. 11, parágrafo único, do Decreto nº 7.508/2011, o acesso universal e igualitário às ações e aos serviços de saúde será ordenado pela atenção primária e fundado na avaliação da gravidade do risco individual e coletivo e no critério cronológico, observadas:",
+    "enunciado": "Sobre as regras de acesso universal, igualitário e ordenado às ações e serviços de saúde previstas nos arts. 8º a 13 do Decreto nº 7.508/2011, informe se é verdadeiro (V) ou falso (F):\n\n( ) O acesso universal, igualitário e ordenado às ações e serviços de saúde inicia-se pelas Portas de Entrada do SUS e se completa na rede regionalizada e hierarquizada, de acordo com a complexidade do serviço.\n( ) O acesso universal e igualitário às ações e aos serviços de saúde será ordenado por qualquer das quatro Portas de Entrada e deverá ser fundado exclusivamente na avaliação da gravidade do risco individual e coletivo, vedada a adoção de critério cronológico.\n( ) Observadas as especificidades previstas para pessoas com proteção especial na legislação vigente, o acesso combina a avaliação da gravidade do risco individual e coletivo e o critério cronológico.\n( ) Ao usuário será assegurada a continuidade do cuidado em saúde, em todas as suas modalidades, nos serviços, hospitais e em outras unidades integrantes da rede de atenção da respectiva região.\n\nA sequência correta é:",
     "alternativas": [
-      "as quotas regionais de atendimento estabelecidas anualmente pela Agência Nacional de Saúde Suplementar.",
-      "as prioridades definidas pela capacidade contributiva do usuário perante a seguridade social.",
-      "as restrições territoriais que impedem o referenciamento de usuários para outra Região de Saúde.",
-      "as metas contratuais de produtividade ambulatorial fixadas pelos hospitais privados conveniados.",
-      "as especificidades previstas para pessoas com proteção especial, conforme a legislação vigente."
+      "V - F - F - V.",
+      "V - V - F - V.",
+      "V - F - V - V.",
+      "F - F - V - V.",
+      "V - V - V - F."
     ],
-    "gabarito": 4,
-    "comentario": "A alternativa correta reproduz literalmente o art. 11, parágrafo único, do Decreto nº 7.508/2011: o acesso universal e igualitário será fundado na avaliação da gravidade do risco individual e coletivo e no critério cronológico, observadas as especificidades previstas para pessoas com proteção especial, conforme a legislação vigente (como idosos, gestantes, crianças, pessoas com deficiência). As demais violam a universalidade, a gratuidade ou a regionalização integrada."
+    "gabarito": 2,
+    "comentario": "Olhe a dupla armadilha cirúrgica no 2º item frente ao art. 11, caput, do Decreto nº 7.508/2011: primeiro, o acesso é ordenado pela ATENÇÃO PRIMÁRIA (e não por qualquer das quatro Portas de Entrada!); segundo, é fundado na avaliação da gravidade do risco individual e coletivo E NO CRITÉRIO CRONOLÓGICO (o decreto não veda o critério cronológico; ele o subordina/combina com a gravidade do risco e as especificidades das pessoas com proteção especial, parágrafo único!)."
   },
   {
     "id": "MS-SUS-144",
     "edital": "ms403",
     "simulado": 2,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Decreto nº 7.508/2011 — Pactuação das Etapas e Prazos do Planejamento pela CIB (Art. 18)",
+    "assunto": "Decreto nº 7.508/2011 — Governança do Planejamento Regionalizado e Papel da CIB e do CNS (Arts. 15 a 19)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "De acordo com o art. 18 do Decreto nº 7.508/2011, o planejamento da saúde em âmbito estadual deve ser realizado de maneira regionalizada, a partir das necessidades dos Municípios, considerando o estabelecimento de metas de saúde, competindo à Comissão Intergestores Bipartite (CIB):",
+    "enunciado": "No processo de planejamento integrado da saúde disciplinado nos arts. 15 a 19 do Decreto nº 7.508/2011, a repartição de atribuições entre o Conselho Nacional de Saúde (CNS) e a Comissão Intergestores Bipartite (CIB) estabelece que:",
     "alternativas": [
-      "instituir Regiões de Saúde interestaduais mediante resolução própria, dispensada a participação dos governadores.",
-      "pactuar as etapas e prazos do planejamento municipal em consonância com o estadual e o nacional.",
-      "consolidar e publicar, a cada dois anos, as atualizações da Relação Nacional de Medicamentos Essenciais (RENAME).",
-      "substituir o Conselho Estadual de Saúde na emissão de parecer conclusivo sobre o Relatório Anual de Gestão.",
-      "aprovar unilateralmente a Lei Orçamentária Anual dos Municípios que apresentarem déficit na atenção básica."
+      "cabe ao CNS fixar diretrizes para elaboração dos planos segundo a epidemiologia e a rede, e à CIB pactuar etapas e prazos do planejamento municipal alinhados ao estadual e nacional.",
+      "cabe ao CNS pactuar os critérios de planejamento integrado no âmbito das Regiões de Saúde, enquanto compete à CIB aprovar as relações específicas complementares de medicamentos adotadas pelos Municípios.",
+      "cabe ao CNS aprovar os prazos e etapas do calendário anual de planejamento municipal em todo o território nacional, enquanto compete à CIB consolidar o Mapa da Saúde nacional a partir das informações da rede pública e complementar.",
+      "cabe à Comissão Intergestores Tripartite estabelecer as diretrizes gerais de elaboração dos planos de saúde estaduais e municipais, enquanto compete à CIB homologar os planos municipais de saúde em substituição aos respectivos Conselhos Municipais de Saúde.",
+      "cabe ao Ministério da Saúde fixar por portaria as diretrizes epidemiológicas dos planos de saúde, enquanto compete à CIB deliberar sobre a programação anual de saúde estadual antes de seu envio à Assembleia Legislativa."
     ],
-    "gabarito": 1,
-    "comentario": "A alternativa correta reproduz o art. 18, parágrafo único (ou art. 19) do Decreto nº 7.508/2011: compete à CIB pactuar as etapas do processo e os prazos do planejamento municipal em consonância com os planejamentos estadual e nacional. As demais atribuem à CIB competências do Poder Legislativo, do Conselho de Saúde, dos Estados em ato conjunto (art. 4º § 1º) ou do Ministério da Saúde (art. 26)."
+    "gabarito": 0,
+    "comentario": "Distinção finíssima entre o art. 15, § 3º, e o art. 19 (c/c art. 18) do Decreto nº 7.508/2011: o CNS estabelece as DIRETRIZES a serem observadas na elaboração dos planos de saúde (espelhando o art. 37 da Lei nº 8.080/1990); a CIB pactua as ETAPAS DO PROCESSO E OS PRAZOS do planejamento municipal em consonância com os planejamentos estadual e nacional; e os critérios de planejamento integrado da Região de Saúde em razão do compartilhamento da gestão são pactuados exclusivamente na CIT (art. 32, II)."
   },
   {
     "id": "MS-SUS-145",
     "edital": "ms403",
     "simulado": 2,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Decreto nº 7.508/2011 — Disposições Essenciais do COAP (Art. 35)",
+    "assunto": "Decreto nº 7.508/2011 — Disposições Essenciais e Sistema de Controle do COAP (Arts. 35 a 41)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Nos termos do art. 35 do Decreto nº 7.508/2011, o Contrato Organizativo da Ação Pública da Saúde (COAP) conterá disposições essenciais para sua implementação. NÃO se inclui entre os elementos previstos nesse dispositivo:",
+    "enunciado": "Considere as regras aplicáveis ao Contrato Organizativo da Ação Pública da Saúde (COAP) nos arts. 35 a 41 do Decreto nº 7.508/2011 e assinale a afirmativa INCORRETA.",
     "alternativas": [
-      "recursos financeiros que serão disponibilizados por cada um dos partícipes para a execução das ações pactuadas.",
-      "indicadores e metas de saúde, bem como critérios de avaliação dos resultados e forma de monitoramento permanente.",
-      "responsabilidades assumidas individual e solidariamente pelos entes federativos perante a população no processo de regionalização.",
-      "fixação de tabela de coparticipação financeira direta dos usuários para procedimentos cirúrgicos eletivos regionais.",
-      "identificação das necessidades de saúde locais e regionais e oferta de ações e serviços de vigilância e assistência."
+      "O COAP observará diretrizes básicas para garantia da gestão participativa, incluindo apuração permanente das necessidades e interesses do usuário e publicidade dos direitos e deveres do usuário na saúde em todas as unidades do SUS, inclusive nas conveniadas.",
+      "Os partícipes signatários do COAP ficam dispensados da elaboração individual do Relatório Anual de Gestão, que passa a ser substituído pelo relatório regional consolidado emitido pela Comissão Intergestores Regional (CIR).",
+      "O Ministério da Saúde informará aos órgãos de controle interno e externo a inobservância de requisitos ou o descumprimento injustificado de responsabilidades pactuadas no COAP para adoção das medidas cabíveis.",
+      "O COAP conterá disposições essenciais sobre estratégias para melhoria das ações e serviços de saúde, critérios de avaliação dos resultados e forma de monitoramento permanente, além da adequação aos objetivos do Plano Nacional de Saúde.",
+      "O COAP definirá as responsabilidades individuais e solidárias dos entes federativos com relação às ações e serviços de saúde, aos indicadores e metas de saúde, ao cronograma de investimento e aos demais elementos necessários."
     ],
-    "gabarito": 3,
-    "comentario": "A alternativa correta aponta o item falso: o SUS é gratuito, sendo inconstitucional e estranha ao art. 35 do Decreto nº 7.508/2011 qualquer tabela de coparticipação direta dos usuários. As demais alternativas reproduzem fielmente os incisos I, II, III, IV, VI e IX do art. 35 do decreto."
+    "gabarito": 1,
+    "comentario": "Todas as cinco alternativas parecem redigidas pela consultoria jurídica do Ministério da Saúde! A primeira é INCORRETA porque o art. 40 / art. 41 do Decreto nº 7.508/2011 (c/c art. 36 da LC nº 141/2012) determina que os partícipes INCLUIRÃO dados sobre o cumprimento do COAP nos seus respectivos relatórios de gestão anuais — o COAP jamais dispensa ou substitui o RAG individual de cada ente!"
   },
   {
     "id": "MS-SUS-146",
     "edital": "ms403",
     "simulado": 2,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Decreto nº 1.232/1994 — Programação Financeira do Tesouro Nacional (Art. 1º)",
+    "assunto": "Decreto nº 1.232/1994 e Lei nº 8.080/1990 — Fluxo Financeiro do FNS e Programação do Tesouro",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Conforme a redação literal do art. 1º do Decreto nº 1.232/1994, a transferência regular e automática dos recursos do Orçamento da Seguridade Social alocados ao Fundo Nacional de Saúde para Estados, Distrito Federal e Municípios ocorre independentemente de convênio ou instrumento congênere, devendo ser obedecida:",
+    "enunciado": "À luz do art. 1º do Decreto nº 1.232/1994 em articulação com os arts. 33 e 34 da Lei nº 8.080/1990, analise as afirmativas sobre a programação e a movimentação financeira dos recursos federais da saúde:\n\nI. Os recursos do Orçamento da Seguridade Social alocados ao Fundo Nacional de Saúde e destinados à cobertura dos serviços e ações de saúde a serem implementados pelos Estados, Distrito Federal e Municípios serão a estes transferidos, obedecida a programação financeira do Tesouro Nacional, independentemente de convênio ou instrumento congênere.\nII. Nos Estados, no Distrito Federal e nos Municípios, os recursos financeiros do SUS serão depositados em conta especial, em cada esfera de sua atuação, e movimentados sob fiscalização dos respectivos Conselhos de Saúde.\nIII. Na esfera federal, os recursos financeiros originários do Orçamento da Seguridade Social, de outros orçamentos da União e de outras fontes serão administrados pelo Ministério da Saúde, através do Fundo Nacional de Saúde.\nIV. Nos casos de Estados e Municípios sujeitos a contingenciamento fiscal federal, o Decreto nº 1.232/1994 condiciona a liberação mensal do repasse fundo a fundo à celebração de termo aditivo simplificado com a Secretaria do Tesouro Nacional.\n\nEstão corretas:",
     "alternativas": [
-      "a certificação contábil da Receita Federal.",
-      "a homologação trimestral do Banco Central.",
-      "a autorização prévia da Câmara dos Deputados.",
-      "a deliberação anual do Supremo Tribunal Federal.",
-      "a programação financeira do Tesouro Nacional."
+      "I, II, III e IV.",
+      "I e II, apenas.",
+      "II, III e IV, apenas.",
+      "I, II e III, apenas.",
+      "I, III e IV, apenas."
     ],
-    "gabarito": 4,
-    "comentario": "A alternativa correta reproduz o detalhe literal do art. 1º do Decreto nº 1.232/1994: os recursos serão transferidos, 'obedecida a programação financeira do Tesouro Nacional', independentemente de convênio ou instrumento congênere, de forma regular e automática. As demais citam órgãos estranhos ao dispositivo."
+    "gabarito": 3,
+    "comentario": "I (art. 1º do Decreto nº 1.232/1994), II (art. 33, caput, da Lei nº 8.080/1990) e III (art. 33, § 1º, da Lei nº 8.080/1990) são literais. A afirmativa IV é falsa porque o art. 1º do Decreto nº 1.232/1994 (reforçado pelo art. 22 da LC nº 141/2012) afasta expressamente convênio, termo aditivo ou instrumento congênere para o repasse regular e automático."
   },
   {
     "id": "MS-SUS-147",
     "edital": "ms403",
     "simulado": 2,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Decreto nº 1.232/1994 — Exigência de Rede Apta à Atenção Integral (Art. 2º, § 1º)",
+    "assunto": "Decreto nº 1.232/1994 — Requisitos do Art. 2º, Rede Assistencial e Critérios Transitórios",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "De acordo com o art. 2º, § 1º, do Decreto nº 1.232/1994, além da existência de fundo de saúde e da apresentação de plano de saúde aprovado pelo Conselho de Saúde com contrapartida orçamentária, a indicação dos Municípios pelas Comissões Bipartites pressupõe que eles:",
+    "enunciado": "Sobre o mecanismo de habilitação e transferência previsto no art. 2º (caput e §§ 1º e 2º) do Decreto nº 1.232/1994, assinale a alternativa correta.",
     "alternativas": [
-      "comprovem superávit orçamentário primário nos dois exercícios financeiros anteriores mediante certidão negativa do Tribunal de Contas da União.",
-      "apresentem contrato de parceria público-privada vigente para a gestão integral das unidades básicas de saúde e das farmácias municipais.",
-      "celebrem consórcio intermunicipal obrigatório com todos os municípios limítrofes sob coordenação direta do Ministério Público Estadual.",
-      "contem com rede própria ou contratada de serviços de saúde apta a propiciar a atenção integral à população, segundo as normas operacionais do SUS.",
-      "possuam hospital universitário federal próprio e central estadual de transplantes em funcionamento há pelo menos cinco anos consecutivos."
+      "Os planos municipais de saúde aprovados pelos Conselhos Municipais são remetidos diretamente ao Fundo Nacional de Saúde para habilitação individual, dispensada a consolidação nas esferas regional e estadual.",
+      "A exigência de apresentação de plano de saúde aprovado pelo respectivo Conselho de Saúde, do qual conste a contrapartida orçamentária, aplica-se aos Municípios, ficando os Estados habilitados mediante ato declaratório da Secretaria Estadual de Fazenda.",
+      "A indicação pelas Comissões Bipartites restringe-se aos Municípios que comprovem capacidade instalada exclusivamente própria para atendimento hospitalar e ambulatorial, vedado o cômputo de serviços privados contratados para fins de habilitação.",
+      "Enquanto não estabelecidas as normas operacionais com base no art. 35 da Lei nº 8.080/1990, o § 2º do art. 2º determina que prevalecerão os critérios provisórios pactuados diretamente pelas Comissões Intergestores Bipartites de cada Estado.",
+      "Condiciona-se à consolidação regional e estadual dos planos municipais e à indicação, pelas Comissões Bipartites, dos Municípios que cumpram o caput e tenham rede própria ou contratada apta à atenção integral."
     ],
-    "gabarito": 3,
-    "comentario": "A alternativa correta reproduz a cláusula final do art. 2º, § 1º, do Decreto nº 1.232/1994: os Municípios indicados pelas Comissões Bipartites devem, além de cumprir o caput, contar com rede própria ou contratada de serviços de saúde apta a propiciar a atenção integral à saúde da população, segundo diretrizes fixadas pelas normas operacionais do SUS. As demais criam requisitos inexistentes."
+    "gabarito": 4,
+    "comentario": "Todos os 4 distratores atacam pontos cirúrgicos do art. 2º do Decreto nº 1.232/1994: (1) o § 1º aceita rede PRÓPRIA OU CONTRATADA (não só própria!); (2) no § 2º, na falta das normas operacionais baseadas no art. 35 da Lei 8.080, prevalecem os critérios estabelecidos pelo MINISTÉRIO DA SAÚDE (e não pela CIB de cada Estado!); (3) o caput exige fundo + plano aprovado pelo Conselho + contrapartida orçamentária para Estados, DF E Municípios; e (4) o § 1º exige consolidação na esfera regional e estadual."
   },
   {
     "id": "MS-SUS-148",
     "edital": "ms403",
     "simulado": 2,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.080/1990 — Objetivos do SUS (Art. 5º)",
+    "assunto": "Lei nº 8.080/1990 — Objetivos do SUS vs. Campo de Atuação (Art. 5º vs. Art. 6º)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Nos termos do art. 5º da Lei nº 8.080/1990, constituem objetivos expressos do Sistema Único de Saúde (SUS) a identificação e divulgação dos fatores condicionantes e determinantes da saúde, a formulação de política de saúde destinada a promover os campos econômico e social, bem como:",
+    "enunciado": "Em provas do Instituto Avalia, é recorrente a cobrança da distinção literal entre os OBJETIVOS do Sistema Único de Saúde (art. 5º da Lei nº 8.080/1990) e o seu CAMPO DE ATUAÇÃO (art. 6º). Constituem especificamente os três objetivos do SUS elencados nos incisos I, II e III do art. 5º:",
     "alternativas": [
-      "a substituição da rede privada complementar por serviços estatais exclusivos em todos os níveis de complexidade no prazo de cinco anos.",
-      "a gestão unificada do regime geral de previdência social e dos benefícios assistenciais de prestação continuada previstos na seguridade social.",
-      "a assistência às pessoas por ações de promoção, proteção e recuperação integradas às preventivas.",
-      "a regulação tarifária das mensalidades dos planos privados de saúde coletivos e individuais contratados por trabalhadores formais e autônomos.",
-      "a centralização da execução dos serviços hospitalares de atenção básica e especializada na esfera federal, com extinção da gestão municipal."
+      "a identificação e divulgação dos condicionantes e determinantes da saúde; a formulação de política para reduzir riscos de doenças e agravos; e a assistência por promoção, proteção e recuperação, integrando ações assistenciais e preventivas.",
+      "a execução de ações de vigilância sanitária, vigilância epidemiológica e saúde do trabalhador; a participação na formulação da política e na execução de ações de saneamento básico; e a ordenação da formação de recursos humanos na área de saúde.",
+      "a formulação da política de medicamentos, equipamentos, imunobiológicos e outros insumos de interesse para a saúde; a vigilância nutricional e a orientação alimentar; e o incremento do desenvolvimento científico e tecnológico e da inovação.",
+      "a universalidade de acesso aos serviços de saúde em todos os níveis de assistência; a integralidade de assistência entendida como conjunto articulado e contínuo de ações; e a descentralização político-administrativa com direção única em cada esfera.",
+      "a organização dos serviços públicos de modo a evitar duplicidade de meios para fins idênticos; a utilização da epidemiologia para o estabelecimento de prioridades e alocação de recursos; e a participação complementar da iniciativa privada."
     ],
-    "gabarito": 2,
-    "comentario": "A alternativa correta reproduz literalmente o inciso III do art. 5º da Lei nº 8.080/1990 (terceiro objetivo do SUS). As demais confundem o SUS com a ANS (saúde suplementar), com a Previdência/Assistência Social ou contrariam a descentralização e a participação complementar da iniciativa privada."
+    "gabarito": 0,
+    "comentario": "Pegadinha clássica e letal de prova literal! Todas as cinco alternativas trazem textos 100% VERDADEIROS da Lei nº 8.080/1990, mas de artigos diferentes: apenas a correta traz os três OBJETIVOS do art. 5º (incisos I, II e III). Duas alternativas trazem incisos do CAMPO DE ATUAÇÃO (art. 6º), e duas trazem PRINCÍPIOS E DIRETRIZES (art. 7º)!"
   },
   {
     "id": "MS-SUS-149",
     "edital": "ms403",
     "simulado": 2,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.080/1990 — Recursos Humanos e Regime de Tempo Integral (Arts. 27 e 28)",
+    "assunto": "Lei nº 8.080/1990 — Política de Recursos Humanos, Chefia e Acumulação no SUS (Arts. 27 a 30)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "De acordo com os arts. 27 e 28 da Lei nº 8.080/1990, no que concerne à política de recursos humanos na área da saúde e ao exercício de cargos de direção no âmbito do SUS, é correto afirmar que:",
+    "enunciado": "Sobre a política de recursos humanos do SUS disciplinada nos arts. 27 a 30 da Lei nº 8.080/1990, informe se é verdadeiro (V) ou falso (F):\n\n( ) Os serviços públicos que integram o SUS constituem campo de prática para ensino e pesquisa, mediante normas específicas, elaboradas conjuntamente com o sistema educacional.\n( ) Os cargos e funções de chefia, direção e assessoramento, no âmbito do SUS, só poderão ser exercidos em regime de tempo integral.\n( ) Os servidores que legalmente acumulam dois cargos ou empregos poderão exercer suas atividades em mais de um estabelecimento do SUS.\n( ) O disposto sobre a possibilidade de exercício em mais de um estabelecimento por servidores que acumulam legalmente dois cargos aplica-se igualmente aos servidores submetidos ao regime de dedicação exclusiva e aos ocupantes de cargos de chefia.\n\nA sequência correta é:",
     "alternativas": [
-      "os cargos de chefia, direção e assessoramento no SUS podem ser acumulados com direção de hospitais privados contratados em regime de dedicação parcial de vinte horas semanais.",
-      "os serviços públicos que integram o SUS constituem campo de prática para ensino e pesquisa, e os cargos de chefia, direção e assessoramento só poderão ser exercidos em tempo integral.",
-      "as especializações na forma de treinamento em serviço sob supervisão dispensam regulamentação por Comissão Nacional, ficando a critério de cada secretaria municipal.",
-      "os servidores que legalmente acumulam dois cargos públicos são impedidos de exercer suas atividades em mais de um estabelecimento integrante do Sistema Único de Saúde.",
-      "a política de recursos humanos do SUS limita-se à formação técnica de nível médio, excluindo a pós-graduação e o aperfeiçoamento contínuo de pessoal em todos os níveis."
+      "F - V - V - F.",
+      "V - F - V - F.",
+      "V - V - V - F.",
+      "V - V - F - F.",
+      "V - V - V - V."
     ],
-    "gabarito": 1,
-    "comentario": "A alternativa correta combina o art. 27, parágrafo único (os serviços públicos do SUS constituem campo de prática para ensino e pesquisa, mediante normas específicas elaboradas conjuntamente com o sistema educacional) e o art. 28, caput (os cargos e funções de chefia, direção e assessoramento no âmbito do SUS só poderão ser exercidos em regime de tempo integral). A quarta erra porque o art. 28, § 1º permite expressamente aos servidores que legalmente acumulam dois cargos exercerem atividades em mais de um estabelecimento do SUS."
+    "gabarito": 2,
+    "comentario": "Olhe a malícia cirúrgica do 4º item sobre o art. 28, § 2º, da Lei nº 8.080/1990! Os três primeiros itens são literais (art. 27, parágrafo único; art. 28, caput; e art. 28, § 1º). Já o § 2º do art. 28 estabelece exatamente a EXCEÇÃO oposta ao 4º item: 'O disposto no parágrafo anterior NÃO SE APLICA aos servidores dos órgãos e entidades do SUS submetidos ao regime de tempo integral / dedicação exclusiva e aos ocupantes de cargos ou funções de chefia, direção ou assessoramento'!"
   },
   {
     "id": "MS-SUS-150",
     "edital": "ms403",
     "simulado": 2,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.080/1990 — Atribuições Comuns das Três Esferas e Requisição de Bens (Art. 15)",
+    "assunto": "Lei nº 8.080/1990 — Atribuições Comuns das Três Esferas vs. Específicas (Art. 15)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Segundo o art. 15 da Lei nº 8.080/1990, a União, os Estados, o Distrito Federal e os Municípios exercerão, em seu âmbito administrativo, diversas atribuições comuns. Assinale a alternativa que apresenta CORRETAMENTE uma dessas atribuições comuns.",
+    "enunciado": "Nos termos do art. 15 da Lei nº 8.080/1990, a União, os Estados, o Distrito Federal e os Municípios exercerão, em seu âmbito administrativo, diversas atribuições COMUNS. Assinale a alternativa que apresenta uma competência que NÃO figura no rol de atribuições comuns do art. 15 (por constituir competência específica de apenas uma esfera).",
     "alternativas": [
-      "requisitar bens e serviços em perigo iminente, calamidade ou epidemias, assegurada justa indenização.",
-      "Estabelecer normas e executar diretamente a vigilância sanitária de portos, aeroportos e fronteiras internacionais em todo o território brasileiro, independentemente de convênio.",
-      "Gerir e executar diretamente os serviços públicos de atenção básica e celebrar contratos administrativos com prestadores privados em caráter municipal.",
-      "Definir, em caráter privativo, os critérios nacionais de incorporação de tecnologias no SUS e aprovar os protocolos clínicos terapêuticos após avaliação da Conitec.",
-      "Promover a descentralização para os Municípios dos serviços e das ações de saúde e coordenar a rede estadual de laboratórios de saúde pública e hemocentros regionais."
+      "Organização e coordenação do sistema de informação de saúde, bem como elaboração de normas técnicas e estabelecimento de padrões de qualidade e parâmetros de custos que caracterizam a assistência à saúde.",
+      "Formular, avaliar, elaborar normas e participar na execução da política nacional e produção de insumos e equipamentos para a saúde, em articulação com os demais órgãos governamentais.",
+      "Requisição de bens e serviços, tanto de pessoas naturais como de jurídicas, para atendimento de necessidades coletivas, urgentes e transitórias, decorrentes de situações de perigo iminente, de calamidade pública ou de irrupção de epidemias, sendo-lhes assegurada justa indenização.",
+      "Elaboração e atualização periódica do plano de saúde e elaboração da proposta orçamentária do Sistema Único de Saúde, de conformidade com o plano de saúde.",
+      "Administração dos recursos orçamentários e financeiros destinados, em cada ano, à saúde, e definição das instâncias e mecanismos de controle, avaliação e de fiscalização das ações e serviços de saúde."
     ],
-    "gabarito": 0,
-    "comentario": "A alternativa correta reproduz o art. 15, inciso XIII, da Lei nº 8.080/1990: atribuição COMUM da União, Estados, DF e Municípios para requisitar bens e serviços (de pessoas naturais e jurídicas) em caso de perigo iminente, calamidade pública ou irrupção de epidemias, assegurada justa indenização. As demais listam competências específicas da direção nacional (art. 16), estadual (art. 17) ou municipal (art. 18)."
+    "gabarito": 1,
+    "comentario": "Questão de altíssimo nível sobre os arts. 15 e 16 da Lei nº 8.080/1990: 'formular, avaliar, elaborar normas e participar na execução da política nacional e produção de insumos e equipamentos para a saúde, em articulação com os demais órgãos governamentais' é competência específica da DIREÇÃO NACIONAL do SUS (art. 16, inciso VIII)! Todas as demais opções reproduzem literalmente incisos de atribuições COMUNS às quatro entidades federativas no art. 15 (incisos I, II, IV, V, VIII, X e XIII)."
   },
   {
     "id": "MS-SUS-151",
     "edital": "ms403",
     "simulado": 2,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "LC nº 141/2012 — Diretrizes Cumulativas das Despesas com ASPS (Art. 2º)",
+    "assunto": "LC nº 141/2012 — Conceito e Diretrizes Cumulativas de ASPS (Art. 2º)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Nos termos do art. 2º da Lei Complementar nº 141/2012, para fins de apuração da aplicação dos recursos mínimos, serão consideradas despesas com ASPS aquelas voltadas para promoção, proteção e recuperação da saúde que atendam simultaneamente aos princípios do art. 7º da Lei nº 8.080/1990 e às seguintes diretrizes:",
+    "enunciado": "Conforme o art. 2º da Lei Complementar nº 141/2012, para fins de apuração da aplicação dos recursos mínimos estabelecidos nessa Lei Complementar, considerar-se-ão como despesas com ações e serviços públicos de saúde (ASPS) aquelas voltadas para a promoção, proteção e recuperação da saúde que atendam, simultaneamente, aos princípios estatuídos no art. 7º da Lei nº 8.080/1990 e às seguintes diretrizes:\n\nI. Sejam destinadas às ações e serviços públicos de saúde de acesso universal, igualitário e gratuito.\nII. Estejam em conformidade com objetivos e metas explicitados nos Planos de Saúde de cada ente da Federação.\nIII. Sejam de responsabilidade específica do setor da saúde, aplicando-se subsidiariamente às despesas relacionadas a outras políticas públicas que atuem diretamente sobre determinantes sociais e econômicos incidentes sobre as condições de saúde da população.\n\nEstá correto o que se afirma em:",
     "alternativas": [
-      "acesso universal mediante contribuição previdenciária; aprovação prévia pelo Poder Judiciário; e vínculo a obras de infraestrutura urbana.",
-      "acesso universal, igualitário e gratuito; conformidade com objetivos e metas dos Planos de Saúde; e responsabilidade específica do setor saúde.",
-      "atendimento prioritário a servidores públicos; conformidade com o plano diretor municipal; e responsabilidade concorrente do setor educacional.",
-      "acesso seletivo por faixa de renda; compatibilidade com metas de superávit fiscal; e execução compartilhada com a assistência social.",
-      "gratuidade restrita à atenção básica; conformidade com resoluções da ANS; e custeio complementar por tarifas de saneamento urbano."
+      "I e II, apenas.",
+      "I e III, apenas.",
+      "I, II e III.",
+      "II e III, apenas.",
+      "I, apenas."
     ],
-    "gabarito": 1,
-    "comentario": "A alternativa correta reproduz exatamente os incisos I, II e III do art. 2º da LC nº 141/2012: (I) destinadas a ações e serviços de acesso universal, igualitário e gratuito; (II) em conformidade com objetivos e metas explicitados nos Planos de Saúde de cada ente; e (III) de responsabilidade específica do setor de saúde, não se aplicando a despesas de outras políticas públicas que atuam sobre determinantes sociais e econômicos. As demais distorcem esses três requisitos cumulativos."
+    "gabarito": 0,
+    "comentario": "Que armadilha cirúrgica no item III! Quem não leu o art. 2º, inciso III, da LC nº 141/2012 acha lindo marcar que políticas sobre determinantes sociais e econômicos entram subsidiariamente como ASPS (afinal, a Lei 8.080 art. 3º fala em determinantes sociais!). PORÉM, o art. 2º, III, da LC nº 141/2012 diz exatamente o OPOSTO: 'sejam de responsabilidade específica do setor da saúde, NÃO SE APLICANDO a despesas relacionadas a outras políticas públicas que atuam sobre determinantes sociais e econômicos, AINDA QUE INCIDENTES sobre as condições de saúde da população'!"
   },
   {
     "id": "MS-SUS-152",
     "edital": "ms403",
     "simulado": 2,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "LC nº 141/2012 — Saneamento Básico como ASPS vs. Vedação (Art. 3º, VI-VII vs. Art. 4º, IV)",
+    "assunto": "LC nº 141/2012 — Casos Limítrofes de Saneamento, Resíduos e Meio Ambiente (Arts. 3º e 4º)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "A Lei Complementar nº 141/2012 traça uma distinção rigorosa sobre quais despesas de saneamento básico podem ser computadas no mínimo constitucional da saúde. Conforme os arts. 3º e 4º dessa lei, É COMPUTÁVEL como despesa com ASPS:",
+    "enunciado": "Sobre o enquadramento de despesas de saneamento, manejo ambiental e resíduos na apuração dos mínimos constitucionais de saúde (arts. 3º e 4º da LC nº 141/2012), informe se é verdadeiro (V) ou falso (F):\n\n( ) Constituem despesas com ASPS as referentes ao saneamento básico de domicílios ou de pequenas comunidades, desde que aprovado pelo Conselho de Saúde do ente da Federação financiador da ação.\n( ) Constituem despesas com ASPS as referentes ao saneamento básico dos distritos sanitários especiais indígenas e de comunidades remanescentes de quilombos.\n( ) Constituem despesas com ASPS as referentes à coleta, ao tratamento e à destinação final de resíduos sólidos urbanos em áreas periféricas vulneráveis, quando aprovadas pela Comissão Intergestores Bipartite para prevenção de arboviroses.\n( ) Constituem despesas com ASPS as referentes ao manejo ambiental vinculado diretamente ao controle de vetores de doenças.\n\nA sequência correta é:",
     "alternativas": [
-      "limpeza urbana, coleta seletiva e remoção regular de resíduos sólidos domiciliares em áreas residenciais, desde que executadas pela secretaria de obras.",
-      "ações de preservação e correção ambiental executadas por órgãos estaduais de meio ambiente desvinculados do Sistema Único de Saúde e do controle de vetores.",
-      "saneamento básico urbano de grandes metrópoles financiado e mantido com recursos provenientes de taxas, tarifas ou preços públicos cobrados dos moradores.",
-      "saneamento básico de domicílios ou pequenas comunidades, aprovado pelo Conselho de Saúde, e saneamento em distritos sanitários indígenas e comunidades quilombolas.",
-      "obras gerais de pavimentação asfáltica e drenagem pluvial urbana em avenidas de acesso a hospitais públicos regionais e unidades de pronto atendimento."
+      "F - V - F - V.",
+      "V - F - F - V.",
+      "V - V - V - F.",
+      "V - V - F - V.",
+      "V - V - V - V."
     ],
     "gabarito": 3,
-    "comentario": "A alternativa correta combina os incisos VI e VII do art. 3º da LC nº 141/2012: admitem-se como ASPS o saneamento básico de domicílios ou de pequenas comunidades (desde que aprovado pelo Conselho de Saúde) e o saneamento básico dos distritos sanitários especiais indígenas e de comunidades remanescentes de quilombos (além do manejo ambiental vinculado diretamente ao controle de vetores). Todas as demais hipóteses são expressamente VEDADAS pelo art. 4º da LC nº 141/2012."
+    "comentario": "A sequência correta é V - V - F - V. Repare como o 3º item tenta disfarçar 'limpeza urbana e remoção de resíduos' (expressamente VEDADA pelo art. 4º, inciso V, da LC nº 141/2012!) vestindo-a com 'áreas vulneráveis / aprovação da CIB para prevenção de arboviroses'. A lei só admite o MANEJO AMBIENTAL vinculado diretamente ao controle de vetores (art. 3º, VIII, 4º item), saneamento de pequenas comunidades aprovado pelo CONSELHO DE SAÚDE (art. 3º, VI, 1º item) e saneamento de DSEI e comunidades quilombolas (art. 3º, VII, 2º item)."
   },
   {
     "id": "MS-SUS-153",
     "edital": "ms403",
     "simulado": 2,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "LC nº 141/2012 — Composição da Base de Cálculo: Compensações, Dívida Ativa, Multa e Juros (Art. 9º)",
+    "assunto": "LC nº 141/2012 — Receitas Compreendidas na Base de Cálculo (Arts. 6º a 9º)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "De acordo com o art. 9º da Lei Complementar nº 141/2012, no cálculo da base de incidência dos percentuais mínimos anuais dos Estados, do Distrito Federal e dos Municípios (arts. 6º a 8º), está compreendida na receita considerada:",
+    "enunciado": "Na auditoria da base de cálculo dos percentuais mínimos anuais de um Estado e de um Município nos termos dos arts. 6º, 7º e 9º da Lei Complementar nº 141/2012, assinale a alternativa que descreve CORRETAMENTE o tratamento legal das receitas acessórias e compensações.",
     "alternativas": [
-      "a parcela da arrecadação de impostos municipais repassada pela União a título de convênios voluntários e emendas parlamentares de transferência especial.",
-      "a receita proveniente de operações de crédito externo contratadas junto a organismos multilaterais e os valores oriundos de alienação de imóveis públicos.",
-      "o montante das taxas de iluminação pública, tarifas de transporte coletivo e preços públicos cobrados pela utilização de equipamentos esportivos municipais.",
-      "o produto das contribuições previdenciárias descontadas dos servidores públicos efetivos e dos encargos patronais destinados ao regime próprio de previdência.",
-      "qualquer compensação financeira proveniente dos impostos e transferências constitucionais, bem como a dívida ativa, a multa e os juros de mora desses impostos."
+      "As compensações financeiras pela desoneração de impostos instituídas após a publicação da LC nº 141/2012 dependem de lei complementar específica para integrar a base de cálculo dos 12% estaduais e dos 15% municipais.",
+      "A dívida ativa tributária compõe a base de cálculo apenas pelo seu valor principal histórico, excluindo-se as multas punitivas e os juros de mora arrecadados judicialmente por constituírem receitas patrimoniais e sancionatórias desvinculadas de impostos.",
+      "Integram a base estadual, distrital e municipal qualquer compensação financeira dos impostos e transferências do art. 198, § 2º, II e III, da CF/88, atual ou futura, e a dívida ativa, multas e juros desses impostos.",
+      "Na apuração da base de cálculo estadual de 12%, incluem-se integralmente os valores arrecadados a título de ICMS e IPVA antes da dedução das cotas-partes constitucionais pertencentes aos respectivos Municípios.",
+      "Os royalties do petróleo e as compensações financeiras pela exploração de recursos hídricos e minerais integram integralmente a base de cálculo obrigatória dos 12% e 15% prevista no art. 9º da LC nº 141/2012."
     ],
-    "gabarito": 4,
-    "comentario": "A alternativa correta reproduz a literalidade do art. 9º da LC nº 141/2012 (tema clássico para Analista Econômico-Financeiro!): está compreendida na base de cálculo dos percentuais dos Estados, DF e Municípios qualquer compensação financeira proveniente de impostos e transferências constitucionais já instituída ou que vier a ser criada, bem como a dívida ativa, a multa e os juros de mora decorrentes dos impostos cobrados diretamente ou por meio de processo administrativo ou judicial."
+    "gabarito": 2,
+    "comentario": "Precisão tributária-orçamentária absoluta sobre o art. 9º e o art. 6º da LC nº 141/2012: (1) entram tanto compensações já instituídas quanto as QUE VIEREM A SER CRIADAS, desde que provenientes dos impostos e transferências constitucionais do art. 198, § 2º, II e III (não são royalties minerais/petróleo, que são receitas patrimoniais originárias do art. 20, § 1º, CF!); (2) entram dívida ativa, MULTA E JUROS DE MORA decorrentes dos impostos (administrativa ou judicialmente); e (3) no Estado, deduzem-se as parcelas transferidas aos Municípios (art. 6º)."
   },
   {
     "id": "MS-SUS-154",
     "edital": "ms403",
     "simulado": 2,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "LC nº 141/2012 — Meios de Movimentação Financeira nos Fundos de Saúde (Art. 13, § 4º)",
+    "assunto": "LC nº 141/2012 — Guarda, Movimentação e Evidenciação Financeira nos Fundos (Arts. 13 e 16)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Nos termos do art. 13, § 4º, da Lei Complementar nº 141/2012, a movimentação dos recursos repassados aos Fundos de Saúde dos Estados, do Distrito Federal e dos Municípios deve realizar-se, de modo que fique identificada sua destinação e, no caso de pagamento, o credor, mediante:",
+    "enunciado": "Acerca das regras de movimentação bancária, guarda e transparência financeira dos recursos dos Fundos de Saúde previstas nos arts. 13 (§§ 2º e 4º) e 16 (caput e § 3º) da Lei Complementar nº 141/2012, analise as afirmativas:\n\nI. Os recursos da União previstos na LC nº 141/2012 serão transferidos aos demais entes da Federação e movimentados, até a sua destinação final, em contas específicas mantidas em instituição financeira oficial federal.\nII. A movimentação dos recursos repassados aos Fundos de Saúde dos Estados, do Distrito Federal e dos Municípios deve realizar-se, exclusivamente, mediante cheque nominativo, ordem bancária, transferência eletrônica disponível ou outra modalidade de saque autorizada pelo Banco Central do Brasil, em que fique identificada a sua destinação e, no caso de pagamento, o credor.\nIII. O repasse dos recursos próprios vinculados aos percentuais mínimos (arts. 6º a 8º) será feito diretamente ao Fundo de Saúde do respectivo ente da Federação e, no caso da União, também às demais unidades orçamentárias do Ministério da Saúde.\nIV. As instituições financeiras oficiais são dispensadas de divulgar em meio eletrônico as parcelas destinadas ao Fundo de Saúde, bastando o envio mensal dos extratos impressos ao presidente do respectivo Conselho de Saúde.\n\nEstão corretas:",
     "alternativas": [
-      "compensação contábil direta com débitos tributários de prestadores privados de saúde, dispensada a circulação financeira por conta bancária oficial.",
-      "cheque ao portador ou cartão corporativo sem identificação do credor final, sempre que a despesa for inferior ao limite de dispensa de licitação.",
-      "cheque nominativo, ordem bancária, transferência eletrônica disponível ou outra modalidade de saque autorizada pelo Banco Central do Brasil.",
-      "transferência interna para a conta única de livre movimentação do Tesouro estadual antes do empenho das faturas de fornecedores hospitalares.",
-      "saque em espécie na boca do caixa pelo tesoureiro municipal mediante recibo simples assinado pelo secretário de saúde e arquivado na prefeitura."
+      "II, III e IV, apenas.",
+      "I e II, apenas.",
+      "I, III e IV, apenas.",
+      "I, II, III e IV.",
+      "I, II e III, apenas."
     ],
-    "gabarito": 2,
-    "comentario": "A alternativa correta reproduz a literalidade do art. 13, § 4º, da LC nº 141/2012: a movimentação dos recursos repassados aos Fundos de Saúde dos Estados, DF e Municípios deve realizar-se exclusivamente mediante cheque nominativo, ordem bancária, transferência eletrônica disponível ou outra modalidade de saque autorizada pelo Banco Central do Brasil, em que fique identificada a destinação e, no caso de pagamento, o credor. As demais violam frontalmente a rastreabilidade exigida pela lei."
+    "gabarito": 4,
+    "comentario": "I (art. 13, § 2º), II (art. 13, § 4º) e III (art. 16, caput) são literais! O item IV inverte o art. 16, § 3º, da LC nº 141/2012: as instituições financeiras referidas no § 3º do art. 164 da CF/88 SÃO OBRIGADAS a evidenciar, nos demonstrativos financeiros das contas correntes do ente da Federação, DIVULGADOS INCLUSIVE EM MEIO ELETRÔNICO, os valores globais das transferências e as parcelas correspondentes destinadas ao Fundo de Saúde!"
   },
   {
     "id": "MS-SUS-155",
     "edital": "ms403",
     "simulado": 2,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "LC nº 141/2012 — Restos a Pagar Cancelados ou Prescritos (Art. 24, §§ 1º e 2º)",
+    "assunto": "LC nº 141/2012 — Apuração Quadrimestral, Restos a Pagar Cancelados e Déficit Anual (Arts. 23 a 25)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "De acordo com o art. 24, §§ 1º e 2º, da Lei Complementar nº 141/2012, caso despesas empenhadas e inscritas em Restos a Pagar que foram consideradas para fins de cumprimento do mínimo constitucional em saúde sejam posteriormente canceladas ou prescritas:",
+    "enunciado": "Sobre a sistemática de apuração, inscrição em Restos a Pagar e recomposição dos recursos mínimos em ASPS prevista nos arts. 23, 24 e 25 da Lei Complementar nº 141/2012, assinale a afirmativa INCORRETA.",
     "alternativas": [
-      "a disponibilidade de caixa vinculada deverá ser aplicada em ASPS até o término do exercício seguinte ao do cancelamento ou prescrição, sem prejuízo do mínimo daquele ano.",
-      "o montante prescrito pode ser abatido do percentual mínimo constitucional exigido no exercício financeiro subsequente mediante autorização do Conselho de Saúde.",
-      "o valor cancelado reverte livremente ao tesouro do ente federativo, podendo financiar obras de infraestrutura ou pagamento de precatórios sem recomposição na saúde.",
-      "o recurso deverá ser devolvido à conta única da União no prazo de trinta dias, vedada sua utilização em dotação orçamentária específica do ente federativo local.",
-      "o ente federativo fica desobrigado de reaplicar a quantia quando comprovar que o cancelamento decorreu de inexecução contratual atribuível ao fornecedor privado."
+      "Para fixação inicial dos valores correspondentes aos recursos mínimos na lei orçamentária, será considerada a receita estimada, apurando-se e compensando-se ao longo do exercício as eventuais diferenças entre a receita e a despesa previstas e as efetivamente realizadas.",
+      "A disponibilidade de caixa vinculada aos Restos a Pagar considerados para cumprimento do mínimo e posteriormente cancelados ou prescritos poderá ser compensada até o encerramento do Plano Plurianual vigente, mediante simples apostilamento contábil no Fundo de Saúde.",
+      "As despesas empenhadas e não liquidadas, inscritas em Restos a Pagar, somente são consideradas para efeito de cálculo dos recursos mínimos anuais até o limite das disponibilidades de caixa ao final do exercício, consolidadas no Fundo de Saúde.",
+      "Os recursos vinculados aos Restos a Pagar computados no mínimo e posteriormente cancelados ou prescritos deverão ser efetivamente aplicados em ASPS até o término do exercício seguinte ao do cancelamento ou da prescrição, mediante dotação específica para essa finalidade, sem prejuízo do percentual mínimo a ser aplicado no exercício correspondente.",
+      "Eventual diferença que implique o não atendimento, em determinado exercício, dos recursos mínimos previstos na LC nº 141/2012 deverá ser acrescida ao montante mínimo do exercício imediatamente subsequente ao da apuração da diferença, sem prejuízo do cumprimento do mínimo naquele exercício."
     ],
-    "gabarito": 0,
-    "comentario": "A alternativa correta reproduz os §§ 1º e 2º do art. 24 da LC nº 141/2012 — pegadinha financeira clássica em provas do Ministério da Saúde! A disponibilidade de caixa vinculada aos Restos a Pagar considerados no mínimo e posteriormente cancelados ou prescritos deverá ser, necessariamente, aplicada em ASPS até o término do exercício seguinte ao do cancelamento ou prescrição, mediante dotação específica e sem prejuízo do percentual mínimo ordinário do novo exercício."
+    "gabarito": 1,
+    "comentario": "A primeira alternativa é INCORRETA em dois pontos cruciais frente ao art. 24, § 2º, da LC nº 141/2012: a aplicação efetiva em ASPS dos Restos a Pagar cancelados ou prescritos NÃO pode esperar o encerramento do PPA nem ser feita por simples apostilamento — deve ocorrer ATÉ O TÉRMINO DO EXERCÍCIO SEGUINTE ao do cancelamento ou prescrição, MEDIANTE DOTAÇÃO ESPECÍFICA para essa finalidade! Todas as demais reproduzem fielmente os arts. 23, 24 (II e §§ 1º e 2º) e 25."
   },
   {
     "id": "MS-PORT-011",
@@ -3240,570 +3240,570 @@ window.BANCO_MS403 = [
     "edital": "ms403",
     "simulado": 3,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Decreto nº 1.232/1994 — Transferência Fundo a Fundo (Art. 1º)",
+    "assunto": "Decreto nº 1.232/1994 — Condicionantes e Sistemática do Repasse Fundo a Fundo (Arts. 1º a 3º)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia / AOCP)",
-    "enunciado": "Nos termos do art. 1º do Decreto nº 1.232/1994, os recursos do Orçamento da Seguridade Social alocados ao Fundo Nacional de Saúde e destinados à cobertura dos serviços e ações de saúde a serem implementados pelos Estados, Distrito Federal e Municípios serão a estes transferidos:",
+    "enunciado": "A respeito das condições e da forma de repasse regular e automático de recursos do Fundo Nacional de Saúde disciplinadas no Decreto nº 1.232/1994, informe se é verdadeiro (V) ou falso (F):\n\n( ) Os recursos do Orçamento da Seguridade Social alocados ao FNS para cobertura das ações a serem implementadas por Estados, DF e Municípios são transferidos independentemente de convênio ou instrumento congênere, obedecida a programação financeira do Tesouro Nacional.\n( ) Os planos municipais de saúde são consolidados na esfera regional e estadual, ficando a transferência do FNS aos Municípios condicionada à indicação da relação de Municípios aptos pela Comissão Intergestores Tripartite (CIT).\n( ) Enquanto não estabelecidas as normas operacionais baseadas no art. 35 da Lei nº 8.080/1990, prevalecem, para fins do § 1º do art. 2º do decreto, os critérios estabelecidos pelo Ministério da Saúde.\n( ) A movimentação dos recursos transferidos ocorre sob fiscalização do respectivo Conselho de Saúde, sem prejuízo da fiscalização do Controle Interno do Poder Executivo e do Tribunal de Contas da União.\n\nA sequência correta é:",
     "alternativas": [
-      "por meio de contratos administrativos anuais submetidos à homologação prévia do Tribunal de Contas da União.",
-      "após a comprovação da execução física trimestral das despesas mediante apresentação de notas fiscais liquidadas.",
-      "por intermédio de repasse direto do Ministério da Saúde às unidades hospitalares filantrópicas conveniadas ao SUS.",
-      "de forma regular e automática, obedecida a programação financeira do Tesouro Nacional, independentemente de convênio.",
-      "mediante celebração prévia de convênio individualizado para cada programa assistencial pactuado na rede regional."
+      "V - F - F - V.",
+      "V - V - F - V.",
+      "F - V - V - V.",
+      "V - F - V - V.",
+      "V - V - V - F."
     ],
     "gabarito": 3,
-    "comentario": "A alternativa correta reproduz a literalidade do art. 1º do Decreto nº 1.232/1994: os recursos do FNS destinados aos Estados, DF e Municípios são transferidos, obedecida a programação financeira do Tesouro Nacional, independentemente de convênio ou instrumento congênere, de forma regular e automática (transferência fundo a fundo). As demais contrariam a dispensa de convênio e o caráter regular e automático."
+    "comentario": "A sequência correta é V - F - V - V. O único item falso é o 2º, que traz uma troca cirúrgica de comissão: pelo art. 2º, § 1º, do Decreto nº 1.232/1994, a transferência aos Municípios fica condicionada à indicação pelas COMISSÕES BIPARTITES (CIB), e não pela Comissão Intergestores Tripartite (CIT)! Os demais itens reproduzem literalmente os arts. 1º, 2º (§ 2º) e 3º."
   },
   {
     "id": "MS-SUS-042",
     "edital": "ms403",
     "simulado": 3,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Decreto nº 1.232/1994 — Competência do Ministério da Saúde e FNS",
+    "assunto": "Decreto nº 1.232/1994 — Margens de Preferência e Regras de Controle (Arts. 2º, 3º e 3º-A)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia / AOCP)",
-    "enunciado": "À luz do Decreto nº 1.232/1994, que dispõe sobre as condições e a forma de repasse regular e automático de recursos do Fundo Nacional de Saúde aos fundos estaduais, distrital e municipais, assinale a afirmativa INCORRETA.",
+    "enunciado": "Considerando a integralidade do texto vigente do Decreto nº 1.232/1994 (incluída a atualização promovida pelo Decreto nº 12.218/2024), assinale a afirmativa INCORRETA.",
     "alternativas": [
-      "Os recursos repassados pelo Fundo Nacional de Saúde possuem natureza de transferência voluntária discricionária, sujeita a cancelamento sem motivação.",
-      "O repasse regular e automático dos recursos do Fundo Nacional de Saúde independe da celebração de convênio ou instrumento congênere entre os entes.",
-      "A movimentação dos recursos transferidos submete-se à fiscalização do Conselho de Saúde, sem prejuízo do Controle Interno do Poder Executivo e do TCU.",
-      "A existência de fundo de saúde regularmente instituído constitui condição expressa para a efetivação das transferências previstas no art. 1º do decreto.",
-      "O plano de saúde apresentado pelo ente deve ser aprovado pelo respectivo Conselho de Saúde e indicar a contrapartida de recursos no orçamento local."
+      "Os recursos transferidos pelo Fundo Nacional de Saúde são movimentados, em cada esfera de governo, sob fiscalização do respectivo Conselho de Saúde, sem prejuízo do sistema de Controle Interno do Poder Executivo e do TCU.",
+      "A transferência regular e automática prevista no art. 1º fica condicionada à existência de fundo de saúde e à apresentação de plano de saúde aprovado pelo respectivo Conselho de Saúde, do qual conste a contrapartida de recursos no orçamento do ente.",
+      "Os editais de licitação e os contratos para aquisição de bens manufaturados e serviços com recursos do art. 1º deverão aplicar, em caráter obrigatório, as margens de preferência fixadas pela Câmara de Regulação do Mercado de Medicamentos (CMED).",
+      "Os editais de licitação e contratos para aquisição de bens manufaturados e serviços custeados com recursos do art. 1º poderão prever margens de preferência estabelecidas nas resoluções da Comissão Interministerial de Contratações Públicas para o Desenvolvimento Sustentável (CICS).",
+      "A indicação dos Municípios pelas Comissões Bipartites exige que, além das condições do caput do art. 2º, eles contem com rede própria ou contratada de serviços de saúde apta a propiciar a atenção integral à saúde da população."
     ],
-    "gabarito": 0,
-    "comentario": "A alternativa correta identifica a assertiva INCORRETA: as transferências fundo a fundo disciplinadas pelo Decreto nº 1.232/1994 têm natureza legal, regular e automática (transferências obrigatórias), e não de transferências voluntárias discricionárias passíveis de cancelamento imotivado. Todas as demais reproduzem corretamente os arts. 1º, 2º e 3º do Decreto nº 1.232/1994."
+    "gabarito": 2,
+    "comentario": "A assertiva INCORRETA contém dupla armadilha em relação ao art. 3º-A do Decreto nº 1.232/1994 (incluído pelo Decreto nº 12.218/2024): primeiro, o verbo legal é facultativo ('PODERÃO prever', e não 'deverão aplicar em caráter obrigatório'); segundo, o órgão competente pelas resoluções de margem de preferência é a CICS (Decreto nº 11.890/2024), e não a CMED."
   },
   {
     "id": "MS-SUS-043",
     "edital": "ms403",
     "simulado": 3,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "LC nº 141/2012 — Rateio de Recursos Estaduais aos Municípios (Art. 19)",
+    "assunto": "LC nº 141/2012 — Rateio Estadual aos Municípios e Publicidade de Critérios (Arts. 19 e 20)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia / AOCP)",
-    "enunciado": "Nos termos do art. 19 da Lei Complementar nº 141/2012, o rateio dos recursos dos Estados transferidos aos Municípios para ações e serviços públicos de saúde será realizado segundo o critério de necessidades de saúde da população e levará em consideração as dimensões epidemiológica, demográfica, socioeconômica, espacial e de capacidade de oferta, observados os parâmetros do art. 17, devendo a metodologia ser:",
+    "enunciado": "Nos termos dos arts. 19 e 20 da Lei Complementar nº 141/2012, sobre a transferência e o rateio de recursos dos Estados para os Municípios destinados a ações e serviços públicos de saúde, assinale a alternativa correta.",
     "alternativas": [
-      "estabelecida por decreto anual do Governador do Estado, dispensada a manifestação do Conselho Estadual de Saúde e da CIB.",
-      "aprovada pelo Conselho Nacional de Saúde mediante proposta conjunta do Ministério da Saúde e da Assembleia Legislativa estadual.",
-      "pactuada na Comissão Intergestores Regional (CIR) e homologada pelo Tribunal de Contas do Estado antes de cada quadrimestre.",
-      "pactuada na Comissão Intergestores Bipartite (CIB) e submetida à aprovação do respectivo Conselho Estadual de Saúde.",
-      "definida unilateralmente pela Secretaria Estadual de Fazenda e ratificada pela Comissão Intergestores Tripartite (CIT)."
+      "A metodologia será pactuada na CIB e aprovada pelo Conselho Estadual de Saúde, realizando-se as transferências diretamente aos Fundos Municipais, de forma regular e automática.",
+      "A metodologia será definida pelo Conselho Estadual de Saúde e ratificada pela Comissão Intergestores Tripartite (CIT), podendo o Estado reter parcelas caso o Município não comprove contrapartida adicional específica.",
+      "As transferências regulares dos Estados para os Municípios integram a base de cálculo do percentual mínimo próprio de 15% do Município recebedor, desde que aplicadas integralmente na atenção primária.",
+      "A metodologia de rateio será pactuada na Comissão Intergestores Regional (CIR) de cada macrorregião e homologada pelo Secretário Estadual de Saúde, realizando-se os repasses mediante termos de adesão anuais.",
+      "Os critérios de rateio estadual seguem os índices de participação dos Municípios na arrecadação do ICMS, cabendo ao Tribunal de Contas do Estado aprovar previamente a tabela quadrimestral de distribuição."
     ],
-    "gabarito": 3,
-    "comentario": "A alternativa correta reproduz o art. 19 da LC nº 141/2012: enquanto o rateio da União (art. 17) é pactuado na CIT e aprovado pelo CNS, o rateio dos recursos dos Estados transferidos aos Municípios observa os mesmos critérios técnicos, com metodologia pactuada na Comissão Intergestores Bipartite (CIB) e aprovada pelo Conselho Estadual de Saúde. As demais trocam as instâncias interfederativas e de controle social."
+    "gabarito": 0,
+    "comentario": "A alternativa correta articula fielmente os arts. 19, caput, e 20 da LC nº 141/2012: pactuação na CIB + aprovação pelo Conselho Estadual de Saúde + repasse direto aos Fundos Municipais de Saúde na modalidade regular e automática. As demais trocam CIB por CIR/CIT, confundem necessidades epidemiológicas com cota-parte do ICMS, violam a vedação de contrapartida adicional (art. 22) ou violam a vedação de dupla contagem no mínimo municipal (art. 10)."
   },
   {
     "id": "MS-SUS-044",
     "edital": "ms403",
     "simulado": 3,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.080/1990 — Saúde Bucal (Lei nº 14.572/2023)",
+    "assunto": "Lei nº 8.080/1990 — Política Nacional de Saúde Bucal no SUS (Art. 6º, § 4º — Lei nº 14.572/2023)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia / AOCP)",
-    "enunciado": "Com a promulgação da Lei nº 14.572/2023, que instituiu a Política Nacional de Saúde Bucal no âmbito do SUS e alterou a Lei nº 8.080/1990, a atenção à saúde bucal passou a:",
+    "enunciado": "Com a edição da Lei nº 14.572/2023, a saúde bucal foi expressamente inserida no art. 6º da Lei nº 8.080/1990. Nos termos literais do § 4º do art. 6º, entende-se por saúde bucal o conjunto articulado de ações:",
     "alternativas": [
-      "figurar como diretriz facultativa das Regiões de Saúde, cuja implementação fica condicionada à existência de centro de especialidades odontológicas estadual.",
-      "integrar expressamente o campo de atuação do SUS no art. 6º, compreendendo ações de promoção, prevenção, recuperação e reabilitação em todos os níveis.",
-      "ser ofertada prioritariamente em hospitais universitários federais, admitida a cobrança de coparticipação proporcional em procedimentos protéticos especializados.",
-      "depender de convênio anual específico entre o Município e consórcios privados de odontologia para viabilizar o acesso gratuito nas Unidades Básicas de Saúde.",
-      "limitar-se ao atendimento de urgências odontológicas e ações preventivas na atenção primária, sem abrangência de média e alta complexidade hospitalar."
+      "em todos os níveis de atenção, destinadas exclusivamente à promoção, prevenção e recuperação clínica individual nas Unidades Básicas de Saúde e nos Centros de Especialidades Odontológicas.",
+      "nos níveis ambulatorial e hospitalar especializado, voltadas à prevenção e à recuperação clínica das afecções bucomaxilofaciais, observada a disponibilidade orçamentária de cada Região de Saúde.",
+      "prioritariamente no nível da atenção primária à saúde, que visem a garantir prevenção, diagnóstico precoce e tratamento clínico odontológico básico, referenciando a reabilitação protética à rede complementar.",
+      "em todos os níveis de complexidade, que visem a garantir promoção, prevenção, recuperação e reabilitação odontológica, individual e coletiva, inseridas no contexto da integralidade da atenção à saúde.",
+      "integradas à vigilância epidemiológica e sanitária municipal, com foco na fluoretação das águas de abastecimento público e no atendimento odontológico preventivo de grupos populacionais prioritários."
     ],
-    "gabarito": 1,
-    "comentario": "A alternativa correta reflete a Lei nº 14.572/2023, que incluiu a saúde bucal no art. 6º, inciso I, alínea 'e', e § 4º, da Lei nº 8.080/1990, definindo-a como conjunto articulado de ações, em todos os níveis de complexidade, voltado à promoção, prevenção, recuperação e reabilitação odontológica, individual e coletiva, inserida na integralidade da atenção. As demais impõem restrições ou cobranças incompatíveis com a lei."
+    "gabarito": 3,
+    "comentario": "Questão típica de banca literal: todas as alternativas soam técnicas e plausíveis, mas apenas a primeira reproduz os elementos exatos do art. 6º, § 4º, da Lei nº 8.080/1990: (1) em TODOS os níveis de complexidade; (2) promoção, prevenção, recuperação E REABILITAÇÃO odontológica; (3) INDIVIDUAL E COLETIVA; e (4) inseridas no contexto da integralidade da atenção à saúde."
   },
   {
     "id": "MS-SUS-045",
     "edital": "ms403",
     "simulado": 3,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Decreto nº 7.508/2011 — RENASES (Arts. 21 a 24)",
+    "assunto": "Decreto nº 7.508/2011 — Regime da RENASES e das Relações Complementares (Arts. 21 a 24)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia / AOCP)",
-    "enunciado": "Conforme os arts. 21 a 24 do Decreto nº 7.508/2011, acerca da Relação Nacional de Ações e Serviços de Saúde (RENASES), assinale a alternativa correta.",
+    "enunciado": "Acerca da Relação Nacional de Ações e Serviços de Saúde (RENASES), regulamentada nos arts. 21 a 24 do Decreto nº 7.508/2011, analise as proposições a seguir:\n\nI. A RENASES compreende todas as ações e serviços que o SUS oferece ao usuário para atendimento da integralidade da assistência à saúde.\nII. O Ministério da Saúde disporá sobre a RENASES em âmbito nacional, observadas as diretrizes pactuadas pela Comissão Intergestores Tripartite (CIT), consolidando e publicando suas atualizações a cada dois anos.\nIII. A União, os Estados, o Distrito Federal e os Municípios pactuarão no Conselho Nacional de Saúde as suas respectivas responsabilidades financeiras em relação ao rol de ações e serviços constantes da RENASES.\nIV. Os Estados, o Distrito Federal e os Municípios poderão adotar relações específicas e complementares de ações e serviços de saúde, em consonância com a RENASES, respeitadas as responsabilidades dos entes pelo seu financiamento, de acordo com o pactuado nas Comissões Intergestores.\n\nEstão corretas:",
     "alternativas": [
-      "Deve ser consolidada e publicada a cada cinco anos pelo Conselho Nacional de Saúde, mediante aprovação prévia da Agência Nacional de Vigilância Sanitária.",
-      "Impede que os Estados, o Distrito Federal e os Municípios adotem relações específicas e complementares de ações e serviços de saúde em seus territórios.",
-      "Compreende todas as ações e serviços que o SUS oferece ao usuário para atendimento da integralidade da assistência à saúde, atualizada a cada dois anos.",
-      "Substitui o Contrato Organizativo da Ação Pública da Saúde (COAP) nas Regiões de Saúde que disponham de rede hospitalar de alta complexidade própria.",
-      "Restringe-se à seleção e padronização de medicamentos essenciais e insumos terapêuticos dispensados no âmbito da atenção básica municipal e estadual."
+      "II, III e IV, apenas.",
+      "I, II e IV, apenas.",
+      "I e II, apenas.",
+      "I, II, III e IV.",
+      "I, II e III, apenas."
     ],
-    "gabarito": 2,
-    "comentario": "A alternativa correta reproduz os arts. 21 e 22, parágrafo único, do Decreto nº 7.508/2011: a RENASES compreende todas as ações e serviços que o SUS oferece ao usuário para atendimento da integralidade da assistência à saúde, cabendo ao Ministério da Saúde consolidar e publicar suas atualizações a cada 2 anos. As demais confundem RENASES com RENAME (art. 25), erram o prazo/órgão, negam a faculdade de relações complementares (art. 24) ou confundem com o COAP."
+    "gabarito": 1,
+    "comentario": "I, II e IV reproduzem literalmente os arts. 21, 22 (caput e parágrafo único) e 24 do Decreto nº 7.508/2011. A proposição III traz uma troca sutil de colegiado frente ao art. 23: os entes federativos pactuarão nas respectivas COMISSÕES INTERGESTORES (e não no Conselho Nacional de Saúde!) as suas responsabilidades em relação ao rol de ações e serviços constantes da RENASES."
   },
   {
     "id": "MS-SUS-156",
     "edital": "ms403",
     "simulado": 3,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.080/1990 — Determinantes e Condicionantes da Saúde (Art. 3º)",
+    "assunto": "Lei nº 8.080/1990 — Determinantes e Condicionantes da Saúde e Ações Intersetoriais (Arts. 2º e 3º)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Conforme o art. 3º da Lei nº 8.080/1990 (com a redação atualizada pela Lei nº 12.864/2013), os níveis de saúde expressam a organização social e econômica do País, tendo a saúde como determinantes e condicionantes, entre outros, a alimentação, a moradia, o saneamento básico, o meio ambiente, o trabalho, a renda, a educação, o transporte, o lazer, o acesso aos bens e serviços essenciais e:",
+    "enunciado": "À luz literal dos arts. 2º e 3º da Lei nº 8.080/1990, analise as afirmativas:\n\nI. O dever do Estado de garantir a saúde consiste na formulação e execução de políticas econômicas e sociais que visem à redução de riscos de doenças e de outros agravos e no estabelecimento de condições que assegurem acesso universal e igualitário às ações e aos serviços para a sua promoção, proteção e recuperação.\nII. Os níveis de saúde expressam a organização social e econômica do País, tendo a saúde como determinantes e condicionantes, entre outros, a alimentação, a moradia, o saneamento básico, o meio ambiente, o trabalho, a renda, a educação, a atividade física, o transporte, o lazer e o acesso aos bens e serviços essenciais.\nIII. Dizem respeito também à saúde as ações que, por força do disposto no art. 2º, se destinam a garantir às pessoas e à coletividade condições de bem-estar físico, mental e social, razão pela qual tais ações intersetoriais são integralmente computáveis no percentual mínimo constitucional de ASPS da LC nº 141/2012.\n\nEstá correto o que se afirma em:",
     "alternativas": [
-      "o crédito habitacional.",
-      "a assistência judiciária.",
-      "a previdência privada.",
-      "a atividade física.",
-      "o seguro-desemprego."
+      "II e III, apenas.",
+      "I, II e III.",
+      "I e III, apenas.",
+      "I, apenas.",
+      "I e II, apenas."
     ],
-    "gabarito": 3,
-    "comentario": "A alternativa correta destaca a inclusão expressa promovida pela Lei nº 12.864/2013 no art. 3º, caput, da Lei nº 8.080/1990: 'a atividade física' passou a figurar expressamente entre os determinantes e condicionantes da saúde. As demais alternativas trazem benefícios sociais ou financeiros que não integram a redação literal do art. 3º."
+    "gabarito": 4,
+    "comentario": "Olhe que questão linda cruzando a Lei nº 8.080/1990 com a LC nº 141/2012 (ambas do Anexo III)! I (art. 2º, § 1º) e II (art. 3º, caput, já com 'atividade física' da Lei 12.864/2013) são 100% verdadeiras. A primeira metade do item III reproduz o parágrafo único do art. 3º da Lei nº 8.080/1990, MAS a parte final cai na armadilha do art. 2º, inciso III, da LC nº 141/2012: despesas de outras políticas públicas que atuam sobre determinantes sociais e econômicos NÃO SÃO COMPUTÁVEIS no mínimo constitucional de ASPS!"
   },
   {
     "id": "MS-SUS-157",
     "edital": "ms403",
     "simulado": 3,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.080/1990 — Conceito Legal de Vigilância Sanitária (Art. 6º, § 1º)",
+    "assunto": "Lei nº 8.080/1990 — Vigilância Sanitária vs. Epidemiológica vs. Saúde do Trabalhador (Art. 6º, §§ 1º a 3º)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Nos termos do art. 6º, § 1º, da Lei nº 8.080/1990, entende-se por vigilância sanitária um conjunto de ações capaz de eliminar, diminuir ou prevenir riscos à saúde e de intervir nos problemas sanitários decorrentes do meio ambiente, da produção e circulação de bens e da prestação de serviços de interesse da saúde, abrangendo:",
+    "enunciado": "A Lei nº 8.080/1990 conceitua com rigor técnico, nos §§ 1º, 2º e 3º do art. 6º, a vigilância sanitária, a vigilância epidemiológica e a saúde do trabalhador. Assinale a alternativa que apresenta uma associação CONCEITUALMENTE CORRETA nos termos literais da lei.",
     "alternativas": [
-      "o conhecimento, a detecção ou prevenção de qualquer mudança nos fatores determinantes da saúde individual ou coletiva, com finalidade de recomendar medidas de controle de doenças transmissíveis.",
-      "a gestão operacional das centrais de regulação de leitos hospitalares e a pactuação de indicadores de desempenho no Contrato Organizativo da Ação Pública da Saúde.",
-      "a avaliação econômica comparativa de custos e benefícios de novas tecnologias médicas e a condução de consultas públicas prévias à incorporação de medicamentos no SUS.",
-      "a assistência clínica e a reabilitação física do trabalhador vítima de acidente de trabalho, bem como a revisão periódica da listagem oficial de doenças originadas no processo produtivo.",
-      "o controle de bens de consumo ligados à saúde, da produção ao consumo, e o controle de serviços."
+      "A vigilância epidemiológica consiste no conjunto de ações capaz de eliminar, diminuir ou prevenir riscos à saúde e de intervir nos problemas sanitários decorrentes do meio ambiente, da produção e circulação de bens e da prestação de serviços de interesse da saúde.",
+      "A avaliação do impacto que as tecnologias provocam à saúde e a revisão periódica da listagem oficial de doenças originadas no processo de trabalho integram o conceito estrito de vigilância epidemiológica hospitalar, sem participação de entidades sindicais.",
+      "A saúde do trabalhador restringe-se às ações de prevenção e fiscalização das condições ambientais de trabalho urbano e industrial, cabendo a assistência e a reabilitação clínica das vítimas de acidentes laborais exclusivamente à Previdência Social.",
+      "A vigilância sanitária abrange o controle de bens de consumo ligados direta ou indiretamente à saúde, em todas as etapas da produção ao consumo, e o controle da prestação de serviços relacionados à saúde.",
+      "A vigilância sanitária tem por finalidade específica proporcionar o conhecimento, a detecção ou prevenção de qualquer mudança nos fatores determinantes e condicionantes de saúde individual ou coletiva, a fim de recomendar medidas de controle de doenças."
     ],
-    "gabarito": 4,
-    "comentario": "A alternativa correta reproduz os incisos I e II do § 1º do art. 6º da Lei nº 8.080/1990 (abrangência da vigilância sanitária). As demais descrevem vigilância epidemiológica (§ 2º), saúde do trabalhador (§ 3º), avaliação da Conitec (art. 19-Q) e instrumentos de regulação/COAP (Decreto nº 7.508/2011)."
+    "gabarito": 3,
+    "comentario": "Clássico jogo de espelhos do Instituto Avalia sobre o art. 6º, §§ 1º a 3º, da Lei nº 8.080/1990: a correta reproduz os incisos I e II do § 1º (vigilância sanitária). A segunda e a quarta invertem exatamente os conceitos de vigilância sanitária (§ 1º) e vigilância epidemiológica (§ 2º)! A terceira viola o § 3º, caput (saúde do trabalhador no SUS inclui PROMOÇÃO, PROTEÇÃO, RECUPERAÇÃO E REABILITAÇÃO da saúde dos trabalhadores!). E a quinta desloca os incisos III e VII do § 3º (saúde do trabalhador, que conta com colaboração das entidades sindicais!)."
   },
   {
     "id": "MS-SUS-158",
     "edital": "ms403",
     "simulado": 3,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.080/1990 — Composição da Conitec Atualizada pela Lei nº 15.120/2025 (Art. 19-Q, § 1º)",
+    "assunto": "Lei nº 8.080/1990 — Composição e Funcionamento da Conitec (Art. 19-Q — Lei nº 15.120/2025)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "De acordo com o art. 19-Q, § 1º, da Lei nº 8.080/1990 (com redação atualizada até a Lei nº 15.120/2025), a Comissão Nacional de Incorporação de Tecnologias no SUS (Conitec) contará com representantes indicados pelo Conselho Nacional de Saúde, pelo Conselho Federal de Medicina, pela Associação Médica Brasileira e também:",
+    "enunciado": "Sobre a Comissão Nacional de Incorporação de Tecnologias no Sistema Único de Saúde (Conitec), disciplinada no art. 19-Q da Lei nº 8.080/1990 (com as atualizações das Leis nº 14.313/2022 e nº 15.120/2025), assinale a alternativa correta.",
     "alternativas": [
-      "pela Agência Nacional de Saúde Suplementar (ANS) e pela Federação das Operadoras de Planos Privados, com poder de veto sobre medicamentos oncológicos.",
-      "por organização da sociedade civil constituída há mais de dois anos e atuante na área da respectiva especialidade ou patologia, assegurado o direito a voto.",
-      "por associação empresarial de laboratórios farmacêuticos multinacionais com maior faturamento anual no País, em caráter meramente consultivo e sem direito a voto.",
-      "pelo Tribunal de Contas da União e pelo Ministério Público Federal, responsáveis por homologar previamente o preço máximo de venda ao governo federal.",
-      "pelas Secretarias Municipais de Fazenda das capitais estaduais, incumbidas de atestar a viabilidade fiscal de cada protocolo clínico antes da consulta pública."
+      "O relatório da Conitec considerará as evidências científicas sobre eficácia, acurácia, efetividade e segurança acatadas pela própria comissão, ainda que o medicamento avaliado não disponha de registro ou autorização de uso pelo órgão sanitário competente.",
+      "Contará com 1 representante do CNS, 1 especialista do CFM, 1 especialista da AMB e 1 de organização da sociedade civil constituída há mais de 2 anos na respectiva especialidade ou patologia, com direito a voto.",
+      "A avaliação econômica comparativa de benefícios e custos realizada pela Conitec aplica-se às tecnologias de uso hospitalar de alta complexidade, sendo dispensada por lei para medicamentos destinados ao atendimento domiciliar ou ambulatorial.",
+      "Contará com representantes das Secretarias do Ministério da Saúde, da Anvisa e da ANS, além de 1 representante do CONASS e 1 do CONASEMS indicados em lei federal, vedada a participação de organizações privadas da sociedade civil nas deliberações com voto.",
+      "Contará com a participação de 2 representantes indicados pelo CNS, 1 especialista indicado pelo CFM e 1 representante de organização da sociedade civil constituída há mais de 3 anos na área da patologia avaliada, atuando este último com direito a voz e sem direito a voto."
     ],
     "gabarito": 1,
-    "comentario": "A alternativa correta traz a atualização legislativa recente (Lei nº 15.120/2025) no art. 19-Q, § 1º, da Lei nº 8.080/1990: a Conitec conta com 1 representante indicado pelo CNS, 1 especialista indicado pelo CFM, 1 especialista indicado pela AMB e 1 representante de organização da sociedade civil constituída há mais de 2 anos e atuante na área da respectiva especialidade ou patologia, assegurado o direito a voto. Tema quentíssimo para o concurso do Ministério da Saúde 2026/2027!"
+    "comentario": "Veja como as opções testam cada detalhe da Lei nº 15.120/2025 e do art. 19-Q: (1) é 1 do CNS + 1 especialista do CFM + 1 especialista da AMB + 1 de OSC constituída há MAIS DE 2 ANOS (não 3 anos!) e COM DIREITO A VOTO (não apenas voz!); (2) pelo § 2º, I, as evidências devem ser acatadas pelo ÓRGÃO COMPETENTE PARA O REGISTRO OU A AUTORIZAÇÃO DE USO (Anvisa); e (3) pelo § 2º, II, a avaliação econômica abrange inclusive atendimentos DOMICILIAR, AMBULATORIAL OU HOSPITALAR!"
   },
   {
     "id": "MS-SUS-159",
     "edital": "ms403",
     "simulado": 3,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.080/1990 — Execução da Direção Nacional em Circunstâncias Especiais (Art. 16, parágrafo único)",
+    "assunto": "Lei nº 8.080/1990 — Competência Executiva Excepcional da União e Comum das Esferas (Arts. 15 e 16)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Embora a execução direta das ações de vigilância epidemiológica e sanitária caiba primordialmente aos Municípios e, complementarmente, aos Estados, o art. 16, parágrafo único, da Lei nº 8.080/1990 prevê expressamente que a União poderá executar ações de vigilância epidemiológica e sanitária em circunstâncias especiais, como:",
+    "enunciado": "No modelo descentralizado da Lei nº 8.080/1990, a direção nacional do SUS atua predominantemente na formulação, normatização e coordenação de sistemas nacionais, mas o art. 16 reserva hipóteses expressas de execução direta pela União. Informe se é verdadeiro (V) ou falso (F):\n\n( ) Compete à direção nacional estabelecer normas e executar a vigilância sanitária de portos, aeroportos e fronteiras, podendo a execução ser complementada pelos Estados, Distrito Federal e Municípios.\n( ) A União poderá executar ações de vigilância epidemiológica e sanitária em circunstâncias especiais, como na ocorrência de agravos inusitados à saúde, que possam escapar do controle da direção estadual do SUS ou que representem risco de disseminação nacional.\n( ) Compete à direção nacional executar, em caráter suplementar permanente, os serviços públicos de atenção primária e de saneamento básico nos Municípios cuja arrecadação própria seja inferior à média regional.\n( ) Compete à direção nacional estabelecer o Sistema Nacional de Auditoria e coordenar a avaliação técnica e financeira do SUS em todo o território nacional em cooperação técnica com os Estados, Municípios e Distrito Federal.\n\nA sequência correta é:",
     "alternativas": [
-      "em agravos inusitados que escapem do controle estadual ou representem risco de disseminação nacional.",
-      "em qualquer município com população inferior a cem mil habitantes que não possua laboratório central de saúde pública próprio instalado.",
-      "sempre que a taxa de ocupação dos leitos hospitalares privados de um município ultrapassar cinquenta por cento durante o período de inverno.",
-      "quando houver divergência administrativa entre o Secretário Estadual de Saúde e o Conselho Estadual de Saúde sobre a aprovação do orçamento.",
-      "nas campanhas anuais de vacinação rotineira das capitais estaduais, substituindo de forma definitiva a direção municipal de saúde."
+      "V - V - F - V.",
+      "V - V - V - F.",
+      "V - F - V - V.",
+      "V - F - F - V.",
+      "F - V - F - V."
     ],
     "gabarito": 0,
-    "comentario": "A alternativa correta reproduz literalmente o parágrafo único do art. 16 da Lei nº 8.080/1990: a União poderá executar ações de vigilância epidemiológica e sanitária em circunstâncias especiais, como na ocorrência de agravos inusitados à saúde, que possam escapar do controle da direção estadual do SUS ou que representem risco de disseminação nacional. Pegadinha clássica sobre a excepcionalidade da execução federal!"
+    "comentario": "A sequência correta é V - V - F - V. 1º (V): literalidade do art. 16, VII. 2º (V): literalidade do art. 16, parágrafo único (agravos inusitados que escapem do controle estadual ou representem risco de disseminação nacional). 3º (F): quem presta apoio técnico/financeiro aos Municípios e executa SUPLETIVAMENTE ações e serviços de saúde é a direção ESTADUAL (art. 17, III), não havendo regra de execução federal permanente por média de arrecadação! 4º (V): literalidade do art. 16, XIX."
   },
   {
     "id": "MS-SUS-160",
     "edital": "ms403",
     "simulado": 3,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.080/1990 — Competências Supletiva e Complementar da Direção Estadual (Art. 17, III e IV)",
+    "assunto": "Lei nº 8.080/1990 — Advérbios de Competência da Direção Estadual (Art. 17)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Nos termos do art. 17, incisos III e IV, da Lei nº 8.080/1990, no que tange à atuação da direção ESTADUAL do SUS junto aos Municípios e às ações de vigilância, assinale a alternativa que reproduz corretamente os termos legais.",
+    "enunciado": "O art. 17 da Lei nº 8.080/1990 utiliza termos precisos ('supletivamente', 'em caráter complementar', 'em caráter suplementar') para delimitar a atuação da direção ESTADUAL do SUS. Assinale a alternativa que reproduz FIELMENTE essa terminologia legal.",
     "alternativas": [
-      "Executa em caráter privativo todas as ações de atenção básica nos Municípios e coordena, sem caráter complementar, a vigilância sanitária de portos, aeroportos e fronteiras.",
-      "Presta apoio financeiro aos Municípios mediante convênios anuais obrigatórios e exerce em caráter exclusivo a fiscalização das agressões ao meio ambiente urbano.",
-      "Presta apoio técnico e financeiro aos Municípios e executa supletivamente ações e serviços de saúde; coordena e, em caráter complementar, executa ações de vigilância epidemiológica e sanitária.",
-      "Coordena as ações de saneamento básico metropolitano e estabelece, de forma isolada, os critérios nacionais de remuneração de serviços privados contratados.",
-      "Substitui a direção municipal no planejamento local de saúde e assume a gestão direta das farmácias básicas sempre que o Município não atingir superávit fiscal."
+      "Coordenar a rede municipal de atenção primária em caráter vinculante; executar suplementarmente a vigilância sanitária de portos, aeroportos e fronteiras sem participação municipal; e gerir em regime de monopólio os hemocentros e laboratórios clínicos locais.",
+      "Prestar apoio técnico e financeiro aos Municípios e executar complementarmente todas as ações de atenção básica; gerir, em caráter privativo, as ações de vigilância epidemiológica e sanitária; e estabelecer normas gerais nacionais, em caráter concorrente, para avaliação dos serviços privados.",
+      "Prestar apoio técnico e financeiro aos Municípios e executar supletivamente ações de saúde; coordenar e, complementarmente, executar vigilância epidemiológica, sanitária, alimentação e nutrição e saúde do trabalhador; e editar normas suplementares de controle e avaliação.",
+      "Prestar cooperação financeira aos Municípios mediante convênios obrigatórios; executar em caráter subsidiário apenas ações de vigilância epidemiológica hospitalar; e aprovar, em caráter definitivo, os critérios de remuneração de serviços privados contratados no Estado.",
+      "Executar originariamente os serviços de alimentação e nutrição, saneamento básico e saúde do trabalhador; coordenar, em caráter supletivo à União, a rede nacional de laboratórios de alta complexidade; e normatizar privativamente os padrões estaduais de produtos de consumo humano."
     ],
     "gabarito": 2,
-    "comentario": "A alternativa correta reproduz a distinção terminológica exata do art. 17, incisos III e IV, da Lei nº 8.080/1990: a direção estadual executa SUPLETIVAMENTE ações e serviços de saúde (inciso III) e coordena e, em caráter COMPLEMENTAR, executa ações e serviços de vigilância epidemiológica, vigilância sanitária, alimentação e nutrição e saúde do trabalhador (inciso IV). As demais trocam competências federais/municipais ou inventam exigências."
+    "comentario": "Questão cirúrgica sobre os três termos favoritos das bancas no art. 17 da Lei nº 8.080/1990: inciso III = executar SUPLETIVAMENTE ações e serviços de saúde (junto ao apoio técnico e financeiro aos Municípios); inciso IV = coordenar e, EM CARÁTER COMPLEMENTAR, executar ações e serviços de vigilância epidemiológica, sanitária, alimentação e nutrição e saúde do trabalhador; e incisos XI e XII = estabelecer normas / padrões EM CARÁTER SUPLEMENTAR!"
   },
   {
     "id": "MS-SUS-161",
     "edital": "ms403",
     "simulado": 3,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.142/1990 — Homologação das Decisões do Conselho de Saúde (Art. 1º, § 2º)",
+    "assunto": "Lei nº 8.142/1990 — Homologação e Controle Econômico-Financeiro pelo Conselho (Art. 1º, § 2º)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Segundo a parte final do art. 1º, § 2º, da Lei nº 8.142/1990, o Conselho de Saúde possui caráter permanente e deliberativo, atuando na formulação de estratégias e no controle da execução da política de saúde na instância correspondente, inclusive nos aspectos econômicos e financeiros, cujas decisões serão homologadas:",
+    "enunciado": "Em determinado Estado, o Conselho Estadual de Saúde aprovou deliberação relativa ao controle da execução econômica e financeira da política estadual de saúde. À luz estrita do art. 1º, § 2º, da Lei nº 8.142/1990, assinale a alternativa correta.",
     "alternativas": [
-      "pelo chefe do poder legalmente constituído em cada esfera do governo.",
-      "pelo juiz de direito da vara de fazenda pública da respectiva comarca.",
-      "pelo representante da Comissão Intergestores Bipartite ou Tripartite.",
-      "pelo presidente da Casa Legislativa correspondente em sessão plenária.",
-      "pelo plenário do Tribunal de Contas competente mediante acórdão anual."
+      "A deliberação sobre aspectos econômicos e financeiros extrapola a competência deliberativa do Conselho de Saúde, restringindo-se sua atuação, nesse tema, à emissão de parecer consultivo encaminhado à Comissão Intergestores Bipartite.",
+      "Por envolver aspectos econômicos e financeiros do Fundo Estadual de Saúde, a homologação da deliberação compete conjuntamente ao Secretário Estadual de Fazenda e ao Presidente da Assembleia Legislativa.",
+      "O Conselho de Saúde detém caráter deliberativo apenas sobre a formulação de estratégias assistenciais, cabendo o controle da execução econômico-financeira exclusivamente ao Sistema Nacional de Auditoria e ao Tribunal de Contas.",
+      "A decisão do Conselho Estadual de Saúde produz eficácia normativa externa imediata a partir de sua aprovação em plenário, cabendo a homologação formal ao Secretário Estadual de Saúde apenas para fins de publicação no diário oficial.",
+      "Insere-se na competência do Conselho de Saúde — que atua inclusive nos aspectos econômicos e financeiros —, devendo suas decisões ser homologadas pelo chefe do poder legalmente constituído na esfera."
     ],
-    "gabarito": 0,
-    "comentario": "A alternativa correta reproduz a literalidade da parte final do art. 1º, § 2º, da Lei nº 8.142/1990: as decisões do Conselho de Saúde serão homologadas pelo chefe do poder legalmente constituído em cada esfera do governo (Presidente da República, Governador ou Prefeito). As demais apontam autoridades de outros poderes ou instâncias gestoras."
+    "gabarito": 4,
+    "comentario": "Duas pegadinhas reais da banca na mesma questão sobre o art. 1º, § 2º, da Lei nº 8.142/1990: (1) o Conselho de Saúde tem caráter permanente e DELIBERATIVO na formulação de estratégias e no controle da execução da política de saúde, INCLUSIVE NOS ASPECTOS ECONÔMICOS E FINANCEIROS (não é meramente consultivo em finanças!); e (2) suas decisões serão homologadas pelo CHEFE DO PODER LEGALMENTE CONSTITUÍDO em cada esfera do governo (Governador/Prefeito/Presidente, e não pelo Secretário de Saúde ou de Fazenda!)."
   },
   {
     "id": "MS-SUS-162",
     "edital": "ms403",
     "simulado": 3,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.080/1990 — Reconhecimento Legal de CIT, CIB, CONASS e CONASEMS (Arts. 14-A e 14-B)",
+    "assunto": "Lei nº 8.080/1990 — Comissões Intergestores, CONASS e CONASEMS na Lei Orgânica (Arts. 14-A e 14-B)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Com a inclusão dos arts. 14-A e 14-B na Lei nº 8.080/1990 (pela Lei nº 12.466/2011), passaram a ser expressamente reconhecidos na Lei Orgânica da Saúde:",
+    "enunciado": "Sobre as disposições dos arts. 14-A e 14-B da Lei nº 8.080/1990 (incluídos pela Lei nº 12.466/2011), analise as afirmativas:\n\nI. As Comissões Intergestores Bipartite e Tripartite são reconhecidas como foros de negociação e pactuação entre gestores, quanto aos aspectos operacionais do Sistema Único de Saúde.\nII. A atuação das Comissões Intergestores Bipartite e Tripartite terá por objetivos decidir sobre os aspectos operacionais, financeiros e administrativos da gestão compartilhada do SUS, definir diretrizes de organização das redes de ações e serviços de saúde e fixar diretrizes sobre regiões de saúde, distrito sanitário, integração de territórios, referência e contrarreferência.\nIII. O CONASS e o CONASEMS são reconhecidos como entidades representativas dos entes estaduais e municipais para tratar de matérias referentes à saúde e declarados de utilidade pública e de relevante função social, recebendo recursos do orçamento geral da União por meio do Fundo Nacional de Saúde para auxiliar no custeio de suas despesas institucionais.\nIV. Os Conselhos de Secretarias Municipais de Saúde (COSEMS) são reconhecidos como entidades que representam os entes municipais, no âmbito estadual, para tratar de matérias referentes à saúde, desde que vinculados institucionalmente ao CONASS.\n\nEstão corretas:",
     "alternativas": [
-      "as Comissões Intergestores como colegiados compostos paritariamente por usuários e gestores para homologar a prestação de contas do FNS.",
-      "as Conferências de Saúde como órgãos executivos permanentes e o CONASS como autarquia federal vinculada ao Ministério do Planejamento.",
-      "a CIR como instância recursal superior à CIT e os Conselhos Municipais de Saúde como entidades subordinadas hierarquicamente ao CONASEMS.",
-      "os Conselhos de Secretarias Municipais de Saúde (Cosems) como órgãos judicantes incumbidos de aplicar sanções disciplinares aos prefeitos.",
-      "CIT e CIB como foros de pactuação de gestores, e CONASS e CONASEMS como representantes estaduais e municipais."
+      "I e II, apenas.",
+      "II, III e IV, apenas.",
+      "I, III e IV, apenas.",
+      "I, II e III, apenas.",
+      "I, II, III e IV."
     ],
-    "gabarito": 4,
-    "comentario": "A alternativa correta reproduz os arts. 14-A e 14-B da Lei nº 8.080/1990: a CIT e a CIB são reconhecidas como foros de negociação e pactuação entre gestores quanto aos aspectos operacionais do SUS (art. 14-A), e o CONASS e o CONASEMS são reconhecidos como entidades representativas dos entes estaduais e municipais para tratar de matérias referentes à saúde (art. 14-B), recebendo recursos do orçamento geral da União por meio do FNS para despesas institucionais (art. 14-B, § 2º)."
+    "gabarito": 3,
+    "comentario": "QUE PEGADINHA CIRÚRGICA NO ITEM IV!! Quase todo mundo lê rápido e marca I, II, III e IV! Mas olhe a última sigla do art. 14-B, § 1º, da Lei nº 8.080/1990: os COSEMS (Conselhos de Secretarias Municipais de Saúde) são reconhecidos no âmbito estadual 'desde que vinculados institucionalmente ao CONASEMS' (nacional municipal), e NÃO ao CONASS (estadual)!! I (art. 14-A, caput), II (art. 14-A, parágrafo único, I a III) e III (art. 14-B, caput e § 2º) são literais!"
   },
   {
     "id": "MS-SUS-163",
     "edital": "ms403",
     "simulado": 3,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.142/1990 — Consórcios Municipais e Remanejamento de Recursos (Art. 3º, § 3º)",
+    "assunto": "Lei nº 8.142/1990 e Lei nº 8.080/1990 — Regime dos Consórcios Municipais de Saúde",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "De acordo com o art. 3º, § 3º, da Lei nº 8.142/1990, visando otimizar a execução de ações e serviços de saúde na esfera local, os Municípios poderão:",
+    "enunciado": "Integrando as normas sobre consórcios municipais de saúde previstas no art. 10 da Lei nº 8.080/1990 e no art. 3º, § 3º, da Lei nº 8.142/1990, assinale a alternativa correta.",
     "alternativas": [
-      "remanejar diretamente para o orçamento estadual a totalidade dos recursos federais recebidos, dispensada a aprovação de planos de saúde.",
-      "unificar seus Conselhos Municipais de Saúde em um único órgão consultivo estadual, extinguindo a participação paritária dos usuários locais.",
-      "estabelecer consórcio para execução de ações e serviços de saúde, remanejando, entre si, parcelas de recursos previstos no inciso IV do art. 2º da lei.",
-      "constituir consórcios obrigatórios com hospitais privados lucrativos, delegando a estes a movimentação direta das contas do Fundo Municipal de Saúde.",
-      "transferir livremente os recursos recebidos do Fundo Nacional de Saúde para o orçamento da educação básica mediante acordo entre prefeitos vizinhos."
+      "Os Municípios poderão constituir consórcios para ações e serviços de saúde que lhes caibam, aplicando-se aos consórcios intermunicipais a direção única e permitindo-se remanejar entre si parcelas do inciso IV do art. 2º da Lei nº 8.142/1990.",
+      "Os Municípios com população inferior a cinquenta mil habitantes devem constituir consórcios públicos regionais como condição para habilitação aos recursos do inciso IV do art. 2º da Lei nº 8.142/1990, excepcionando-se nos consórcios o princípio da direção única em razão da gestão colegiada.",
+      "Aos consórcios intermunicipais de saúde aplica-se o princípio da direção colegiada tripartite, exigindo-se participação obrigatória da União como ente consorciado sempre que houver remanejamento de recursos oriundos do Fundo Nacional de Saúde.",
+      "A constituição de consórcios administrativos intermunicipais transfere automaticamente a titularidade dos Fundos Municipais de Saúde ao diretor executivo do consórcio, dispensando a prestação de contas individual de cada Município perante seu Conselho Municipal de Saúde.",
+      "O remanejamento de parcelas entre Municípios consorciados previsto no art. 3º, § 3º, da Lei nº 8.142/1990 restringe-se às receitas municipais próprias de impostos, sendo vedado remanejar recursos federais oriundos do Fundo Nacional de Saúde."
     ],
-    "gabarito": 2,
-    "comentario": "A alternativa correta reproduz a literalidade do art. 3º, § 3º, da Lei nº 8.142/1990: os Municípios poderão estabelecer consórcio para execução de ações e serviços de saúde, remanejando, entre si, parcelas de recursos previstos no inciso IV do art. 2º desta lei. As demais violam a vinculação à saúde, a natureza pública dos fundos ou o controle social."
+    "gabarito": 0,
+    "comentario": "Integração perfeita entre o art. 10, caput e § 1º, da Lei nº 8.080/1990 e o art. 3º, § 3º, da Lei nº 8.142/1990: (1) a constituição de consórcio é FACULTATIVA ('poderão'), qualquer que seja o porte populacional; (2) aplica-se EXPRESSAMENTE aos consórcios administrativos intermunicipais o princípio da DIREÇÃO ÚNICA (art. 10, § 1º); e (3) é permitido remanejar, entre si, parcelas justamente dos recursos federais do inciso IV do art. 2º da Lei nº 8.142/1990 (sem extinguir os Fundos nem os Conselhos Municipais)."
   },
   {
     "id": "MS-SUS-164",
     "edital": "ms403",
     "simulado": 3,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.080/1990 — Controle de Conformidade pelo Sistema de Auditoria do MS (Art. 33, § 4º)",
+    "assunto": "Lei nº 8.080/1990 — Auditoria Federal, Contas Especiais e Fiscalização (Art. 33)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Nos termos do art. 33, § 4º, da Lei nº 8.080/1990 (referido expressamente no art. 4º, IV, da Lei nº 8.142/1990), o Ministério da Saúde acompanhará, por meio de seu sistema de auditoria, a conformidade à programação aprovada da aplicação dos recursos repassados a Estados e Municípios, cabendo-lhe, quando constatada malversação, desvio ou não aplicação:",
+    "enunciado": "Acerca da gestão financeira e do controle dos recursos do Sistema Único de Saúde previstos no art. 33 da Lei nº 8.080/1990, informe se é verdadeiro (V) ou falso (F):\n\n( ) Os recursos financeiros do SUS serão depositados em conta especial, em cada esfera de sua atuação, e movimentados sob fiscalização dos respectivos Conselhos de Saúde.\n( ) Na esfera federal, os recursos financeiros originários do Orçamento da Seguridade Social, de outros orçamentos da União, além de outras fontes, serão administrados pelo Ministério da Saúde, através do Fundo Nacional de Saúde.\n( ) O Ministério da Saúde acompanhará, através de seu sistema de auditoria, a conformidade à programação aprovada da aplicação dos recursos repassados a Estados e Municípios e, constatada a malversação, desvio ou não aplicação dos recursos, caberá ao Ministério da Saúde aplicar as medidas previstas em lei.\n( ) As receitas próprias estaduais e municipais vinculadas à saúde permanecem sob administração exclusiva das respectivas Secretarias de Fazenda, aplicando-se a exigência de depósito em conta especial sob fiscalização do Conselho de Saúde apenas às transferências oriundas do Fundo Nacional de Saúde.\n\nA sequência correta é:",
     "alternativas": [
-      "decretar diretamente a cassação do mandato do chefe do Poder Executivo municipal sem processo judicial.",
-      "aplicar as medidas previstas em lei, sem prejuízo da atuação dos demais órgãos de controle competentes.",
-      "transferir a gestão do hospital municipal para uma organização privada com fins lucrativos escolhida sem licitação.",
-      "suspender a universalidade do atendimento nas unidades básicas de saúde do município até a quitação do débito.",
-      "converter automaticamente os valores desviados em subvenção definitiva sem obrigação de ressarcimento ao fundo."
+      "V - V - F - F.",
+      "V - V - F - V.",
+      "V - V - V - F.",
+      "F - V - V - F.",
+      "V - F - V - F."
     ],
-    "gabarito": 1,
-    "comentario": "A alternativa correta reproduz o art. 33, § 4º, da Lei nº 8.080/1990: constatada a malversação, desvio ou não aplicação dos recursos, caberá ao Ministério da Saúde aplicar as medidas previstas em lei (em articulação com a LC nº 141/2012, art. 27, ciência ao Tribunal de Contas e ao Ministério Público). As demais inventam sanções inconstitucionais ou ilegais."
+    "gabarito": 2,
+    "comentario": "A sequência correta é V - V - V - F. Os três primeiros itens reproduzem literalmente o caput e os §§ 1º e 4º do art. 33 da Lei nº 8.080/1990. O 4º item é FALSO porque tanto o art. 33, caput, da Lei nº 8.080/1990 quanto os arts. 12, 14 e 16 da LC nº 141/2012 determinam que TODOS os recursos destinados a ASPS (próprios dos arts. 6º a 8º e transferidos) sejam repassados diretamente ao Fundo de Saúde em conta especial/específica sob fiscalização do Conselho de Saúde."
   },
   {
     "id": "MS-SUS-165",
     "edital": "ms403",
     "simulado": 3,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.080/1990 — Atuação do Distrito Federal no SUS (Art. 19)",
+    "assunto": "Lei nº 8.080/1990 e LC nº 141/2012 — Regime Cumulativo do Distrito Federal (Art. 19 da Lei 8.080 e Art. 8º da LC 141)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Considerando a repartição federativa de competências prevista no art. 19 da Lei nº 8.080/1990, ao Distrito Federal competem no âmbito do Sistema Único de Saúde:",
+    "enunciado": "Sobre a posição jurídico-administrativa e financeira do Distrito Federal no Sistema Único de Saúde, considerando conjuntamente o art. 19 da Lei nº 8.080/1990 e os arts. 6º, 7º e 8º da Lei Complementar nº 141/2012, assinale a alternativa correta.",
     "alternativas": [
-      "as competências reservadas aos Estados, cabendo à União exercer as municipais.",
-      "as competências reservadas aos Municípios, cabendo ao Estado de Goiás as estaduais.",
-      "as competências reservadas à União e aos Estados, excluídas as municipais.",
-      "as competências reservadas aos Estados e aos Municípios, cumulativamente.",
-      "atribuições supletivas definidas anualmente por decreto do Presidente da República."
+      "Ao Distrito Federal aplica-se alíquota média ponderada de 13,5% sobre o total das receitas de impostos próprios e transferências constitucionais, cumprindo-se a direção única por intermédio de colegiado conjunto com a União.",
+      "Ao DF competem cumulativamente as atribuições estaduais e municipais na Lei nº 8.080/1990, aplicando no mínimo 12% na base estadual, 15% na base municipal e 12% na arrecadação direta de impostos não segregáveis.",
+      "Ao Distrito Federal competem as atribuições reservadas aos Estados na Lei nº 8.080/1990, cabendo às Administrações Regionais exercer as competências municipais, aplicando o DF a alíquota unificada de 12% sobre toda a sua arrecadação tributária estadual e municipal.",
+      "Ao Distrito Federal competem cumulativamente as atribuições estaduais e municipais, razão pela qual o art. 8º da LC nº 141/2012 determina a aplicação do piso maior de 15% sobre o produto da arrecadação direta dos impostos que não possam ser segregados em base estadual e municipal.",
+      "Ao Distrito Federal competem as atribuições estaduais e municipais, exceto quanto à representação colegiada, participando o DF exclusivamente do CONASS e da CIT, sem assento na CIB ou aplicação dos critérios municipais de rateio."
     ],
-    "gabarito": 3,
-    "comentario": "A alternativa correta reproduz a literalidade do art. 19 da Lei nº 8.080/1990 (em harmonia com o art. 32, § 1º, da CF/88): ao Distrito Federal competem as competências reservadas aos Estados e aos Municípios. As demais distorcem a autonomia e a competência cumulativa do DF."
+    "gabarito": 1,
+    "comentario": "Cruzamento impecável do art. 19 da Lei nº 8.080/1990 com os arts. 6º, 7º e 8º da LC nº 141/2012: o DF acumula as competências reservadas aos Estados e aos Municípios (direção única pela Secretaria de Saúde do DF, art. 9º, II), aplica 12% na base estadual segregável (art. 6º), 15% na base municipal segregável (art. 7º) e 12% (NÃO 15% nem 13,5%!) sobre o produto da arrecadação direta dos impostos que não possam ser segregados em base estadual e municipal (art. 8º)."
   },
   {
     "id": "MS-SUS-166",
     "edital": "ms403",
     "simulado": 3,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Decreto nº 7.508/2011 — Redes de Atenção à Saúde e Regiões de Saúde (Art. 7º)",
+    "assunto": "Decreto nº 7.508/2011 — Articulação entre Redes de Atenção, Regiões e Integralidade (Arts. 7º e 20)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Conforme o art. 7º do Decreto nº 7.508/2011, em relação à abrangência territorial das Redes de Atenção à Saúde (RAS) frente às Regiões de Saúde, é correto afirmar que as Redes de Atenção à Saúde estarão compreendidas:",
+    "enunciado": "Considerando as disposições dos arts. 2º, 7º e 20 do Decreto nº 7.508/2011 sobre a Rede de Atenção à Saúde (RAS) e sua relação com as Regiões de Saúde, analise as afirmativas:\n\nI. Rede de Atenção à Saúde é definida como o conjunto de ações e serviços de saúde articulados em níveis de complexidade crescente, com a finalidade de garantir a integralidade da assistência à saúde.\nII. As Redes de Atenção à Saúde estarão compreendidas no âmbito de uma Região de Saúde, ou de várias delas, em consonância com diretrizes pactuadas nas Comissões Intergestores.\nIII. A integralidade da assistência à saúde se inicia e se completa na Rede de Atenção à Saúde, mediante referenciamento do usuário na rede regional e interestadual, conforme pactuado nas Comissões Intergestores.\nIV. Quando uma Rede de Atenção à Saúde abranger mais de uma Região de Saúde em Estados distintos, sua gestão operacional passa automaticamente para a direção nacional do SUS, dispensando pactuação nas Comissões Intergestores.\n\nEstão corretas:",
     "alternativas": [
-      "no limite territorial estrito de um único Município, vedada a integração assistencial entre Municípios pertencentes a Regiões distintas.",
-      "no âmbito de uma Região de Saúde, ou de várias delas, em consonância com diretrizes pactuadas nas Comissões Intergestores.",
-      "nos limites geográficos de um único Estado da Federação, sendo proibida a articulação em redes interestaduais de média e alta complexidade.",
-      "nas áreas cobertas por planos privados de saúde, ficando dispensadas de articulação com as diretrizes das Comissões Intergestores.",
-      "no âmbito exclusivo da esfera federal, sendo organizadas diretamente pelo Ministério da Saúde sem pactuação interfederativa."
+      "I, II, III e IV.",
+      "II, III e IV, apenas.",
+      "I, II e III, apenas.",
+      "I, III e IV, apenas.",
+      "I e II, apenas."
     ],
-    "gabarito": 1,
-    "comentario": "A alternativa correta reproduz a literalidade do art. 7º do Decreto nº 7.508/2011: as Redes de Atenção à Saúde estarão compreendidas no âmbito de uma Região de Saúde, ou de várias delas, em consonância com diretrizes pactuadas nas Comissões Intergestores. As demais impõem limites territoriais artificiais ou suprimem a pactuação."
+    "gabarito": 2,
+    "comentario": "I (art. 2º, VI), II (art. 7º) e III (art. 20) reproduzem a literalidade exata do Decreto nº 7.508/2011. O item IV é falso porque tanto a organização de redes interestaduais quanto o referenciamento interestadual dependem justamente de PACTUAÇÃO NAS COMISSÕES INTERGESTORES (arts. 7º, 20 e 31, III), jamais implicando avocação automática da gestão operacional pela União."
   },
   {
     "id": "MS-SUS-167",
     "edital": "ms403",
     "simulado": 3,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Decreto nº 7.508/2011 — Garantia de Acesso, Transparência e Fluxos (Art. 13)",
+    "assunto": "Decreto nº 7.508/2011 — Deveres dos Entes na Garantia do Acesso Ordenado (Arts. 13 e 14)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Nos termos do art. 13 do Decreto nº 7.508/2011, para assegurar ao usuário o acesso universal, igualitário e ordenado às ações e serviços de saúde do SUS, caberá aos entes federativos, além de outras atribuições pactuadas pelas Comissões Intergestores:",
+    "enunciado": "Nos termos dos arts. 13 e 14 do Decreto nº 7.508/2011, para assegurar ao usuário o acesso universal, igualitário e ordenado às ações e serviços de saúde do SUS, caberá aos entes federativos, além de outras atribuições que venham a ser pactuadas pelas Comissões Intergestores:\n\nI. Garantir a transparência, a integralidade e a equidade no acesso às ações e aos serviços de saúde.\nII. Orientar e ordenar os fluxos das ações e dos serviços de saúde.\nIII. Monitorar o acesso às ações e aos serviços de saúde.\nIV. Ofertar regionalmente as ações e os serviços de saúde, cabendo ao Ministério da Saúde dispor sobre critérios, diretrizes, procedimentos e demais medidas que auxiliem os entes federativos no cumprimento dessas atribuições.\n\nAssinale a alternativa correta.",
     "alternativas": [
-      "restringir a divulgação das filas de regulação aos gestores públicos, vedado o monitoramento pelo Conselho de Saúde e pelos usuários.",
-      "condicionar o agendamento de consultas especializadas à comprovação de residência fixa no município há pelo menos dois anos ininterruptos.",
-      "delegar às operadoras de planos privados de saúde a ordenação dos fluxos assistenciais e o referenciamento da atenção primária à rede hospitalar.",
-      "centralizar a oferta de procedimentos de média complexidade na capital federal, dispensada a organização regionalizada nas Regiões de Saúde.",
-      "garantir transparência, integralidade e equidade, orientar fluxos, monitorar o acesso e ofertar regionalmente."
+      "Apenas os itens I, II e III estão corretos.",
+      "Apenas os itens I, III e IV estão corretos.",
+      "Apenas os itens I e II estão corretos.",
+      "Apenas os itens II, III e IV estão corretos.",
+      "I, II, III e IV estão corretos."
     ],
     "gabarito": 4,
-    "comentario": "A alternativa correta sintetiza os incisos I a IV do art. 13 do Decreto nº 7.508/2011: garantir transparência, integralidade e equidade no acesso; orientar e ordenar os fluxos das ações e serviços; monitorar o acesso; e ofertar regionalmente as ações e serviços de saúde. As demais violam a universalidade, a transparência e a gestão pública do SUS."
+    "comentario": "Todos os quatro itens reproduzem literalmente os incisos I, II, III e IV do art. 13 e o art. 14 do Decreto nº 7.508/2011! Em provas da Avalia, candidatos inseguros costumam duvidar do item IV ('ofertar regionalmente' ou 'caber ao MS dispor sobre critérios... que auxiliem os entes'), mas é texto literal do decreto."
   },
   {
     "id": "MS-SUS-168",
     "edital": "ms403",
     "simulado": 3,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Decreto nº 7.508/2011 — Exigência de Registro na Anvisa na RENAME e Relações Complementares (Art. 29)",
+    "assunto": "Decreto nº 7.508/2011 — Assistência Farmacêutica, RENAME e Registro Sanitário (Arts. 25 a 29)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "De acordo com o art. 29 do Decreto nº 7.508/2011, no tocante à segurança sanitária dos medicamentos e insumos que integram a Relação Nacional de Medicamentos Essenciais (RENAME) e as relações específicas complementares adotadas por Estados, Distrito Federal e Municípios:",
+    "enunciado": "Sobre a Relação Nacional de Medicamentos Essenciais (RENAME) e o acesso universal e igualitário à assistência farmacêutica disciplinados nos arts. 25 a 29 do Decreto nº 7.508/2011, assinale a afirmativa INCORRETA.",
     "alternativas": [
-      "as relações complementares estaduais e municipais podem incluir medicamentos experimentais sem registro na Anvisa mediante autorização do prefeito.",
-      "os medicamentos importados dispensam registro na Anvisa sempre que tiverem aprovação comercial concedida por agência reguladora estrangeira.",
-      "a inclusão de medicamentos na RENAME independe de registro sanitário prévio quando houver recomendação favorável do Conselho Estadual de Saúde.",
-      "a RENAME e a relação específica complementar somente poderão conter produtos com registro na Agência Nacional de Vigilância Sanitária (Anvisa).",
-      "a exigência de registro na Anvisa aplica-se à RENAME federal, ficando dispensada para medicamentos fitoterápicos incluídos em listas municipais."
+      "O acesso à assistência farmacêutica no SUS admite dispensar medicamento da RENAME prescrito em consultório privado fora do SUS, desde que o usuário resida na respectiva Região de Saúde.",
+      "O Ministério da Saúde é o órgão competente para dispor sobre a RENAME e os Protocolos Clínicos e Diretrizes Terapêuticas em âmbito nacional, observadas as diretrizes pactuadas pela CIT, consolidando e publicando as atualizações da RENAME, do FTN e dos PCDT a cada dois anos.",
+      "A RENAME compreende a seleção e a padronização de medicamentos indicados para atendimento de doenças ou de agravos no âmbito do SUS e será acompanhada do Formulário Terapêutico Nacional (FTN), que subsidiará a prescrição, a dispensação e o uso dos seus medicamentos.",
+      "A RENAME e a relação específica complementar somente poderão conter produtos com registro na Agência Nacional de Vigilância Sanitária (Anvisa).",
+      "O Estado, o Distrito Federal e o Município poderão adotar relações específicas e complementares de medicamentos, em consonância com a RENAME, respeitadas as responsabilidades dos entes pelo financiamento de medicamentos, de acordo com o pactuado nas Comissões Intergestores."
     ],
-    "gabarito": 3,
-    "comentario": "A alternativa correta reproduz a literalidade do art. 29 do Decreto nº 7.508/2011: a RENAME e a relação específica complementar somente poderão conter produtos com registro na Anvisa. (Note: aqui o termo 'somente' pertence ao texto literal do decreto!). As demais abrem exceções inexistentes no art. 29."
+    "gabarito": 0,
+    "comentario": "Pegadinha clássica do art. 28, incisos I e II, do Decreto nº 7.508/2011! O acesso universal e igualitário à assistência farmacêutica pressupõe, CUMULATIVAMENTE: (I) estar o usuário assistido por ações e serviços de saúde DO SUS; (II) ter o medicamento sido prescrito por profissional de saúde, NO EXERCÍCIO REGULAR DE SUAS FUNÇÕES NO SUS; (III) conformidade com a RENAME/PCDT ou relação complementar; e (IV) dispensação em unidades indicadas pela direção do SUS. Logo, receita emitida em atendimento privado fora do SUS não cumpre os incisos I e II do art. 28!"
   },
   {
     "id": "MS-SUS-169",
     "edital": "ms403",
     "simulado": 3,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Decreto nº 7.508/2011 — Competências Exclusivas da CIT (Art. 32)",
+    "assunto": "Decreto nº 7.508/2011 — Competências Gerais das Comissões vs. Exclusivas da CIT (Arts. 31 e 32)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Segundo o art. 32 do Decreto nº 7.508/2011, será pactuado de forma exclusiva no âmbito da Comissão Intergestores Tripartite (CIT), NÃO podendo ser definido isoladamente pela CIB ou pela CIR:",
+    "enunciado": "O Decreto nº 7.508/2011 diferencia as matérias pactuadas nas Comissões Intergestores em geral — CIT, CIB e CIR (art. 31) — daquelas que constituem competência EXCLUSIVA da Comissão Intergestores Tripartite — CIT (art. 32). Assinale a alternativa que apresenta apenas matérias de competência EXCLUSIVA da CIT nos termos do art. 32.",
     "alternativas": [
-      "fiscalização contábil dos contratos administrativos municipais e aplicação de multas trabalhistas aos hospitais privados filantrópicos conveniados.",
-      "etapas e prazos do planejamento municipal em consonância com o plano estadual e distribuição local de equipes de saúde da família nos bairros urbanos.",
-      "diretrizes para composição da RENASES, critérios de planejamento integrado e diretrizes de fronteiras.",
-      "indicação da relação de Municípios habilitados no Estado e organização das escalas de plantão das unidades de pronto atendimento de cada comarca.",
-      "homologação do regimento interno do Conselho Municipal de Saúde e emissão de parecer conclusivo sobre as contas anuais das secretarias estaduais."
+      "Diretrizes gerais sobre Regiões de Saúde, integração de limites geográficos, referência e contrarreferência; aspectos operacionais, financeiros e administrativos da gestão compartilhada do SUS; e etapas e prazos do planejamento municipal.",
+      "Aprovação das relações específicas e complementares de medicamentos adotadas pelos Estados e Municípios; instituição formal das Regiões de Saúde interestaduais; e emissão de parecer conclusivo sobre o Relatório Anual de Gestão do Ministério da Saúde.",
+      "Diretrizes de âmbito nacional, estadual, regional e interestadual a respeito da organização das redes de atenção à saúde; responsabilidades dos entes na RAS segundo porte demográfico; e criação de novas Portas de Entrada regionais.",
+      "Diretrizes gerais para composição da RENASES; critérios de planejamento integrado na Região de Saúde pelo compartilhamento da gestão; e diretrizes nacionais, financeiras e operacionais de Regiões em fronteiras internacionais.",
+      "Consolidação e publicação bienal das atualizações da RENAME, do FTN e dos PCDT; avaliação e auditoria anual do cumprimento das metas do COAP; e definição das diretrizes gerais de elaboração dos planos de saúde."
     ],
-    "gabarito": 2,
-    "comentario": "A alternativa correta sintetiza os três incisos do art. 32 do Decreto nº 7.508/2011 (competências exclusivas da CIT): I - diretrizes gerais para a composição da RENASES; II - critérios para o planejamento integrado das ações e serviços de saúde da Região de Saúde em razão do compartilhamento da gestão; e III - diretrizes nacionais, do financiamento e das questões operacionais das Regiões de Saúde situadas em fronteiras com outros países. As demais descrevem atribuições da CIB, dos Conselhos ou de outros órgãos."
+    "gabarito": 3,
+    "comentario": "Questão de discriminação máxima para Analista 403! Apenas a correta reúne os exatos incisos I, II e III do art. 32 do Decreto nº 7.508/2011 (competências EXCLUSIVAS da CIT). A segunda e a terceira misturam incisos do art. 31 (Comissões Intergestores em geral), do art. 19 (CIB) e do art. 9º, parágrafo único; a quarta mistura atos dos Estados (art. 4º, § 1º) e do CNS (art. 36 LC 141); e a quinta mistura atos do Ministério da Saúde (art. 26), do SNA (art. 40) e do CNS (art. 15, § 3º)."
   },
   {
     "id": "MS-SUS-170",
     "edital": "ms403",
     "simulado": 3,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Decreto nº 7.508/2011 — Formulário Terapêutico Nacional e Atualização da RENAME (Arts. 25 e 26)",
+    "assunto": "Decreto nº 7.508/2011 — Periodicidade Bienal e Órgãos Competentes (RENASES, RENAME, FTN e PCDT)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Conforme os arts. 25, parágrafo único, e 26 do Decreto nº 7.508/2011, a Relação Nacional de Medicamentos Essenciais (RENAME) será acompanhada de instrumento que subsidiará a prescrição, a dispensação e o uso dos seus medicamentos, devendo o Ministério da Saúde consolidar e publicar suas atualizações, respectivamente, com o nome e a periodicidade de:",
+    "enunciado": "A respeito da competência normativa e da periodicidade de atualização da RENASES, da RENAME, do Formulário Terapêutico Nacional (FTN) e dos Protocolos Clínicos e Diretrizes Terapêuticas (PCDT) no Decreto nº 7.508/2011 (arts. 22, 25 e 26), informe se é verdadeiro (V) ou falso (F):\n\n( ) O Ministério da Saúde disporá sobre a RENASES em âmbito nacional, observadas as diretrizes pactuadas pela CIT, devendo consolidar e publicar suas atualizações a cada dois anos.\n( ) A primeira RENASES correspondeu à somatória de todas as ações e serviços de saúde que na data da publicação do Decreto nº 7.508/2011 eram ofertados pelo SUS à população, por meio dos entes federados, de forma direta ou indireta.\n( ) O Ministério da Saúde consolidará e publicará as atualizações da RENAME, do respectivo FTN e dos PCDT a cada dois anos.\n( ) A inclusão de novos medicamentos na RENAME e a aprovação bienal do FTN dependem de homologação prévia do Conselho Nacional de Saúde mediante resolução plenária.\n\nA sequência correta é:",
     "alternativas": [
-      "Formulário Terapêutico Nacional (FTN), com atualizações consolidadas e publicadas a cada dois anos.",
-      "Relatório Nacional de Assistência Farmacêutica (RNAF), com atualizações consolidadas e publicadas a cada quatro anos.",
-      "Guia Federal de Prescrição Hospitalar (GFPH), com atualizações consolidadas e publicadas a cada dez anos.",
-      "Protocolo Nacional de Farmacovigilância (PNF), com atualizações consolidadas e publicadas a cada cinco anos.",
-      "Cadastro Nacional de Insumos Essenciais (CNIE), com atualizações consolidadas e publicadas semestralmente."
+      "V - V - V - V.",
+      "V - V - V - F.",
+      "V - V - F - V.",
+      "F - V - V - F.",
+      "V - F - V - F."
     ],
-    "gabarito": 0,
-    "comentario": "A alternativa correta reproduz literalmente os arts. 25, parágrafo único (Formulário Terapêutico Nacional — FTN) e 26, parágrafo único (o Ministério da Saúde consolidará e publicará as atualizações da RENAME, do respectivo FTN e dos PCDT a cada 2 anos) do Decreto nº 7.508/2011. As demais inventam nomes de instrumentos ou erram o prazo bienal."
+    "gabarito": 1,
+    "comentario": "A sequência correta é V - V - V - F. Os três primeiros itens reproduzem literalmente o art. 22 (caput e parágrafo único), o art. 21, parágrafo único (regra da primeira RENASES — muito cobrada!) e o art. 26, parágrafo único. O 4º item é FALSO porque, nos termos do art. 26, caput, do Decreto nº 7.508/2011 (c/c art. 19-Q da Lei nº 8.080/1990), o MINISTÉRIO DA SAÚDE é o órgão competente para dispor sobre a RENAME e os PCDT (assessorado pela Conitec e observadas as diretrizes pactuadas pela CIT), não exigindo homologação plenária prévia do CNS para atualização da RENAME/FTN!"
   },
   {
     "id": "MS-SUS-171",
     "edital": "ms403",
     "simulado": 3,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.080/1990 — Integração dos Hospitais Universitários e de Ensino ao SUS (Art. 45)",
+    "assunto": "Lei nº 8.080/1990 — Hospitais Universitários e Serviços das Forças Armadas (Art. 45)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Nos termos do art. 45 da Lei nº 8.080/1990, os serviços de saúde dos hospitais universitários e de ensino integram-se ao Sistema Único de Saúde (SUS):",
+    "enunciado": "Nos termos completos do art. 45 e seus §§ 1º e 2º da Lei nº 8.080/1990, sobre a integração ao SUS dos hospitais universitários e de ensino e dos serviços de saúde das Forças Armadas, assinale a alternativa correta.",
     "alternativas": [
-      "por meio de credenciamento facultativo válido para atendimento exclusivo aos estudantes e servidores vinculados à respectiva instituição de ensino.",
-      "mediante convênio, preservada a autonomia administrativa quanto a patrimônio, RH, finanças, ensino e pesquisa.",
-      "por meio de contrato de concessão onerosa com autorização para cobrar mensalidade dos pacientes encaminhados pela regulação do SUS.",
-      "mediante estatização imediata e transferência definitiva do patrimônio universitário para a Secretaria Municipal de Saúde do município sede.",
-      "de forma automática e independente de qualquer instrumento jurídico, perdendo a universidade a autonomia sobre ensino, pesquisa e extensão."
+      "Os hospitais universitários e de ensino integram-se ao SUS por convênio, preservada sua autonomia administrativa, patrimonial, financeira e acadêmica, podendo os serviços das Forças Armadas integrar-se em tempo de paz.",
+      "Os hospitais universitários federais integram-se automaticamente à rede própria do Ministério da Saúde independentemente de convênio, transferindo sua gestão patrimonial e financeira à direção estadual do SUS, vedada a integração de hospitais militares das Forças Armadas ao atendimento civil.",
+      "A integração dos hospitais universitários e de ensino ao SUS exige autorização legislativa específica em cada exercício e implica a perda da autonomia universitária sobre os recursos financeiros oriundos do Fundo Nacional de Saúde.",
+      "Os serviços de saúde dos hospitais universitários públicos e privados integram-se ao SUS mediante contrato administrativo de concessão, subordinando-se integralmente à Secretaria Municipal de Saúde quanto à lotação de docentes, recursos financeiros e linhas de pesquisa clínica.",
+      "Os serviços de saúde de sistemas estaduais e municipais de previdência dos servidores públicos permanecem autônomos e desvinculados do SUS, ao passo que os serviços de saúde das Forças Armadas integram-se compulsoriamente à rede básica municipal em tempo de paz."
     ],
-    "gabarito": 1,
-    "comentario": "A alternativa correta reproduz a literalidade do art. 45, caput, da Lei nº 8.080/1990: os serviços de saúde dos hospitais universitários e de ensino integram-se ao SUS mediante convênio, preservada a sua autonomia administrativa em relação ao patrimônio, recursos humanos e financeiros, ensino, pesquisa e extensão, nos limites conferidos pelas instituições a que estejam vinculados. As demais contrariam a autonomia universitária, a gratuidade ou a exigência de convênio."
+    "gabarito": 0,
+    "comentario": "Leitura completa do art. 45 da Lei nº 8.080/1990 (caput, § 1º e § 2º)! Caput: hospitais universitários e de ensino integram-se ao SUS MEDIANTE CONVÊNIO, preservada sua autonomia administrativa (patrimônio, RH, finanças, ensino, pesquisa e extensão). § 1º: em tempo de paz e havendo interesse recíproco, os serviços de saúde das Forças Armadas PODERÃO integrar-se ao SUS (e em tempo de guerra, conforme dispuserem os órgãos de direção). E atenção ao § 2º (que derruba a 4ª alternativa): os serviços de assistência à saúde mantidos pela Previdência Social passaram a integrar o SUS!"
   },
   {
     "id": "MS-SUS-172",
     "edital": "ms403",
     "simulado": 3,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.080/1990 — Estabelecimento de Diretrizes dos Planos de Saúde pelo CNS (Art. 37)",
+    "assunto": "Lei nº 8.080/1990 — Competência sobre Diretrizes dos Planos, Tabelas e Auditoria (Arts. 26, 33 e 37)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "De acordo com o art. 37 da Lei nº 8.080/1990, no processo de planejamento e orçamento do Sistema Único de Saúde, cabe estabelecer as diretrizes a serem observadas na elaboração dos planos de saúde, em função das características epidemiológicas e da organização dos serviços em cada jurisdição administrativa, ao:",
+    "enunciado": "A Lei nº 8.080/1990 distribui com precisão atribuições entre a direção nacional do SUS e o Conselho Nacional de Saúde (CNS) nos capítulos de contratação privada e gestão financeira/planejamento. Assinale a alternativa que relaciona CORRETAMENTE o ato ao respectivo responsável legal.",
     "alternativas": [
-      "Ministério do Planejamento e Orçamento.",
-      "Conselho Federal de Medicina (CFM).",
-      "Congresso Nacional, por decreto legislativo.",
-      "Conselho Nacional de Saúde (CNS).",
-      "Tribunal de Contas da União (TCU)."
+      "Estabelecer as diretrizes a serem observadas na elaboração dos planos de saúde: Comissão Intergestores Tripartite; estabelecer critérios e valores para remuneração de serviços privados contratados: direção nacional do SUS, homologados pela CIB.",
+      "Estabelecer as diretrizes a serem observadas na elaboração dos planos de saúde: Conselho Nacional de Saúde; estabelecer critérios e valores para remuneração de serviços e parâmetros de cobertura assistencial: direção nacional do SUS, aprovados no CNS.",
+      "Acompanhar a conformidade da aplicação dos recursos repassados a Estados e Municípios por meio do sistema de auditoria: Conselho Nacional de Saúde; estabelecer diretrizes de elaboração dos planos de saúde: Ministério do Planejamento e Ministério da Saúde.",
+      "Estabelecer as diretrizes a serem observadas na elaboração dos planos de saúde: direção nacional do SUS, ouvida a CIT; aprovar os valores da tabela nacional de procedimentos: Comissão Nacional de Incorporação de Tecnologias (Conitec).",
+      "Estabelecer parâmetros de cobertura assistencial: direção estadual do SUS em conjunto com a CIB; aprovar diretrizes nacionais dos planos de saúde: Conferência Nacional de Saúde em caráter quadrienal."
     ],
-    "gabarito": 3,
-    "comentario": "A alternativa correta reproduz a literalidade do art. 37 da Lei nº 8.080/1990: o Conselho Nacional de Saúde estabelecerá as diretrizes a serem observadas na elaboração dos planos de saúde, em função das características epidemiológicas e da organização dos serviços em cada jurisdição administrativa. Pegadinha clássica: muitos candidatos marcam o Ministério da Saúde ou a CIT, mas a lei atribui expressamente ao CNS!"
+    "gabarito": 1,
+    "comentario": "Essa questão separa quem domina a lei seca de quem chuta por intuição: (1) art. 37 da Lei nº 8.080/1990 -> quem estabelece as diretrizes a serem observadas na elaboração dos planos de saúde é o CONSELHO NACIONAL DE SAÚDE (CNS); (2) art. 26, caput -> quem estabelece os critérios e valores para remuneração de serviços e os parâmetros de cobertura assistencial é a DIREÇÃO NACIONAL DO SUS, devendo ser APROVADOS NO CNS; e (3) art. 33, § 4º -> quem acompanha a conformidade por meio do sistema de auditoria é o MINISTÉRIO DA SAÚDE."
   },
   {
     "id": "MS-SUS-173",
     "edital": "ms403",
     "simulado": 3,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.080/1990 — Critérios do Art. 35 para Estabelecimento de Valores Transferidos",
+    "assunto": "Lei nº 8.080/1990 e LC nº 141/2012 — Critérios de Transferência e Rateio (Art. 35 da Lei 8.080 e Art. 17 da LC 141)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Segundo o art. 35 da Lei nº 8.080/1990, para o estabelecimento de valores a serem transferidos a Estados, Distrito Federal e Municípios, será utilizada a combinação de determinados critérios, segundo análise técnica de programas e projetos. NÃO figura entre os critérios listados nos incisos do art. 35:",
+    "enunciado": "Analise os critérios legais estabelecidos no art. 35 da Lei nº 8.080/1990 para a definição de valores a serem transferidos a Estados, Distrito Federal e Municípios:\n\nI. Perfil demográfico da região e perfil epidemiológico da população a ser coberta.\nII. Características quantitativas e qualitativas da rede de saúde na área e desempenho técnico, econômico e financeiro no período anterior.\nIII. Níveis de participação do setor saúde nos orçamentos estaduais e municipais e previsão do plano quinquenal de investimentos da rede.\nIV. Ressarcimento do atendimento a serviços prestados para outras esferas de governo.\n\nConsiderando o texto vigente dos incisos I a VII do caput do art. 35 da Lei nº 8.080/1990, estão corretos:",
     "alternativas": [
-      "desempenho técnico, econômico e financeiro no período anterior e níveis de participação da saúde nos orçamentos locais.",
-      "características quantitativas e qualitativas da rede de saúde na área de abrangência do ente.",
-      "volume de arrecadação de receitas provenientes de planos privados de assistência médica suplementar no município.",
-      "previsão do plano quinquenal de investimentos da rede e ressarcimento do atendimento a serviços prestados para outras esferas.",
-      "perfil demográfico e perfil epidemiológico da população a ser coberta na respectiva região."
+      "II, III e IV, apenas.",
+      "I, II e IV, apenas.",
+      "I, II, III e IV.",
+      "I e II, apenas.",
+      "I, III e IV, apenas."
     ],
     "gabarito": 2,
-    "comentario": "A alternativa correta identifica o critério estranho ao art. 35 da Lei nº 8.080/1990: a arrecadação de planos privados suplementares não compõe os sete incisos do art. 35. Os sete critérios literais são: I - perfil demográfico; II - perfil epidemiológico; III - características quantitativas e qualitativas da rede; IV - desempenho técnico, econômico e financeiro no período anterior; V - níveis de participação do setor saúde nos orçamentos estaduais e municipais; VI - previsão do plano quinquenal de investimentos; e VII - ressarcimento do atendimento a serviços prestados para outras esferas."
+    "comentario": "Todos os quatro itens estão 100% corretos e reproduzem os exatos SETE incisos vigentes do caput do art. 35 da Lei nº 8.080/1990! (Nota histórica importante: a LC nº 141/2012, em seu art. 47, revogou o § 1º do art. 35 — aquele da metade por habitante —, mas MANTEVE EM PLENO VIGOR o caput e os incisos I a VII do art. 35, inclusive 'previsão do plano quinquenal de investimentos' e 'ressarcimento do atendimento a serviços prestados para outras esferas'!)."
   },
   {
     "id": "MS-SUS-174",
     "edital": "ms403",
     "simulado": 3,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.080/1990 — Telessaúde: Dispensa de Inscrição Secundária e Restrições Normativas (Arts. 26-E e 26-F)",
+    "assunto": "Lei nº 8.080/1990 — Telessaúde: Princípios, Primeira Consulta e LGPD (Arts. 26-A a 26-H)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Nos termos dos arts. 26-D, 26-E e 26-F da Lei nº 8.080/1990 (incluídos pela Lei nº 14.510/2022), quanto ao exercício da telessaúde em todo o território nacional e à edição de atos normativos pelos conselhos profissionais, é correto afirmar que:",
+    "enunciado": "Acerca da disciplina legal da telessaúde prevista nos arts. 26-A a 26-H da Lei nº 8.080/1990 (incluídos pela Lei nº 14.510/2022), informe se é verdadeiro (V) ou falso (F):\n\n( ) A telessaúde abrange a prestação remota de serviços relacionados a todas as profissões da área da saúde regulamentadas pelos órgãos competentes do Poder Executivo federal.\n( ) Ao profissional de saúde são assegurados a liberdade e a completa independência de decidir sobre a utilização ou não da telessaúde, exceto em relação à primeira consulta, que deverá ocorrer obrigatoriamente na modalidade presencial.\n( ) Os atos do profissional de saúde, quando praticados na modalidade telessaúde, terão validade em todo o território nacional, ficando o profissional dispensado de inscrição secundária ou complementar na jurisdição do paciente quando atuar exclusivamente nessa modalidade.\n( ) É vedado ao poder público exigir que a empresa intermediadora de serviços médicos por telessaúde mantenha sede ou presença física prévia no Município onde o serviço remoto é ofertado como condição para contratação complementar.\n\nA sequência correta é:",
     "alternativas": [
-      "a validade dos atos praticados por meio de telessaúde limita-se ao território do Estado em que o profissional mantém consultório físico regularmente licenciado pela vigilância sanitária.",
-      "a prática da telessaúde dispensa a observância da Lei Geral de Proteção de Dados Pessoais (LGPD) quando o atendimento for realizado integralmente no âmbito da rede pública do SUS.",
-      "os conselhos federais de fiscalização profissional podem proibir discricionariamente a telessaúde em qualquer especialidade, dispensada justificativa técnica sobre risco de dano.",
-      "o profissional deve requerer inscrição secundária prévia em cada conselho regional onde residam os pacientes atendidos remotamente, sob pena de exercício ilegal da profissão.",
-      "dispensa-se inscrição secundária em outra UF, e restrição normativa exige comprovar risco de danos ao paciente."
+      "V - V - F - V.",
+      "F - F - V - V.",
+      "V - V - V - F.",
+      "V - F - F - V.",
+      "V - F - V - V."
     ],
     "gabarito": 4,
-    "comentario": "A alternativa correta combina os arts. 26-E (dispensa de inscrição secundária ou complementar do profissional de saúde que exercer a profissão em outra jurisdição por meio da telessaúde) e 26-F (ato normativo que pretenda restringir a prestação de serviço de telessaúde deverá demonstrar a imprescindibilidade da medida para que sejam evitados danos à saúde dos pacientes) da Lei nº 8.080/1990. O art. 26-D prevê validade nacional e o art. 26-G exige estrita observância da LGPD."
+    "comentario": "Olhe o veneno do 2º item frente ao art. 26-A, parágrafo único (ou art. 26-B, parágrafo único / art. 26-A): a Lei nº 14.510/2022 determinou expressamente que ao profissional são assegurados a liberdade e a completa independência de decidir sobre a utilização ou não da telessaúde, INCLUSIVE EM RELAÇÃO À PRIMEIRA CONSULTA, atendimento ou procedimento! (Foi exatamente para superar antigas resoluções restritivas de conselhos que proibiam 1ª consulta remota!). Os demais itens reproduzem fielmente os arts. 26-B, 26-D, 26-E e 26-H."
   },
   {
     "id": "MS-SUS-175",
     "edital": "ms403",
     "simulado": 3,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.080/1990 — Serviços Privados de Assistência à Saúde (Arts. 20 a 22)",
+    "assunto": "Lei nº 8.080/1990 — Serviços Privados Livres vs. Participação Complementar (Arts. 20 a 26)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Conforme os arts. 20 a 22 da Lei nº 8.080/1990, acerca dos serviços privados de assistência à saúde exercidos por profissionais liberais e pessoas jurídicas de direito privado, assinale a alternativa correta.",
+    "enunciado": "Comparando o regime jurídico dos serviços privados de assistência à saúde em geral (arts. 20 a 23) com o regime da participação complementar no SUS (arts. 24 a 26) na Lei nº 8.080/1990, assinale a alternativa correta.",
     "alternativas": [
-      "Na prestação de serviços privados de assistência à saúde, serão observados os princípios éticos e as normas expedidas pelo órgão de direção do SUS quanto às condições para seu funcionamento.",
-      "A assistência à saúde é monopólio estatal no Brasil, admitindo-se a atuação de profissionais liberais mediante delegação expressa do Ministério da Saúde.",
-      "A fiscalização técnica dos consultórios particulares compete aos Conselhos Municipais de Saúde, afastada a atuação dos órgãos de vigilância sanitária do Poder Executivo.",
-      "As pessoas jurídicas de direito privado sem fins lucrativos estão impedidas de oferecer serviços próprios de saúde fora do regime de participação complementar no SUS.",
-      "Os serviços privados que não mantêm contrato com o SUS ficam dispensados de observar as normas sanitárias e de funcionamento expedidas pela direção do SUS."
+      "Os serviços privados de assistência à saúde que não mantêm contrato ou convênio com o Poder Público submetem-se apenas à autorregulação ética de seus conselhos profissionais, aplicando-se as normas sanitárias de funcionamento expedidas pela direção do SUS somente às entidades conveniadas.",
+      "Os critérios e valores para remuneração dos serviços privados contratados pelo SUS são livremente pactuados por cada Secretaria Municipal de Saúde conforme os preços de mercado locais, dispensada a observância de parâmetros nacionais aprovados pelo Conselho Nacional de Saúde.",
+      "A vedação ao exercício de cargo de chefia ou função de confiança no SUS prevista no art. 26, § 4º, alcança apenas os proprietários de empresas privadas com fins lucrativos contratadas, não se aplicando aos administradores e dirigentes de entidades filantrópicas conveniadas.",
+      "Mesmo fora do SUS, os serviços privados observam princípios éticos e normas de funcionamento expedidas pela direção do SUS; quando contratados ou conveniados, submetem-se também às normas administrativas, diretrizes do SUS e direito público.",
+      "A participação complementar dos serviços privados no SUS formaliza-se mediante contrato de direito privado regido supletivamente pela legislação civil, reservando-se o convênio de direito público exclusivamente às entidades filantrópicas detentoras de certificado federal."
     ],
-    "gabarito": 0,
-    "comentario": "A alternativa correta reproduz a literalidade do art. 22 da Lei nº 8.080/1990: na prestação de serviços privados de assistência à saúde, serão observados os princípios éticos e as normas expedidas pelo órgão de direção do SUS quanto às condições para seu funcionamento (mesmo sendo livre à iniciativa privada, art. 21). As demais negam a submissão normativa, violam a liberdade da iniciativa privada ou confundem controle social com poder de polícia sanitária."
+    "gabarito": 3,
+    "comentario": "Cinco alternativas densas que testam nuances reais dos arts. 22, 24 e 26 da Lei nº 8.080/1990: (1) art. 22 -> MESMO na iniciativa privada pura (fora do SUS), observam-se os princípios éticos e as normas expedidas pelo órgão de direção do SUS quanto às condições de funcionamento; (2) art. 24, parágrafo único -> participação complementar é mediante contrato ou convênio, observadas as normas de DIREITO PÚBLICO; (3) art. 26, caput -> critérios e valores estabelecidos pela direção nacional e aprovados no CNS; e (4) art. 26, § 4º -> a vedação de chefia/função de confiança no SUS atinge proprietários, administradores e dirigentes de QUAISQUER entidades ou serviços contratados/conveniados (inclusive filantrópicas!)."
   },
   {
     "id": "MS-SUS-176",
     "edital": "ms403",
     "simulado": 3,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "LC nº 141/2012 — Percentuais Superiores em Constituições Estaduais ou Leis Orgânicas (Art. 11)",
+    "assunto": "LC nº 141/2012 — Pisos Superiores Locais e Vinculação de Rendimentos (Arts. 11 a 14)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Nos termos do art. 11 da Lei Complementar nº 141/2012, caso a Constituição de um Estado ou a Lei Orgânica de um Município estabeleça percentual mínimo anual de aplicação em ações e serviços públicos de saúde superior aos pisos fixados nessa Lei Complementar (12% e 15%):",
+    "enunciado": "Sobre os pisos estabelecidos em Constituições Estaduais ou Leis Orgânicas e o regime dos recursos alocados aos Fundos de Saúde na Lei Complementar nº 141/2012, analise as afirmativas:\n\nI. Os Estados, o Distrito Federal e os Municípios deverão observar o disposto nas respectivas Constituições ou Leis Orgânicas sempre que os percentuais nelas estabelecidos forem superiores aos fixados na LC nº 141/2012 para aplicação em ASPS.\nII. Caso a Lei Orgânica Municipal fixe percentual de 18% para aplicação em saúde, os 3% excedentes ao piso federal de 15% poderão ser cumpridos mediante cômputo de despesas com aposentadorias de servidores municipais da saúde.\nIII. Os recursos de impostos e transferências constitucionais destinados à saúde devem ser repassados diretamente ao Fundo de Saúde do respectivo ente da Federação, constituindo este a unidade orçamentária e gestora desses recursos.\n\nEstá correto o que se afirma em:",
     "alternativas": [
-      "o ente federativo poderá optar anualmente, por decreto do chefe do Executivo, entre o percentual da sua Lei Orgânica e o piso mínimo federal.",
-      "os percentuais locais superiores só produzem efeitos jurídicos após aprovação específica da Comissão Intergestores Tripartite e do Senado Federal.",
-      "os Estados, o Distrito Federal e os Municípios deverão observar os percentuais superiores estabelecidos em suas respectivas Constituições ou Leis Orgânicas.",
-      "a diferença excedente aos pisos federais poderá ser aplicada livremente em programas de merenda escolar ou assistência social sem descaracterizar o mínimo.",
-      "prevalecerão obrigatoriamente os percentuais de 12% e 15% da LC nº 141/2012, ficando revogadas automaticamente as normas locais que fixem pisos maiores."
+      "I e III, apenas.",
+      "I e II, apenas.",
+      "I, II e III.",
+      "II e III, apenas.",
+      "I, apenas."
     ],
-    "gabarito": 2,
-    "comentario": "A alternativa correta reproduz a literalidade do art. 11 da LC nº 141/2012: os Estados, o Distrito Federal e os Municípios deverão observar o disposto nas respectivas Constituições ou Leis Orgânicas sempre que os percentuais nelas estabelecidos forem superiores aos fixados na LC nº 141/2012 para aplicação em ASPS. Clássica pegadinha de federalismo fiscal!"
+    "gabarito": 0,
+    "comentario": "I (art. 11) e III (arts. 14 e 16) são literais. O item II traz uma armadilha tentadora ('usar a folga acima dos 15% federais para pagar inativos da saúde'), mas é FALSO: o art. 11 determina observar os percentuais superiores locais 'PARA APLICAÇÃO EM AÇÕES E SERVIÇOS PÚBLICOS DE SAÚDE', cujo conceito (arts. 2º, 3º e 4º, I) veda terminantemente o cômputo de aposentadorias e pensões!"
   },
   {
     "id": "MS-SUS-177",
     "edital": "ms403",
     "simulado": 3,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "LC nº 141/2012 — Alimentação de Pacientes vs. Merenda Escolar (Art. 4º, III e Art. 3º, II)",
+    "assunto": "LC nº 141/2012 — Ressalva de Alimentação e Programas Nutricionais como ASPS (Art. 4º, III c/c Art. 3º, II)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "De acordo com o art. 4º, inciso III, da Lei Complementar nº 141/2012, NÃO constituirão despesas com ações e serviços públicos de saúde as despesas com merenda escolar e outros programas de alimentação, ainda que executados em unidades do SUS, RESSALVANDO-SE:",
+    "enunciado": "Um analista financeiro do SUS examina quatro despesas com alimentação e nutrição executadas por um Município para verificar quais podem compor o mínimo constitucional de 15% da LC nº 141/2012. À luz estrita do art. 4º, inciso III, combinado com o art. 3º, inciso II, da referida Lei Complementar, assinale a alternativa correta.",
     "alternativas": [
-      "a merenda escolar distribuída em escolas municipais de ensino fundamental localizadas no mesmo bairro de uma Unidade Básica de Saúde.",
-      "o auxílio-alimentação pago em pecúnia aos servidores administrativos de todas as secretarias municipais vinculadas à prefeitura local.",
-      "os programas de distribuição gratuita de cestas básicas coordenados pela Secretaria de Assistência Social em períodos de estiagem prolongada.",
-      "a alimentação prestada na atenção integral à saúde, como a nutrição de pacientes internados no SUS.",
-      "os restaurantes populares mantidos pelo governo estadual com cobrança subsidiada de refeições abertas à população trabalhadora em geral."
+      "São vedadas quaisquer despesas com aquisição de gêneros alimentícios ou fórmulas nutricionais no âmbito do SUS, inclusive para pacientes em internação hospitalar ou domiciliar, devendo tais gastos correr por conta da assistência social.",
+      "Vedam-se gastos com merenda escolar e programas de alimentação, mesmo em unidades do SUS, ressalvadas ações nutricionais inseridas na atenção integral e universal em todos os níveis.",
+      "São computáveis despesas com programas de suplementação alimentar materna e escolar, desde que prescritos por nutricionistas da atenção primária e executados fisicamente dentro das Unidades Básicas de Saúde.",
+      "São computáveis despesas com merenda escolar enriquecida em creches públicas municipais quando o programa integrar plano intersetorial de combate à desnutrição infantil aprovado pelo Conselho Municipal de Saúde.",
+      "São computáveis despesas com restaurantes comunitários e bancos municipais de alimentos na proporção exata dos usuários encaminhados por receituário das equipes de Saúde da Família."
     ],
-    "gabarito": 3,
-    "comentario": "A alternativa correta reflete a ressalva expressa no art. 4º, inciso III, da LC nº 141/2012: veda-se o cômputo de merenda escolar e outros programas de alimentação, ainda que executados em unidades do SUS, 'ressalvando-se o disposto no inciso II do art. 3º' (atenção integral e universal à saúde — isto é, a alimentação/terapia nutricional de pacientes atendidos/internados no SUS é ASPS!). As demais são despesas estranhas à saúde."
+    "gabarito": 1,
+    "comentario": "Leitura cirúrgica do art. 4º, inciso III, da LC nº 141/2012: NÃO constituirão despesas com ASPS aquelas decorrentes de 'merenda escolar e outros programas de alimentação, AINDA QUE EXECUTADOS EM UNIDADES DO SUS, ressalvando-se o disposto no inciso II do art. 3º' (atenção integral e universal à saúde em todos os níveis de complexidade — ex.: alimentação hospitalar/enteral/parenteral de pacientes assistidos). Repare como a 2ª e a 4ª opções tentam enganar usando 'executados dentro das UBS' ou 'aprovado pelo Conselho de Saúde'!"
   },
   {
     "id": "MS-SUS-178",
     "edital": "ms403",
     "simulado": 3,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "LC nº 141/2012 — Demonstrativo Bimestral no RREO (Art. 35)",
+    "assunto": "LC nº 141/2012 — Demonstrativo no RREO, Cálculo Bimestral e Publicidade (Art. 35)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Conforme o art. 35 da Lei Complementar nº 141/2012, as receitas correntes e as despesas com ações e serviços públicos de saúde serão apuradas e publicadas nos balanços do Poder Executivo, bem como em demonstrativo próprio que acompanhará o relatório previsto no art. 165, § 3º, da Constituição Federal (RREO), cuja periodicidade de publicação é:",
+    "enunciado": "Sobre a apuração e publicação bimestral das receitas e despesas com ações e serviços públicos de saúde previstas no art. 35 da Lei Complementar nº 141/2012, informe se é verdadeiro (V) ou falso (F):\n\n( ) As receitas correntes e as despesas com ações e serviços públicos de saúde serão apuradas e publicadas nos balanços do Poder Executivo, assim como em demonstrativo próprio que acompanhará o relatório de que trata o § 3º do art. 165 da Constituição Federal (RREO).\n( ) Os dados do demonstrativo próprio de saúde que acompanha o RREO possuem periodicidade bimestral, distinta da periodicidade quadrimestral das audiências públicas do art. 36.\n( ) A metodologia de cálculo e os modelos dos demonstrativos contábeis do RREO referentes às ASPS são definidos autonomamente por cada Comissão Intergestores Bipartite conforme as peculiaridades regionais.\n( ) O cálculo do cumprimento dos percentuais mínimos no demonstrativo do último bimestre do exercício deverá observar o limite das disponibilidades de caixa consolidadas no Fundo de Saúde quanto aos Restos a Pagar inscritos.\n\nA sequência correta é:",
     "alternativas": [
-      "semestral, até o último dia útil dos meses de junho e dezembro.",
-      "bimestral, até trinta dias após o encerramento de cada bimestre.",
-      "mensal, até o décimo dia útil do mês posterior à arrecadação.",
-      "quadrimestral, até o final dos meses de maio, setembro e fevereiro.",
-      "anual, até o dia trinta de março do exercício financeiro subsequente."
+      "F - V - V - F.",
+      "V - F - F - V.",
+      "V - F - V - V.",
+      "V - V - F - V.",
+      "V - V - V - F."
     ],
-    "gabarito": 1,
-    "comentario": "A alternativa correta combina o art. 35 da LC nº 141/2012 com o art. 165, § 3º, da CF/88: o Relatório Resumido da Execução Orçamentária (RREO), acompanhado do demonstrativo próprio das receitas e despesas com ASPS, é publicado até trinta dias após o encerramento de cada BIMESTRE. Não confundir com o Relatório Detalhado do Quadrimestre Anterior (RDQA, art. 36 — quadrimestral) nem com o Relatório Anual de Gestão (RAG — anual até 30 de março)!"
+    "gabarito": 3,
+    "comentario": "A sequência correta é V - V - F - V. O 3º item é FALSO porque, nos termos dos arts. 32 e 35 da LC nº 141/2012 (c/c LRF), cabe ao ÓRGÃO CENTRAL DE CONTABILIDADE DA UNIÃO (STN), ouvidos o Ministério da Saúde e o CNS/órgãos técnicos, padronizar os demonstrativos em âmbito nacional para consolidação no SIOPS — jamais cada CIB define modelo contábil próprio!"
   },
   {
     "id": "MS-SUS-179",
     "edital": "ms403",
     "simulado": 3,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "LC nº 141/2012 — Encaminhamento de Irregularidades ao Ministério Público pelos Tribunais de Contas (Art. 37)",
+    "assunto": "LC nº 141/2012 — Atuação Articulada de Controle Externo, Ministério Público e Legislativo (Arts. 37 e 38)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Nos termos do art. 37 da Lei Complementar nº 141/2012, os órgãos fiscalizadores competentes (Tribunais de Contas) deverão adotar providência específica quando constatarem o descumprimento dos percentuais mínimos constitucionais ou das normas da LC nº 141/2012, que consiste em:",
+    "enunciado": "Considerando as normas de fiscalização e controle previstas nos arts. 37, 38 e 40 da Lei Complementar nº 141/2012, assinale a alternativa correta.",
     "alternativas": [
-      "remanejar diretamente dotações do orçamento do Poder Legislativo local para cobrir o déficit apurado no Fundo Municipal de Saúde.",
-      "substituir o Conselho de Saúde na aprovação do Plano Plurianual de Saúde do quadriênio subsequente no respectivo ente federativo.",
-      "arquivar o processo de contas anuais sempre que o gestor comprovar o cumprimento do piso mínimo constitucional na área da educação.",
-      "conceder anistia fiscal automática ao ente federativo inadimplente quando o déficit for inferior a dois por cento da receita de impostos.",
-      "encaminhar ao Ministério Público cópia dos pareceres prévios ou das decisões adotadas para apuração de eventual responsabilidade."
+      "Constatada divergência na aplicação do mínimo pelo sistema de auditoria do SUS, a ciência ao Ministério Público somente ocorrerá após o encerramento do mandato do Chefe do Poder Executivo para resguardar a continuidade administrativa.",
+      "A fiscalização exercida pelo Poder Legislativo restringe-se à verificação aritmética do percentual mínimo anual, não abrangendo o cumprimento das metas para a saúde estabelecidas na Lei de Diretrizes Orçamentárias.",
+      "O Legislativo fiscalizará a lei diretamente ou com auxílio dos Tribunais de Contas, auditoria do SUS, controle interno e Conselho de Saúde, cabendo aos fiscalizadores remeter ao MP cópia de decisões sobre descumprimento.",
+      "A emissão de parecer favorável pelo Conselho de Saúde sobre o Relatório Anual de Gestão vincula o julgamento técnico do Tribunal de Contas competente quanto à regularidade do cumprimento do piso constitucional.",
+      "Compete privativamente ao Tribunal de Contas da União julgar o cumprimento dos percentuais mínimos estaduais e municipais de 12% e 15% sobre impostos próprios, afastada a atuação dos Tribunais de Contas dos Estados e dos Municípios."
     ],
-    "gabarito": 4,
-    "comentario": "A alternativa correta reflete o art. 37 da LC nº 141/2012 (c/c art. 38): os órgãos fiscalizadores competentes darão ciência e encaminharão ao Ministério Público cópia dos pareceres prévios ou decisões quando constatarem descumprimento da LC nº 141/2012, visando à responsabilização civil, administrativa e penal (inclusive improbidade/crime de responsabilidade). As demais criam anistias ou usurpações de competência."
+    "gabarito": 2,
+    "comentario": "Síntese fiel dos arts. 37 e 38 da LC nº 141/2012! Nas erradas: os pisos de 12% e 15% sobre receitas estaduais/municipais são fiscalizados pelos respectivos Tribunais de Contas estaduais/municipais/DF (enquanto o TCU fiscaliza recursos federais repassados); o parecer do Conselho não vincula o Tribunal de Contas; a ciência ao MP é imediata (arts. 27 e 37); e o art. 38, II inclui expressamente a ênfase no cumprimento das metas para a saúde estabelecidas na LDO!"
   },
   {
     "id": "MS-SUS-180",
     "edital": "ms403",
     "simulado": 3,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "LC nº 141/2012 — Remuneração de Pessoal Ativo vs. Afastado em Atividade Alheia (Art. 3º, X vs. Art. 4º, II)",
+    "assunto": "LC nº 141/2012 — Despesas com Pessoal na Saúde: Casos Computáveis e Vedados (Arts. 3º e 4º)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "À luz dos arts. 3º e 4º da Lei Complementar nº 141/2012, em relação às despesas com pessoal no âmbito da apuração dos recursos mínimos em saúde, assinale a alternativa correta.",
+    "enunciado": "Analise as quatro situações abaixo relativas a despesas de pessoal pagas por uma Secretaria Estadual de Saúde:\n\nI. Remuneração de médicos, enfermeiros e técnicos administrativos ativos da Secretaria de Saúde em efetivo exercício nas unidades assistenciais e de apoio administrativo imprescindível do SUS.\nII. Remuneração de servidor efetivo do cargo de farmacêutico da Secretaria de Saúde cedido, com ônus para a origem, para assessorar a Secretaria Estadual de Educação em programa de prevenção escolar.\nIII. Pagamento de gratificação de incentivo de desempenho a profissionais ativos das equipes de vigilância sanitária e epidemiológica estadual em atividade na área.\nIV. Pagamento de pensão por morte aos dependentes de ex-servidor médico efetivo que faleceu em decorrência de acidente em serviço em hospital público estadual.\n\nÀ luz dos arts. 3º e 4º da LC nº 141/2012, são computáveis como despesas com ASPS apenas:",
     "alternativas": [
-      "Computa-se a remuneração do pessoal ativo da área de saúde em atividade na área, vedado o cômputo de pessoal ativo em atividade alheia à saúde e de inativos.",
-      "Computa-se a remuneração de servidores efetivos da saúde cedidos para exercer cargos administrativos na Secretaria de Obras ou na Secretaria de Fazenda.",
-      "Veda-se o cômputo de qualquer despesa com remuneração de pessoal ativo, restringindo-se o mínimo constitucional a investimentos físicos e compra de insumos.",
-      "Computam-se integralmente os proventos de aposentadorias e pensões de servidores que atuaram na secretaria de saúde durante toda a carreira funcional.",
-      "Admite-se o cômputo de servidores cedidos a outros órgãos desde que o pagamento da folha continue vinculado contabilmente ao Fundo Municipal de Saúde."
+      "III, apenas.",
+      "I, III e IV.",
+      "I, II, III e IV.",
+      "I, II e III.",
+      "I e III."
     ],
-    "gabarito": 0,
-    "comentario": "A alternativa correta reproduz a distinção cirúrgica da LC nº 141/2012: o art. 3º, X admite a remuneração do pessoal ATIVO da área de saúde EM ATIVIDADE NA ÁREA; já o art. 4º, incisos I e II, veda expressamente o pagamento de aposentadorias e pensões (inclusive de servidores da saúde) e o pessoal ativo da área de saúde quando em atividade ALHEIA à referida área (ex.: servidor da saúde cedido para outra secretaria!)."
+    "gabarito": 4,
+    "comentario": "Estudo de caso excelente para Analista 403! I e III são computáveis (art. 3º, incisos I, X e XI: pessoal ativo da área de saúde em atividade na área e ações de apoio administrativo imprescindíveis realizadas pelas instituições públicas do SUS). II é VEDADO pelo art. 4º, inciso II ('pessoal ativo da área de saúde quando em atividade alheia à referida área', mesmo pago pela origem!). IV é VEDADO pelo art. 4º, inciso I ('pagamento de aposentadorias e pensões, inclusive dos servidores da saúde', qualquer que seja a causa da aposentadoria/pensão!)."
   },
   {
     "id": "MS-PORT-021",
@@ -4760,570 +4760,570 @@ window.BANCO_MS403 = [
     "edital": "ms403",
     "simulado": 4,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Decreto nº 1.232/1994 — Requisitos para Transferência (Art. 2º)",
+    "assunto": "Decreto nº 1.232/1994 e Lei nº 8.142/1990 — Cotejo entre Requisitos de Transferência",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia / AOCP)",
-    "enunciado": "Nos termos do art. 2º, caput, do Decreto nº 1.232/1994, a transferência regular e automática de recursos do Fundo Nacional de Saúde para os Estados, o Distrito Federal e os Municípios fica condicionada à existência de:",
+    "enunciado": "Ao comparar literalmente as exigências do art. 2º, caput e § 1º, do Decreto nº 1.232/1994 com o rol de requisitos do art. 4º da Lei nº 8.142/1990 para as transferências regulares e automáticas do Fundo Nacional de Saúde, verifica-se corretamente que:",
     "alternativas": [
-      "consórcio público intermunicipal de saúde regularmente registrado e autorização orçamentária prévia do Senado Federal.",
-      "Comissão Intergestores Regional formalmente instalada e Contrato Organizativo da Ação Pública da Saúde vigente no território.",
-      "auditoria prévia concluída pelo Tribunal de Contas da União e termo de convênio anual assinado com o Ministério da Saúde.",
-      "fundo de saúde com personalidade jurídica de direito privado, dispensada a aprovação do plano de saúde pelo Conselho local.",
-      "fundo de saúde e apresentação de plano de saúde aprovado pelo Conselho de Saúde, com indicação da contrapartida orçamentária."
+      "o Decreto nº 1.232/1994 restringiu a modalidade de transferência regular e automática aos Municípios com gestão plena hospitalar, mantendo a exigência de convênio para os Estados e o Distrito Federal.",
+      "o Decreto nº 1.232/1994 dispensou a aprovação do Plano de Saúde pelo respectivo Conselho de Saúde quando a proposta orçamentária municipal já previr a contrapartida mínima constitucional.",
+      "ambos os diplomas condicionam cada transferência mensal à homologação prévia do Relatório Anual de Gestão pelo Tribunal de Contas da União e pela Comissão Intergestores Tripartite.",
+      "a Lei nº 8.142/1990 exige prazo máximo de três anos para a implantação do Plano de Carreira, Cargos e Salários (PCCS), ao passo que o Decreto nº 1.232/1994 reduziu esse prazo para dezoito meses.",
+      "o Decreto nº 1.232/1994 explicita a consolidação regional e estadual dos planos municipais e a indicação, pelas Comissões Bipartites, dos Municípios que contem com rede própria ou contratada apta à atenção integral."
     ],
     "gabarito": 4,
-    "comentario": "A alternativa correta reproduz a literalidade do art. 2º, caput, do Decreto nº 1.232/1994: a transferência fica condicionada à existência de fundo de saúde e à apresentação de plano de saúde, aprovado pelo respectivo Conselho de Saúde, do qual conste a contrapartida de recursos no orçamento do Estado, do Distrito Federal ou do Município. As demais confundem institutos do Decreto nº 7.508/2011 ou criam exigências inexistentes."
+    "comentario": "Comparação normativa refinada para o Cargo 403: o art. 2º, § 1º, do Decreto nº 1.232/1994 acrescentou no plano regulamentar a consolidação regional/estadual dos planos municipais e a indicação pela CIB dos Municípios com rede própria ou contratada apta à atenção integral. Nas demais: o prazo do PCCS na Lei 8.142 (art. 4º, VI) é de 2 anos (não 3 anos, e o Dec. 1.232 não fala em 18 meses); o Dec. 1.232 mantém a aprovação do plano pelo Conselho (art. 2º, caput); não há homologação prévia mensal pelo TCU; e Estados, DF e Municípios recebem fundo a fundo sem convênio (art. 1º)."
   },
   {
     "id": "MS-SUS-057",
     "edital": "ms403",
     "simulado": 4,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "LC nº 141/2012 — Vedação de Dupla Contagem de Transferências (Art. 10)",
+    "assunto": "LC nº 141/2012 — Vedação de Dupla Contagem e Base de Apuração (Arts. 9º e 10)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia / AOCP)",
-    "enunciado": "Nos termos do art. 10 da Lei Complementar nº 141/2012, para efeito da apuração da aplicação dos recursos mínimos em ações e serviços públicos de saúde pelos Estados, pelo Distrito Federal e pelos Municípios:",
+    "enunciado": "Para apurar se um Município atingiu o percentual mínimo anual de 15% em ações e serviços públicos de saúde previsto na Lei Complementar nº 141/2012, a equipe econômica da Secretaria de Saúde analisou quatro rubricas executadas no exercício. À luz dos arts. 7º, 9º e 10 da LC nº 141/2012, assinale a alternativa correta.",
     "alternativas": [
-      "serão consideradas as despesas custeadas com receitas próprias de impostos e transferências constitucionais, excluídas as custeadas com recursos transferidos pela União ou Estados.",
-      "poderão ser incluídas no percentual mínimo municipal as despesas pagas integralmente com convênios voluntários da União destinados a obras hospitalares regionais.",
-      "serão aceitas como aplicação mínima própria as despesas custeadas por doações de organismos internacionais ou recursos repassados por emendas federais de custeio.",
-      "serão computadas em dobro as despesas financiadas com recursos oriundos de transferências fundo a fundo do Fundo Nacional de Saúde para incentivo à atenção primária.",
-      "serão descontadas da base de cálculo municipal as parcelas recebidas do Fundo de Participação dos Municípios (FPM) e da cota-parte do ICMS estadual."
+      "Integram a base municipal a dívida ativa, multas e juros dos impostos locais, excluídas do mínimo próprio as despesas custeadas com transferências do SUS da União ou do Estado.",
+      "As compensações financeiras provenientes de impostos e transferências constitucionais ficam fora da base de cálculo municipal, enquanto os rendimentos de aplicações financeiras das transferências federais abatem o piso próprio local.",
+      "As despesas pagas pelo Fundo Municipal de Saúde com recursos recebidos na modalidade fundo a fundo do Fundo Nacional de Saúde são computadas para o cumprimento simultâneo do mínimo da União e do mínimo de 15% do Município.",
+      "As parcelas recebidas do Fundo de Participação dos Municípios (FPM) e da cota-parte de 25% do ICMS são excluídas da base de cálculo municipal para evitar bitributação com os pisos da União e do Estado.",
+      "A dívida ativa tributária e os juros de mora arrecadados em execução fiscal de IPTU e ISS são excluídos da base de cálculo dos 15%, por constituírem receitas extraordinárias de exercícios anteriores."
     ],
     "gabarito": 0,
-    "comentario": "A alternativa correta reflete o art. 10 da LC nº 141/2012 (c/c arts. 6º e 7º): para efeito de apuração da aplicação dos recursos mínimos, são consideradas as despesas custeadas com recursos próprios (arrecadação de impostos e transferências constitucionais previstas na lei), NÃO sendo computadas no mínimo do ente recebedor as despesas custeadas com recursos transferidos de outros entes federados (evitando dupla contagem!). As demais violam a vedação de dupla contagem ou excluem receitas que compõem a base constitucional (FPM e cota-parte do ICMS)."
+    "comentario": "Questão de altíssimo nível técnico-financeiro (arts. 6º, 7º, 9º e 10 da LC nº 141/2012): pelo art. 9º, entram na base de cálculo qualquer compensação financeira proveniente dos impostos/transferências constitucionais, bem como a dívida ativa, a multa e os juros de mora decorrentes desses impostos; pelo art. 7º, entram FPM e cota-parte do ICMS (já deduzida da base estadual pelo art. 6º); e pelo art. 10, para efeito da apuração do mínimo próprio, só contam despesas custeadas com as receitas próprias da base constitucional do ente (excluídas transferências do SUS vindas da União/Estado, evitando dupla contagem — e os rendimentos financeiros somam-se às ASPS, sem reduzir o mínimo!)."
   },
   {
     "id": "MS-SUS-058",
     "edital": "ms403",
     "simulado": 4,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "LC nº 141/2012 — SIOPS e Transparência (Art. 39)",
+    "assunto": "LC nº 141/2012 — SIOPS, Fé Pública e Prazo de Retificação (Art. 39)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia / AOCP)",
-    "enunciado": "Acerca do registro eletrônico centralizado de dados orçamentários e de gastos em saúde no Sistema de Informações sobre Orçamentos Públicos em Saúde (SIOPS), nos termos do art. 39 da Lei Complementar nº 141/2012, assinale a alternativa correta.",
+    "enunciado": "Sobre o registro eletrônico centralizado das informações de saúde no SIOPS e suas implicações jurídicas e fiscais previstas no art. 39 da Lei Complementar nº 141/2012, assinale a alternativa correta.",
     "alternativas": [
-      "O atraso ou a ausência de homologação das informações orçamentárias no SIOPS gera advertência formal, sem repercussão sobre transferências voluntárias da União.",
-      "O registro e a atualização dos dados no SIOPS são facultativos para os municípios com população inferior a cinquenta mil habitantes que mantenham portal próprio.",
-      "Os dados declarados no SIOPS substituem integralmente a elaboração do Relatório de Gestão e dispensam a apreciação anual pelo respectivo Conselho de Saúde.",
-      "As informações declaradas no SIOPS possuem caráter restrito aos órgãos de controle interno e aos Tribunais de Contas, sendo vedada a divulgação ao público em geral.",
-      "A União, os Estados, o Distrito Federal e os Municípios devem registrar obrigatoriamente os dados de receitas e despesas em saúde no sistema eletrônico, com acesso público."
+      "O Ministério da Saúde atribuirá fé pública aos dados do SIOPS somente após auditoria prévia do Tribunal de Contas competente, ficando suspensas as transferências obrigatórias do FNS durante a conferência.",
+      "A constatação de divergência entre o SIOPS e o Relatório Resumido da Execução Orçamentária autoriza o Ministério da Fazenda a abater diretamente a diferença na conta do Fundo Municipal de Saúde.",
+      "Os Municípios com população inferior a vinte mil habitantes poderão declarar os dados orçamentários no SIOPS em periodicidade anual consolidada, até o dia trinta de abril do exercício subsequente.",
+      "A homologação semestral dos dados no SIOPS compete ao presidente do Conselho de Saúde local, acarretando o atraso superior a trinta dias a retenção imediata dos repasses fundo a fundo da atenção primária.",
+      "Os dados no SIOPS têm fé pública sob responsabilidade do gestor de saúde, ensejando o descumprimento suspensão de transferências voluntárias e condicionamento das constitucionais."
     ],
     "gabarito": 4,
-    "comentario": "A alternativa correta reflete o art. 39 da LC nº 141/2012: o registro e a atualização das informações no SIOPS são obrigatórios para todos os entes federativos, em sistema eletrônico centralizado mantido pelo Ministério da Saúde com amplo acesso público, sujeitando o ente inadimplente à restrição/suspensão de transferências voluntárias da União, sem substituir o Relatório de Gestão nem o controle social."
+    "comentario": "Conforme o art. 39, caput e §§ 1º a 6º, da LC nº 141/2012, o registro e a atualização no sistema eletrônico centralizado mantido pelo MS são obrigatórios para todos os entes (sem exceção populacional), os dados declarados e homologados pelo gestor de saúde têm FÉ PÚBLICA, e a ausência de declaração/descumprimento sujeita o ente às medidas de suspensão de transferências voluntárias e ao condicionamento de recursos constitucionais (art. 26), jamais à retenção das transferências fundo a fundo obrigatórias do SUS (vedada pelo art. 22)."
   },
   {
     "id": "MS-SUS-059",
     "edital": "ms403",
     "simulado": 4,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.080/1990 — Transparência de Estoques de Medicamentos (Art. 6º-A)",
+    "assunto": "Lei nº 8.080/1990 — Divulgação de Estoques de Farmácias Públicas (Art. 6º-A — Lei nº 14.654/2023)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia / AOCP)",
-    "enunciado": "Conforme o art. 6º-A da Lei nº 8.080/1990 (incluído pela Lei nº 14.654/2023), as diferentes instâncias gestoras do Sistema Único de Saúde ficam obrigadas a disponibilizar nas respectivas páginas eletrônicas na internet os estoques de medicamentos das farmácias públicas sob sua gestão, de forma acessível ao cidadão comum, com atualização:",
+    "enunciado": "Nos termos do art. 6º-A da Lei nº 8.080/1990 (incluído pela Lei nº 14.654/2023), acerca da obrigatoriedade de transparência sobre os estoques de medicamentos no âmbito do SUS, assinale a alternativa correta.",
     "alternativas": [
-      "quinzenal.",
-      "trimestral.",
-      "bimestral.",
-      "semestral.",
-      "semanal."
+      "Todas as instâncias gestoras do SUS devem disponibilizar em suas páginas na internet os estoques das farmácias públicas sob sua gestão, com atualização quinzenal acessível ao cidadão.",
+      "As Secretarias Estaduais e Municipais de Saúde deverão publicar os estoques dos medicamentos do componente especializado na internet com atualização semanal, facultada a atualização trimestral para a atenção básica.",
+      "Os estoques de medicamentos constantes na RENAME devem ser informados bimestralmente pelas instâncias gestoras no mesmo prazo legal de publicação do Relatório Resumido da Execução Orçamentária.",
+      "A obrigatoriedade de divulgação quinzenal na internet aplica-se aos Municípios com população superior a cinquenta mil habitantes, admitindo-se nos demais a fixação da lista atualizada nas próprias unidades dispensadoras.",
+      "O Ministério da Saúde centralizará em portal nacional único os estoques das farmácias básicas estaduais e municipais, com atualização mensal obrigatória até o quinto dia útil de cada mês."
     ],
     "gabarito": 0,
-    "comentario": "A alternativa correta reproduz a literalidade do art. 6º-A da Lei nº 8.080/1990 (incluído pela Lei nº 14.654/2023): a disponibilização dos estoques de medicamentos das farmácias públicas na internet deve ocorrer com atualização quinzenal, de forma acessível ao cidadão comum. As demais indicam periodicidades divergentes do texto legal."
+    "comentario": "Repare como todos os distratores usam prazos e recortes administrativos verossímeis (mensal no 5º dia útil, semanal/trimestral por componente, corte de 50 mil habitantes da LRF, bimestral do RREO), mas o art. 6º-A da Lei nº 8.080/1990 impõe a TODAS as diferentes instâncias gestoras do SUS a divulgação nas respectivas páginas eletrônicas na internet dos estoques das farmácias públicas sob sua gestão, com atualização QUINZENAL e acessível ao cidadão comum."
   },
   {
     "id": "MS-SUS-060",
     "edital": "ms403",
     "simulado": 4,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "CF/88 Art. 198 — Agentes Comunitários de Saúde e Agentes de Combate às Endemias",
+    "assunto": "CF/88 Art. 198, §§ 4º a 11 — Regime Constitucional dos ACS e dos ACE (EC nº 120/2022)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia / AOCP)",
-    "enunciado": "De acordo com o art. 198, §§ 4º a 10, da Constituição Federal de 1988 (com a redação conferida pela EC nº 120/2022), acerca dos Agentes Comunitários de Saúde (ACS) e dos Agentes de Combate às Endemias (ACE), é correto afirmar que:",
+    "enunciado": "A respeito do regime constitucional aplicável aos Agentes Comunitários de Saúde (ACS) e aos Agentes de Combate às Endemias (ACE), estabelecido no art. 198, §§ 4º a 11, da Constituição Federal (com as alterações da EC nº 120/2022), analise as afirmativas:\n\nI. Os gestores locais do SUS podem admitir ACS e ACE por meio de processo seletivo público, de acordo com a natureza e complexidade de suas atribuições e requisitos específicos para sua atuação.\nII. O vencimento dos ACS e dos ACE fica sob responsabilidade da União, e cabe aos Estados, ao Distrito Federal e aos Municípios estabelecer, além de outros consectários e vantagens, incentivos, auxílios, gratificações e indenizações, a fim de valorizar o trabalho desses profissionais.\nIII. O vencimento dos ACS e dos ACE não será inferior a dois salários mínimos, repassados pela União aos Municípios, aos Estados e ao Distrito Federal.\nIV. Os recursos financeiros repassados pela União aos Estados, ao Distrito Federal e aos Municípios para pagamento do vencimento ou de qualquer outra vantagem dos ACS e dos ACE serão computados para fins do limite de despesa com pessoal previsto na Lei de Responsabilidade Fiscal.\n\nEstão corretas:",
     "alternativas": [
-      "os recursos destinados ao pagamento do vencimento desses agentes integram o limite máximo de despesas com pessoal previsto na Lei de Responsabilidade Fiscal.",
-      "o exercício das atividades de campo desses profissionais não autoriza a percepção de adicional de insalubridade nem a concessão de aposentadoria especial.",
-      "a admissão desses profissionais pelos gestores locais do SUS ocorre por livre nomeação em comissão, dispensada a realização de processo seletivo público.",
-      "a União é impedida de prestar assistência financeira complementar aos entes subnacionais para o cumprimento do piso salarial profissional nacional da categoria.",
-      "o vencimento dos ACS e dos ACE não será inferior a dois salários mínimos, repassados pela União aos Municípios, aos Estados e ao Distrito Federal."
+      "II, III e IV, apenas.",
+      "I, II e III, apenas.",
+      "I, II, III e IV.",
+      "I, III e IV, apenas.",
+      "I e III, apenas."
     ],
-    "gabarito": 4,
-    "comentario": "A alternativa correta reproduz o art. 198, § 9º, da CF/88 (EC nº 120/2022): o vencimento dos ACS e ACE não será inferior a 2 salários mínimos, repassados pela União. As demais erram porque o § 4º exige processo seletivo público; o § 7º prevê o repasse da União; o § 11 exclui esses recursos do limite de despesas com pessoal; e o § 10 assegura adicional de insalubridade e aposentadoria especial."
+    "gabarito": 1,
+    "comentario": "As afirmativas I, II e III reproduzem literalmente os §§ 4º, 7º e 9º do art. 198 da CF/88 (redação da EC nº 120/2022). A afirmativa IV inverte exatamente a palavra-chave do § 11 do art. 198 da CF/88: os recursos financeiros repassados pela União para pagamento do vencimento ou vantagem dos ACS e ACE NÃO serão objeto de inclusão no cálculo para fins do limite de despesa com pessoal!"
   },
   {
     "id": "MS-SUS-181",
     "edital": "ms403",
     "simulado": 4,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.080/1990 — Saúde do Trabalhador: Participação Sindical e Revisão de Doenças (Art. 6º, § 3º)",
+    "assunto": "Lei nº 8.080/1990 — Saúde do Trabalhador: Abrangência Legal Completa (Art. 6º, § 3º)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Conforme o art. 6º, § 3º, incisos IV a VII, da Lei nº 8.080/1990, a atuação do SUS no campo da saúde do trabalhador compreende diversas ações específicas. Assinale a alternativa que apresenta CORRETAMENTE atribuições previstas nos referidos incisos.",
+    "enunciado": "Sobre o conjunto de atividades que compõem a saúde do trabalhador no âmbito do SUS, detalhado nos incisos I a VIII do § 3º do art. 6º da Lei nº 8.080/1990, assinale a afirmativa INCORRETA.",
     "alternativas": [
-      "informar trabalhadores e sindicatos sobre riscos e revisar periodicamente a listagem de doenças ocupacionais.",
-      "Substituição dos sindicatos na negociação de pisos salariais privados e aplicação de penalidades penais aos empregadores em caso de acidente leve.",
-      "Homologação de rescisões contratuais trabalhistas e fiscalização da regularidade dos depósitos do Fundo de Garantia do Tempo de Serviço (FGTS).",
-      "Concessão direta do benefício previdenciário de auxílio-acidente pelo INSS e julgamento trabalhista de ações de indenização por dano moral ocupacional.",
-      "Custeio exclusivo de planos privados empresariais de medicina ocupacional para trabalhadores rurais e autônomos vinculados ao regime celetista."
+      "Abrange a assistência ao trabalhador vítima de acidentes de trabalho ou portador de doença profissional e do trabalho, bem como a participação em estudos, pesquisas, avaliação e controle dos riscos e agravos potenciais à saúde existentes no processo de trabalho.",
+      "Abrange a revisão periódica da listagem oficial de doenças originadas no processo de trabalho, tendo na sua elaboração a colaboração das entidades sindicais.",
+      "Abrange a avaliação do impacto que as tecnologias provocam à saúde e a participação na normatização, fiscalização e controle das condições de produção, extração, armazenamento, transporte, distribuição e manuseio de substâncias, de produtos, de máquinas e de equipamentos que apresentam riscos à saúde do trabalhador.",
+      "Abrange a informação ao trabalhador e à sua respectiva entidade sindical e às empresas sobre os riscos de acidentes de trabalho, doença profissional e do trabalho, bem como os resultados de fiscalizações, avaliações ambientais e exames de saúde, de admissão, periódicos e de demissão, respeitados os preceitos da ética profissional.",
+      "A garantia ao sindicato dos trabalhadores de requerer ao órgão competente a interdição de máquina, de setor de serviço ou de todo o ambiente de trabalho, quando houver exposição a risco iminente para a vida ou saúde dos trabalhadores, depende de autorização judicial prévia."
     ],
-    "gabarito": 0,
-    "comentario": "A alternativa correta reproduz os incisos V e VII do § 3º do art. 6º da Lei nº 8.080/1990: informação ao trabalhador e à sua respectiva entidade sindical e às empresas sobre riscos de acidentes/doenças do trabalho e resultados de fiscalizações, e revisão periódica da listagem oficial de doenças originadas no processo de trabalho, tendo na sua elaboração a colaboração das entidades sindicais. As demais invadem a Previdência (INSS) ou a Justiça/Fiscalização do Trabalho."
+    "gabarito": 4,
+    "comentario": "Olhe o inciso VIII do § 3º do art. 6º da Lei nº 8.080/1990 — um dos incisos mais cobrados em provas de alto nível! O texto literal assegura 'a garantia ao sindicato dos trabalhadores de requerer ao órgão competente a interdição de máquina, de setor de serviço ou de todo o ambiente de trabalho, quando houver exposição a risco iminente para a vida ou saúde dos trabalhadores' (trata-se de requerimento administrativo direto ao órgão competente, SEM exigir autorização judicial prévia!). Todas as demais reproduzem literalmente os incisos I a VII do § 3º."
   },
   {
     "id": "MS-SUS-182",
     "edital": "ms403",
     "simulado": 4,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.080/1990 — Substâncias Psicoativas, Tóxicas e Radioativas e Inovação (Art. 6º, VII e X)",
+    "assunto": "Lei nº 8.080/1990 — Campo de Atuação do SUS: Insumos, Sangue, Alimentos e Inovação (Art. 6º)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Nos termos do art. 6º da Lei nº 8.080/1990, estão incluídas ainda no campo de atuação do Sistema Único de Saúde (SUS), entre outras atribuições expressas:",
+    "enunciado": "À luz dos incisos II a XI do caput do art. 6º da Lei nº 8.080/1990, informe se é verdadeiro (V) ou falso (F) o que se afirma sobre o campo de atuação do Sistema Único de Saúde:\n\n( ) Inclui a formulação da política de medicamentos, equipamentos, imunobiológicos e outros insumos de interesse para a saúde e a participação na sua produção.\n( ) Inclui o controle e a fiscalização de serviços, produtos e substâncias de interesse para a saúde e a fiscalização e a inspeção de alimentos, água e bebidas para consumo humano.\n( ) Inclui a participação no controle e na fiscalização da produção, transporte, guarda e utilização de substâncias e produtos psicoativos, tóxicos e radioativos.\n( ) Inclui a formulação e execução privativa da política nacional de educação ambiental e de concessão de outorgas de recursos hídricos subterrâneos.\n\nA sequência correta é:",
     "alternativas": [
-      "a certificação diplomática de acordos comerciais internacionais de exportação de commodities agrícolas sem relação com o consumo humano.",
-      "controlar produtos e substâncias de interesse para a saúde e participar do controle de psicoativos, tóxicos e radioativos.",
-      "a execução exclusiva de todas as obras de saneamento básico metropolitano do País, com proibição de participação de empresas estatais de água e esgoto.",
-      "a exploração comercial monopolista da indústria farmacêutica privada nacional e a fixação das alíquotas federais do Imposto sobre Produtos Industrializados incidentes sobre medicamentos.",
-      "a administração direta dos regimes próprios de previdência estadual e a gestão financeira das contribuições sobre a folha de salários das empresas privadas."
+      "V - V - V - F.",
+      "V - V - F - V.",
+      "V - F - V - F.",
+      "V - V - V - V.",
+      "F - V - V - F."
     ],
-    "gabarito": 1,
-    "comentario": "A alternativa correta reproduz literalmente os incisos VI e VII do art. 6º da Lei nº 8.080/1990 (junto ao incremento, em sua área de atuação, do desenvolvimento científico e tecnológico e da inovação — inciso X). As demais inventam monopólios comerciais, atribuições tributárias/previdenciárias ou exclusividade de saneamento."
+    "gabarito": 0,
+    "comentario": "A sequência correta é V - V - V - F. Os três primeiros itens reproduzem literalmente os incisos VI, VII, VIII e IX do art. 6º da Lei nº 8.080/1990. O 4º item é FALSO porque, na área ambiental e de saneamento, o art. 6º prevê a 'COLABORAÇÃO na proteção do meio ambiente, nele compreendido o do trabalho' (V) e a 'PARTICIPAÇÃO na formulação da política e na execução de ações de saneamento básico' (II) — a outorga de recursos hídricos pertence aos órgãos gestores do Sistema Nacional de Gerenciamento de Recursos Hídricos."
   },
   {
     "id": "MS-SUS-183",
     "edital": "ms403",
     "simulado": 4,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.080/1990 — Princípios da Autonomia, Informação e Capacidade de Resolução (Art. 7º, III, V e XII)",
+    "assunto": "Lei nº 8.080/1990 — Princípios Legais: Integralidade, Autonomia, Informação e Resolução (Art. 7º)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "De acordo com o art. 7º da Lei nº 8.080/1990, as ações e serviços públicos de saúde e os serviços privados contratados ou conveniados que integram o SUS obedecem a princípios expressos. Assinale a alternativa que apresenta CORRETAMENTE três princípios elencados nos incisos do art. 7º.",
+    "enunciado": "Sobre os princípios e diretrizes positivados no art. 7º da Lei nº 8.080/1990, assinale a alternativa que reproduz CORRETAMENTE o sentido legal expresso na Lei Orgânica da Saúde.",
     "alternativas": [
-      "Prioridade de atendimento a contribuintes da previdência; exclusão de ações preventivas nos contratos privados; e fragmentação entre saúde e meio ambiente.",
-      "Igualdade condicionada à filiação sindical; restrição de acesso aos dados epidemiológicos públicos; e gestão unilateral sem participação da comunidade local.",
-      "Seletividade no acesso conforme a renda familiar; sigilo absoluto do diagnóstico perante o próprio paciente; e concentração resolutiva apenas na alta complexidade.",
-      "Preservação da autonomia das pessoas na defesa de sua integridade física e moral; direito à informação às pessoas assistidas sobre sua saúde; e capacidade de resolução em todos os níveis.",
-      "Centralização administrativa na direção federal; cobrança proporcional por exames complementares; e duplicidade deliberada de meios para fins assistenciais idênticos."
+      "O direito à informação, às pessoas assistidas, sobre sua saúde restringe-se ao resumo de alta hospitalar, cabendo ao médico assistente reter os laudos intermediários para evitar interpretações leigas.",
+      "A ênfase na descentralização dos serviços prevista no inciso IX do art. 7º dirige-se prioritariamente aos Estados e às macrorregiões interestaduais, cabendo aos Municípios atuação complementar.",
+      "A preservação da autonomia das pessoas na defesa de sua integridade física e moral fica suspensa nos atendimentos hospitalares eletivos sempre que o protocolo clínico preconizar intervenção cirúrgica padronizada.",
+      "A integralidade é entendida como conjunto articulado e contínuo das ações e serviços preventivos e curativos, individuais e coletivos, exigidos para cada caso em todos os níveis.",
+      "A capacidade de resolução dos serviços aplica-se especificamente aos centros hospitalares de referência terciária, cabendo à atenção primária atuar exclusivamente como triagem e encaminhamento."
     ],
     "gabarito": 3,
-    "comentario": "A alternativa correta reúne literalmente os incisos III (preservação da autonomia das pessoas na defesa de sua integridade física e moral), V (direito à informação, às pessoas assistidas, sobre sua saúde) e XII (capacidade de resolução dos serviços em todos os níveis de assistência) do art. 7º da Lei nº 8.080/1990. Todas as demais invertem princípios expressos da Lei Orgânica da Saúde."
+    "comentario": "A alternativa correta reproduz palavra por palavra a definição legal de integralidade do art. 7º, inciso II, da Lei nº 8.080/1990! Nas demais: a preservação da autonomia (III) e o direito amplo à informação sobre sua saúde (V) são garantias gerais; a capacidade de resolução é exigida 'EM TODOS OS NÍVEIS DE ASSISTÊNCIA' (XII, inclusive e especialmente na atenção primária!); e a ênfase na descentralização dos serviços é 'PARA OS MUNICÍPIOS' (IX, 'a'!)."
   },
   {
     "id": "MS-SUS-184",
     "edital": "ms403",
     "simulado": 4,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.080/1990 — Competências da Direção Nacional: Portos, Normas e Avaliação (Art. 16)",
+    "assunto": "Lei nº 8.080/1990 — Competências da Direção Nacional do SUS (Art. 16)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Segundo o art. 16 da Lei nº 8.080/1990, compete à direção NACIONAL do Sistema Único de Saúde (SUS) formular, avaliar e apoiar políticas de alimentação e nutrição, bem como:",
+    "enunciado": "Considere as seguintes atribuições previstas na Lei nº 8.080/1990:\n\nI. Definir e coordenar os sistemas de redes integradas de assistência de alta complexidade, de rede de laboratórios de saúde pública, de vigilância epidemiológica e de vigilância sanitária.\nII. Acompanhar, controlar e avaliar as ações e os serviços de saúde, respeitadas as competências estaduais e municipais.\nIII. Elaborar o Planejamento Estratégico Nacional no âmbito do SUS, em cooperação técnica com os Estados, Municípios e Distrito Federal.\nIV. Identificar estabelecimentos hospitalares de referência e gerir sistemas públicos de alta complexidade, de referência estadual e regional.\n\nNos termos do art. 16 da Lei nº 8.080/1990, competem especificamente à direção NACIONAL do SUS apenas:",
     "alternativas": [
-      "gerir e executar diretamente os serviços municipais de atenção primária à saúde e celebrar contratos locais com clínicas odontológicas privadas.",
-      "definir e coordenar sistemas nacionais de vigilância e estabelecer normas para portos, aeroportos e fronteiras.",
-      "exercer, em caráter privativo, a fiscalização trabalhista de empresas privadas e a arrecadação direta do Imposto sobre Serviços de saúde.",
-      "coordenar a rede estadual de hemocentros e prestar apoio técnico e financeiro diretamente aos distritos sanitários municipais em substituição aos Estados.",
-      "aprovar isoladamente o regimento interno de cada Conselho Municipal de Saúde e homologar as deliberações das Conferências Municipais de Saúde."
+      "I, II e III.",
+      "II, III e IV.",
+      "I, II, III e IV.",
+      "I, II e IV.",
+      "I e III."
     ],
-    "gabarito": 1,
-    "comentario": "A alternativa correta reproduz os incisos III e VII do art. 16 da Lei nº 8.080/1990 (definição e coordenação dos sistemas nacionais de vigilância epidemiológica e sanitária e estabelecimento de normas/execução da vigilância sanitária de portos, aeroportos e fronteiras, podendo ser executada complementarmente por Estados, DF e Municípios). As demais invadem competências municipais (art. 18), estaduais (art. 17) ou dos Conselhos."
+    "gabarito": 0,
+    "comentario": "Olhe a diferença milimétrica entre o item I e o item IV — a campeã absoluta de erros em provas da banca! Item I ('DEFINIR E COORDENAR OS SISTEMAS de redes integradas de assistência de alta complexidade, de rede de laboratórios de saúde pública, de vigilância epidemiológica e vigilância sanitária') é DIREÇÃO NACIONAL (art. 16, inciso III, 'a' a 'd')! Já o item IV ('IDENTIFICAR estabelecimentos hospitalares de referência e GERIR sistemas públicos de alta complexidade, de referência estadual e regional') é DIREÇÃO ESTADUAL (art. 17, inciso IX)! II (art. 16, XVII) e III (art. 16, XVIII) também são da direção nacional."
   },
   {
     "id": "MS-SUS-185",
     "edital": "ms403",
     "simulado": 4,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.080/1990 — Consulta Pública e Audiência Pública na Conitec (Art. 19-R, § 1º)",
+    "assunto": "Lei nº 8.080/1990 — Rito Processual, Consulta Pública e Recurso na Conitec (Art. 19-R)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Nos termos do art. 19-R, § 1º, da Lei nº 8.080/1990, o processo administrativo para incorporação, exclusão ou alteração de tecnologias no SUS pela Conitec observará, quanto à participação social e à transparência técnica, a realização de:",
+    "enunciado": "Nos termos do art. 19-R da Lei nº 8.080/1990, o processo administrativo de incorporação, exclusão ou alteração de tecnologias em saúde pelo SUS observará, no que couber, o disposto na Lei nº 9.784/1999 e determinações específicas. Assinale a alternativa correta sobre essas regras especiais do art. 19-R.",
     "alternativas": [
-      "consulta restrita aos gestores federais do Ministério da Fazenda, vedada a manifestação de pacientes, profissionais de saúde ou sociedades científicas.",
-      "audiência judicial prévia perante o Superior Tribunal de Justiça sempre que o medicamento avaliado possuir custo unitário superior a dez salários mínimos.",
-      "votação reservada sem divulgação do relatório da Conitec, visando preservar o sigilo comercial das indústrias farmacêuticas interessadas na incorporação.",
-      "plebiscito popular nacional obrigatório para toda e qualquer alteração de posologia em protocolos clínicos, dispensada a divulgação prévia do parecer técnico.",
-      "consulta pública divulgando o parecer da Conitec e audiência pública quando a relevância da matéria justificar."
+      "O prazo de conclusão de 180 dias suspende-se automaticamente por tempo indeterminado sempre que houver pedido de vistas por qualquer entidade empresarial fabricante de tecnologia concorrente já incorporada.",
+      "Exigirá documentos e, se cabível, amostras, consulta pública com divulgação do parecer da Conitec e audiência pública antes da decisão se a relevância da matéria justificar.",
+      "A consulta pública prevista no art. 19-R ocorre antes da elaboração do parecer preliminar da Conitec, vedada a divulgação prévia da análise econômica comparativa para não influenciar as contribuições da sociedade.",
+      "Observará realização obrigatória de audiência pública presencial em todos os processos protocolados na Conitec, sendo facultativa a consulta pública quando o parecer preliminar recomendar a não incorporação da tecnologia.",
+      "Da decisão administrativa sobre incorporação tomada pelo Secretário competente do Ministério da Saúde não cabe recurso administrativo, restando ao interessado apenas a renovação do pedido após o decurso de dois anos."
     ],
-    "gabarito": 4,
-    "comentario": "A alternativa correta reproduz os incisos III e IV do § 1º do art. 19-R da Lei nº 8.080/1990: o processo administrativo da Conitec observará a realização de consulta pública que inclua a divulgação do parecer emitido pela comissão (inciso III) e a realização de audiência pública, antes da tomada de decisão, se a relevância da matéria justificar o evento (inciso IV). As demais distorcem os mecanismos de participação."
+    "gabarito": 1,
+    "comentario": "Precisão processual sobre o art. 19-R, § 1º, incisos I a IV, da Lei nº 8.080/1990 (muito aderente ao perfil 'Analista de Requisitos Processuais e Normativos' 403!): (1) a consulta pública é regra e DEVE INCLUIR A DIVULGAÇÃO DO PARECER EMITIDO PELA CONITEC (logo, ocorre após o parecer preliminar, e não antes sem ele!); (2) a audiência pública ocorre antes da tomada de decisão SE a relevância da matéria justificar o evento (não é obrigatória em 100% dos processos); e (3) aplica-se a Lei nº 9.784/1999 (com previsão regulamentar de recurso administrativo ao Ministro da Saúde)."
   },
   {
     "id": "MS-SUS-186",
     "edital": "ms403",
     "simulado": 4,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.080/1990 — Dispensação na Falta de PCDT e Responsabilidade Financeira (Arts. 19-P e 19-U)",
+    "assunto": "Lei nº 8.080/1990 — Conteúdo do PCDT, Falta de Protocolo e Pactuação Financeira (Arts. 19-O, 19-P e 19-U)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "De acordo com os arts. 19-P e 19-U da Lei nº 8.080/1990, na falta de protocolo clínico ou de diretriz terapêutica (PCDT) para determinado agravo, bem como quanto à definição da responsabilidade financeira pelo fornecimento de medicamentos e procedimentos incorporados ao SUS:",
+    "enunciado": "Sobre a disciplina dos Protocolos Clínicos e Diretrizes Terapêuticas (PCDT) e do fornecimento de medicamentos prevista nos arts. 19-O, 19-P e 19-U da Lei nº 8.080/1990, informe se é verdadeiro (V) ou falso (F):\n\n( ) Os protocolos clínicos e as diretrizes terapêuticas deverão estabelecer os medicamentos ou produtos necessários nas diferentes fases evolutivas da doença ou do agravo à saúde de que tratam, bem como aqueles indicados em casos de perda de eficácia e de surgimento de intolerância ou reação adversa relevante, provocadas pelo medicamento, produto ou procedimento de primeira escolha.\n( ) Em qualquer caso, os medicamentos ou produtos de que trata o caput do art. 19-O serão aqueles avaliados quanto à sua eficácia, segurança, efetividade e custo-efetividade para as diferentes fases evolutivas da doença ou do agravo à saúde de que trata o protocolo.\n( ) Na falta de protocolo clínico ou de diretriz terapêutica, a dispensação fica vedada nas esferas estadual e municipal até que a Conitec conclua avaliação sumária em sessenta dias.\n( ) A responsabilidade financeira pelo fornecimento de medicamentos, produtos de interesse para a saúde ou procedimentos de que trata o Capítulo VIII da Lei nº 8.080/1990 será pactuada na Comissão Intergestores Tripartite.\n\nA sequência correta é:",
     "alternativas": [
-      "a dispensação será realizada com base nas relações de medicamentos instituídas pelo gestor federal, estadual ou municipal, sendo a responsabilidade financeira pactuada na CIT.",
-      "a dispensação passa a depender de autorização individual do Ministério Público, e a responsabilidade financeira é definida unilateralmente pelo Conselho Nacional de Justiça.",
-      "fica suspenso qualquer fornecimento de medicamentos pelo SUS até a edição do respectivo PCDT, cabendo aos Municípios o custeio de novas tecnologias.",
-      "qualquer farmácia privada pode dispensar medicamentos experimentais mediante reembolso integral pelo Fundo Nacional de Saúde sem pactuação interfederativa.",
-      "a responsabilidade financeira recai integralmente sobre os Estados, vedada a pactuação tripartite ou a adoção de relações complementares municipais."
+      "V - F - V - V.",
+      "F - V - F - V.",
+      "V - V - V - F.",
+      "V - F - F - V.",
+      "V - V - F - V."
     ],
-    "gabarito": 0,
-    "comentario": "A alternativa correta combina os arts. 19-P (na falta de PCDT, a dispensação será realizada com base nas relações de medicamentos instituídas pelo gestor federal, estadual/DF ou municipal, observadas as competências) e 19-U (a responsabilidade financeira pelo fornecimento de medicamentos, produtos ou procedimentos será pactuada na Comissão Intergestores Tripartite — CIT) da Lei nº 8.080/1990."
+    "gabarito": 4,
+    "comentario": "A sequência correta é V - V - F - V. Os itens 1º (art. 19-O, caput), 2º (art. 19-O, parágrafo único) e 4º (art. 19-U) reproduzem literalmente a Lei nº 8.080/1990. O 3º item é FALSO porque o art. 19-P prevê expressamente a solução para a falta de PCDT: a dispensação será realizada com base nas relações de medicamentos instituídas pelo gestor federal do SUS ou nas relações suplementares estaduais, distrital ou municipais, observadas as competências legais!"
   },
   {
     "id": "MS-SUS-187",
     "edital": "ms403",
     "simulado": 4,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.142/1990 — Composição Quadripartite e Caráter Deliberativo do Conselho (Art. 1º, § 2º)",
+    "assunto": "Lei nº 8.142/1990 vs. CF/88 Art. 194 — Composição do Conselho de Saúde vs. Gestão da Seguridade",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Nos termos literais do art. 1º, § 2º, da Lei nº 8.142/1990, o Conselho de Saúde, em caráter permanente e deliberativo, é órgão colegiado composto por representantes de quatro segmentos expressamente enumerados em lei, que são:",
+    "enunciado": "Candidatos frequentemente confundem os quatro segmentos que compõem o Conselho de Saúde na Lei nº 8.142/1990 (art. 1º, § 2º) com a gestão quadripartite da Seguridade Social na Constituição Federal (art. 194, parágrafo único, VII). Assinale a alternativa que distingue CORRETAMENTE as duas composições.",
     "alternativas": [
-      "gestores federais, sindicatos patronais, planos privados e parlamentares.",
-      "governo, conselhos de classe, empresas farmacêuticas e usuários.",
-      "prefeitos, vereadores, auditores de tribunais de contas e profissionais.",
-      "governo, prestadores de serviço, profissionais de saúde e usuários.",
-      "governo, Ministério Público, Poder Judiciário e usuários."
+      "O Conselho de Saúde reúne governo, prestadores, profissionais de saúde e usuários (paritários frente aos demais), enquanto a gestão da Seguridade Social na CF/88 reúne trabalhadores, empregadores, aposentados e Governo.",
+      "O Conselho de Saúde é composto por gestores públicos, conselhos de fiscalização profissional, entidades filantrópicas e usuários, excluídos os prestadores privados contratados, ao passo que a Seguridade Social inclui empregadores e aposentados.",
+      "O Conselho de Saúde é composto por representantes do governo, trabalhadores da saúde, sindicatos patronais hospitalares e aposentados do SUS, enquanto a gestão da Seguridade Social prevê participação de usuários, prestadores, profissionais e Governo.",
+      "O Conselho de Saúde é composto por representantes da União, dos Estados, dos Municípios e dos usuários em partes iguais de 25%, enquanto a gestão quadripartite da Seguridade Social reúne Poder Executivo, Legislativo, Ministério Público e trabalhadores.",
+      "Ambos os colegiados possuem exatamente os mesmos quatro segmentos legais (governo, prestadores de serviço, profissionais de saúde e usuários), diferenciando-se apenas porque na Seguridade Social a representação dos usuários equivale a um quarto das vagas."
     ],
-    "gabarito": 3,
-    "comentario": "A alternativa correta reproduz exatamente os quatro segmentos do art. 1º, § 2º, da Lei nº 8.142/1990: representantes do governo, prestadores de serviço, profissionais de saúde e usuários. Pegadinha clássica: não confundir com a gestão quadripartite da Seguridade Social no art. 194, VII, da CF/88 (trabalhadores, empregadores, aposentados e Governo)!"
+    "gabarito": 0,
+    "comentario": "Comparação clássica que evita um erro fatal em prova! Art. 1º, §§ 2º e 4º, da Lei nº 8.142/1990 (Conselho de Saúde): governo + prestadores de serviço + profissionais de saúde + usuários (usuários paritários = 50% em relação ao conjunto dos outros três). Art. 194, parágrafo único, VII, da CF/88 (Seguridade Social): trabalhadores + empregadores + aposentados + Governo nos órgãos colegiados!"
   },
   {
     "id": "MS-SUS-188",
     "edital": "ms403",
     "simulado": 4,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.080/1990 — Comissões Permanentes de Integração Ensino-Serviço (Art. 14)",
+    "assunto": "Lei nº 8.080/1990 — Comissões Intersetoriais vs. Comissões Permanentes Ensino-Serviço (Arts. 12 a 14)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Segundo o art. 14 da Lei nº 8.080/1990, deverão ser criadas Comissões Permanentes de integração entre os serviços de saúde e as instituições de ensino profissional e superior, com a finalidade expressa de:",
+    "enunciado": "A Lei nº 8.080/1990 institui dois tipos distintos de comissões nos arts. 12, 13 e 14: as comissões intersetoriais de âmbito nacional e as Comissões Permanentes de integração entre serviços de saúde e instituições de ensino. Sobre elas, analise as afirmativas:\n\nI. As comissões intersetoriais de âmbito nacional são subordinadas ao Conselho Nacional de Saúde e integradas pelos Ministérios e órgãos competentes e por entidades representativas da sociedade civil.\nII. A articulação a cargo das comissões intersetoriais abrangerá, em especial, alimentação e nutrição, saneamento e meio ambiente, vigilância sanitária e farmacoepidemiologia, recursos humanos, ciência e tecnologia e saúde do trabalhador.\nIII. As Comissões Permanentes de integração ensino-serviço têm por finalidade propor prioridades, métodos e estratégias para a formação e educação continuada dos recursos humanos do SUS, na esfera correspondente, assim como em relação à pesquisa e à cooperação técnica.\nIV. Tanto as comissões intersetoriais quanto as Comissões Permanentes de integração ensino-serviço existem exclusivamente na esfera federal, subordinadas à Secretaria de Gestão do Trabalho do Ministério da Saúde.\n\nEstão corretas:",
     "alternativas": [
-      "substituir o Ministério da Educação na autorização e no reconhecimento de cursos privados de graduação em medicina e odontologia em todo o País.",
-      "propor prioridades e estratégias de formação e educação continuada de RH, pesquisa e cooperação técnica.",
-      "fiscalizar as contas anuais dos hospitais universitários em substituição ao Tribunal de Contas da União e aos Conselhos Estaduais de Saúde.",
-      "gerenciar a folha de pagamento dos professores universitários federais e fixar o calendário acadêmico das faculdades estaduais de ciências da saúde.",
-      "deliberar sobre o rateio de recursos do Fundo Nacional de Saúde entre os Estados e aprovar os protocolos clínicos de incorporação tecnológica."
+      "II, III e IV, apenas.",
+      "I, II, III e IV.",
+      "I, II e IV, apenas.",
+      "I, II e III, apenas.",
+      "I e III, apenas."
     ],
-    "gabarito": 1,
-    "comentario": "A alternativa correta reproduz a literalidade do art. 14, parágrafo único, da Lei nº 8.080/1990: cada uma dessas comissões terá por finalidade propor prioridades, métodos e estratégias para a formação e educação continuada dos recursos humanos do SUS, na esfera correspondente, assim como em relação à pesquisa e à cooperação técnica entre essas instituições. As demais atribuem competências do MEC, da CIT/Conitec ou do TCU."
+    "gabarito": 3,
+    "comentario": "I (art. 12), II (art. 13, I a VI) e III (art. 14, parágrafo único) são literais! O item IV é falso por dois motivos: as comissões intersetoriais de âmbito nacional são subordinadas ao CONSELHO NACIONAL DE SAÚDE (art. 12, não a secretaria do MS), e as Comissões Permanentes de integração ensino-serviço atuam 'NA ESFERA CORRESPONDENTE' (art. 14, parágrafo único — federal, estadual e municipal, não exclusivamente federal!)."
   },
   {
     "id": "MS-SUS-189",
     "edital": "ms403",
     "simulado": 4,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.142/1990 — Administração de Recursos em Caso de Descumprimento por Estado ou DF (Art. 4º, parágrafo único)",
+    "assunto": "Lei nº 8.142/1990 e LC nº 141/2012 — Distinção entre Três Hipóteses de Inadimplência",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "De acordo com o art. 4º, parágrafo único, da Lei nº 8.142/1990, caso um Estado ou o Distrito Federal deixe de atender aos requisitos legais exigidos para o recebimento dos recursos do Fundo Nacional de Saúde previstos no art. 3º, os recursos concernentes serão administrados:",
+    "enunciado": "Em matéria de finanças e transferências da saúde, três consequências jurídicas distintas costumam ser embaralhadas pelas bancas: (1) o não atendimento aos requisitos do art. 4º da Lei nº 8.142/1990; (2) o não atingimento do percentual mínimo anual de ASPS na LC nº 141/2012 (arts. 25-26); e (3) o desvio de finalidade de recursos federais transferidos na LC nº 141/2012 (art. 27). Assinale a alternativa que associa CORRETAMENTE cada hipótese à sua consequência legal.",
     "alternativas": [
-      "pela União.",
-      "pelo Conselho Nacional de Saúde.",
-      "pelos Municípios da capital.",
-      "pela Comissão Intergestores Bipartite.",
-      "pelo Tribunal de Contas do Estado."
+      "Nos casos (1) e (2), os recursos federais e o FPM do Município inadimplente passam à administração direta da Secretaria Estadual de Saúde; e no caso (3), a recomposição ao Fundo local ocorre até o término do exercício subsequente.",
+      "No caso (1), os recursos do FNS são cancelados e revertidos à União; no caso (2), bloqueiam-se as transferências fundo a fundo da atenção básica; e no caso (3), o valor desviado é restituído diretamente à conta do Fundo Nacional de Saúde.",
+      "No caso (1), o Conselho de Saúde assume a ordenação de despesas do fundo local; no caso (2), o déficit pode ser compensado com eventual superávit do exercício anterior; e no caso (3), desconta-se o valor nas parcelas mensais seguintes do FNS.",
+      "No caso (1), exige-se celebração provisória de convênio para manter o repasse; no caso (2), aplica-se multa de 15% em favor do FNS; e no caso (3), devolvem-se os valores históricos sem atualização ao Fundo Estadual de Saúde.",
+      "Em (1), Estado ou União administram os recursos do FNS; em (2), a diferença soma-se ao mínimo seguinte com condicionamento de FPE/FPM ao Fundo local; e em (3), há devolução imediata atualizada ao Fundo beneficiário."
     ],
-    "gabarito": 0,
-    "comentario": "A alternativa correta aplica a regra do 'respectivamente' do art. 4º, parágrafo único, da Lei nº 8.142/1990: 'o não atendimento pelos Municípios, ou pelos Estados, ou pelo Distrito Federal, dos requisitos estabelecidos neste artigo, implicará em que os recursos concernentes sejam administrados, respectivamente, pelos Estados ou pela União'. Logo, inadimplência de Município -> Estado administra; inadimplência de Estado ou DF -> União administra!"
+    "gabarito": 4,
+    "comentario": "Questão-mestra para blindar de vez o Cargo 403 contra confusões entre a Lei nº 8.142/1990 e a LC nº 141/2012! (1) Falta de requisito do art. 4º da Lei 8.142 -> administração supletiva dos recursos do FNS pelo Estado (se Município) ou União (se Estado/DF); (2) Aplicação abaixo dos 12%/15% (arts. 25 e 26 LC 141) -> acréscimo ao mínimo do ano seguinte + condicionamento de FPE/FPM depositado no Fundo de Saúde do próprio ente; (3) Desvio de finalidade (art. 27 LC 141) -> ciência ao TC e MP para IMEDIATA devolução atualizada ao Fundo de Saúde do ente beneficiário + responsabilização!"
   },
   {
     "id": "MS-SUS-190",
     "edital": "ms403",
     "simulado": 4,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.080/1990 — Instituições Públicas de Controle de Qualidade e Pesquisa no SUS (Art. 4º, §§ 1º e 2º)",
+    "assunto": "Lei nº 8.080/1990 — Composição do SUS: Administração Direta, Indireta e Controle de Qualidade (Art. 4º)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Nos termos do art. 4º, §§ 1º e 2º, da Lei nº 8.080/1990, acerca das instituições que integram o Sistema Único de Saúde (SUS) além do conjunto de ações e serviços prestados por órgãos e instituições públicas federais, estaduais e municipais, é correto afirmar que:",
+    "enunciado": "Nos termos do art. 4º, caput e §§ 1º e 2º, da Lei nº 8.080/1990, sobre a constituição institucional do Sistema Único de Saúde, assinale a alternativa correta.",
     "alternativas": [
-      "integram o SUS os órgãos da administração pública direta, ficando excluídas as autarquias, as fundações públicas e os laboratórios estatais de produção de imunobiológicos e hemoderivados.",
-      "as fundações mantidas pelo Poder Público que atuam em pesquisa biomédica não integram o SUS, submetendo-se ao regime de concessão privada supervisionado pela ANS.",
-      "a iniciativa privada com fins lucrativos integra o núcleo originário e principal do SUS, competindo à rede pública estadual e municipal atuar em caráter subsidiário e complementar.",
-      "os bancos públicos de sangue e os laboratórios oficiais de controle de qualidade só se integram ao SUS mediante contrato administrativo oneroso renovado anualmente.",
-      "incluem-se instituições públicas de controle de qualidade, pesquisa e produção de insumos, e a iniciativa privada complementar."
+      "As instituições públicas federais e estaduais dedicadas exclusivamente à pesquisa biomédica, ao controle de qualidade e à produção industrial de imunobiológicos e equipamentos não integram organicamente o SUS, relacionando-se com ele na condição de fornecedores externos.",
+      "Integram o SUS as ações e serviços de órgãos e entidades públicas das três esferas (Administração direta, indireta e fundações públicas), incluídas as de controle de qualidade, pesquisa e produção de insumos, sangue e equipamentos.",
+      "A participação complementar da iniciativa privada prevista no § 2º do art. 4º transfere ao estabelecimento privado contratado a natureza jurídica de órgão público integrante da Administração indireta durante a vigência do ajuste.",
+      "Integram originariamente o SUS tanto os órgãos públicos das três esferas quanto todas as entidades privadas filantrópicas e sem fins lucrativos instaladas no País, independentemente de celebração prévia de contrato ou convênio.",
+      "Constitui o SUS o conjunto de órgãos da Administração direta das três esferas de governo, participando as autarquias, empresas públicas e fundações estatais apenas em caráter complementar, mediante contrato de direito público em igualdade com as entidades filantrópicas."
     ],
-    "gabarito": 4,
-    "comentario": "A alternativa correta reproduz literalmente os §§ 1º e 2º do art. 4º da Lei nº 8.080/1990: estão incluídas no SUS as instituições públicas federais, estaduais e municipais de controle de qualidade, pesquisa e produção de insumos, medicamentos (inclusive de sangue e hemoderivados) e de equipamentos para saúde (§ 1º), e a iniciativa privada poderá participar do SUS em caráter complementar (§ 2º). As demais invertem o papel da rede pública ou excluem fundações e laboratórios oficiais."
+    "gabarito": 1,
+    "comentario": "Reprodução exata da arquitetura institucional do art. 4º (caput e §§ 1º e 2º) da Lei nº 8.080/1990: órgãos e instituições públicas federais, estaduais e municipais da Administração DIRETA E INDIRETA e das FUNDAÇÕES mantidas pelo Poder Público integram originariamente o SUS — inclusive as instituições públicas de controle de qualidade, pesquisa e produção de insumos, medicamentos (inclusive sangue/hemoderivados) e equipamentos (§ 1º). Já as privadas (mesmo filantrópicas!) participam em caráter COMPLEMENTAR mediante contrato ou convênio (§ 2º c/c art. 24), sem perder sua personalidade privada."
   },
   {
     "id": "MS-SUS-191",
     "edital": "ms403",
     "simulado": 4,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Decreto nº 7.508/2011 — Integralidade na Rede de Atenção à Saúde e Referenciamento Interestadual (Art. 20)",
+    "assunto": "Decreto nº 7.508/2011 — Integralidade e Referenciamento Regional e Interestadual (Arts. 20 a 24)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Conforme o art. 20 do Decreto nº 7.508/2011, a integralidade da assistência à saúde se inicia e se completa na Rede de Atenção à Saúde, mediante:",
+    "enunciado": "Sobre a garantia da integralidade da assistência nas Redes de Atenção à Saúde conforme os arts. 20 a 24 do Decreto nº 7.508/2011, informe se é verdadeiro (V) ou falso (F):\n\n( ) A integralidade da assistência à saúde se inicia e se completa na Rede de Atenção à Saúde, mediante referenciamento do usuário na rede regional e interestadual, conforme pactuado nas Comissões Intergestores.\n( ) A RENASES compreende todas as ações e serviços que o SUS oferece ao usuário para atendimento da integralidade da assistência à saúde.\n( ) Caso determinado procedimento constante na RENASES não esteja disponível no Município de residência do usuário, cabe ao próprio Município custear diretamente o ressarcimento em estabelecimento privado local fora do SUS, sendo vedado o referenciamento interestadual.\n( ) Os Estados, o Distrito Federal e os Municípios poderão adotar relações específicas e complementares de ações e serviços de saúde, em consonância com a RENASES, respeitadas as responsabilidades dos entes pelo seu financiamento, de acordo com o pactuado nas Comissões Intergestores.\n\nA sequência correta é:",
     "alternativas": [
-      "contratação direta de operadora privada suplementar pelo usuário para complementar procedimentos não ofertados no município.",
-      "referenciamento do usuário na rede regional e interestadual, conforme pactuado nas Comissões Intergestores.",
-      "autorização judicial prévia sempre que o procedimento de alta complexidade exigir deslocamento intermunicipal.",
-      "deliberação individual do Conselho Nacional de Saúde para cada transferência hospitalar entre Regiões de Saúde.",
-      "atendimento isolado na unidade básica do domicílio do usuário, vedado o encaminhamento para outro Estado."
+      "V - F - F - V.",
+      "F - V - F - V.",
+      "V - F - V - V.",
+      "V - V - V - F.",
+      "V - V - F - V."
     ],
-    "gabarito": 1,
-    "comentario": "A alternativa correta reproduz a literalidade do art. 20 do Decreto nº 7.508/2011: a integralidade da assistência à saúde se inicia e se completa na Rede de Atenção à Saúde, mediante referenciamento do usuário na rede regional e interestadual, conforme pactuado nas Comissões Intergestores. As demais criam barreiras territoriais ou exigências inexistentes."
+    "gabarito": 4,
+    "comentario": "A sequência correta é V - V - F - V. O 3º item é FALSO porque a solução estrutural prevista no art. 20 do Decreto nº 7.508/2011 para procedimentos não ofertados localmente é justamente o REFERENCIAMENTO DO USUÁRIO NA REDE REGIONAL E INTERESTADUAL, conforme pactuado nas Comissões Intergestores! Os itens 1º (art. 20), 2º (art. 21) e 4º (art. 24) são literais."
   },
   {
     "id": "MS-SUS-192",
     "edital": "ms403",
     "simulado": 4,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Decreto nº 7.508/2011 — Ordenação do Acesso pela Atenção Primária e Portas de Entrada (Arts. 8º e 11)",
+    "assunto": "Decreto nº 7.508/2011 — Articulação Fina entre os Arts. 8º, 9º, 10 e 11",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "À luz dos arts. 8º e 11 do Decreto nº 7.508/2011, sobre o início e a ordenação do acesso universal, igualitário e ordenado às ações e aos serviços de saúde do SUS, assinale a alternativa correta.",
+    "enunciado": "Em relação ao fluxo de acesso do usuário no Decreto nº 7.508/2011 (arts. 8º a 11), assinale a alternativa que apresenta TODAS as proposições em estrita conformidade com o texto regulamentar.",
     "alternativas": [
-      "O acesso inicia-se pelas unidades de vigilância sanitária municipais e completa-se mediante encaminhamento direto à rede privada sem regulação.",
-      "O acesso é ordenado indistintamente por qualquer porta de entrada, não cabendo papel ordenador específico à atenção primária nas Redes de Atenção à Saúde.",
-      "O acesso inicia-se pelas centrais estaduais de regulação, sendo ordenado pelos Conselhos Municipais de Saúde em substituição às equipes de atenção primária.",
-      "O acesso inicia-se pelos hospitais de alta complexidade e será ordenado pelos serviços ambulatoriais especializados segundo a ordem de chegada dos pacientes.",
-      "O acesso inicia-se pelas Portas de Entrada do SUS, completa-se na rede regionalizada e hierarquizada conforme a complexidade, e será ordenado pela atenção primária."
+      "O acesso ordenado pela atenção primária funda-se exclusivamente na avaliação da gravidade do risco individual e coletivo, ficando revogada a utilização do critério cronológico mesmo entre usuários classificados no mesmo grau de risco.",
+      "O acesso inicia-se e é ordenado indistintamente por qualquer das quatro Portas de Entrada do art. 9º, cabendo à atenção primária ordenar apenas os encaminhamentos destinados aos serviços especiais de acesso aberto.",
+      "O acesso inicia-se exclusivamente pela atenção primária — ressalvados apenas os casos de urgência e emergência —, sendo tanto a atenção psicossocial quanto a atenção ambulatorial especializada serviços referenciados de segundo nível.",
+      "O acesso inicia-se pelas Portas de Entrada (primária, urgência/emergência, psicossocial e acesso aberto), é ordenado pela atenção primária e referencia atenção hospitalar e ambulatorial especializada.",
+      "Novas Portas de Entrada podem ser instituídas por ato unilateral de cada Secretaria Municipal de Saúde mediante justificativa epidemiológica, hipótese em que os hospitais de alta complexidade deixam de exigir referenciamento."
     ],
-    "gabarito": 4,
-    "comentario": "A alternativa correta combina duas pegadinhas clássicas do Decreto nº 7.508/2011: pelo art. 8º, o acesso INICIA-SE pelas Portas de Entrada do SUS e completa-se na rede regionalizada e hierarquizada; e pelo art. 11, o acesso universal e igualitário será ORDENADO pela ATENÇÃO PRIMÁRIA. As demais confundem início com ordenação ou trocam a atenção primária por alta complexidade/regulação."
+    "gabarito": 3,
+    "comentario": "Veja como essa questão testa as 4 cascas de banana dos arts. 8º a 11 de uma só vez: (1) atenção psicossocial e especiais de acesso aberto SÃO Portas de Entrada originárias (não exigem referenciamento de 2º nível!); (2) todas as 4 iniciam o acesso (art. 8º e 9º), MAS quem ORDENA o acesso universal e igualitário é especificamente a ATENÇÃO PRIMÁRIA (art. 11); (3) novas Portas de Entrada exigem justificativa técnica E PACTUAÇÃO NAS COMISSÕES INTERGESTORES (art. 9º, parágrafo único, não ato unilateral!); e (4) o art. 11 combina gravidade do risco E critério cronológico!"
   },
   {
     "id": "MS-SUS-193",
     "edital": "ms403",
     "simulado": 4,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Decreto nº 7.508/2011 — Relações Complementares de Ações, Serviços e Medicamentos (Arts. 24 e 27)",
+    "assunto": "Decreto nº 7.508/2011 — Paralelismo entre Relações Complementares da RENASES e da RENAME (Arts. 24 e 27-29)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Nos termos dos arts. 24 e 27 do Decreto nº 7.508/2011, os Estados, o Distrito Federal e os Municípios poderão adotar relações específicas e complementares de ações e serviços de saúde (em relação à RENASES) e de medicamentos (em relação à RENAME), desde que:",
+    "enunciado": "Analise as proposições abaixo sobre a adoção de relações específicas e complementares pelos entes subnacionais no Decreto nº 7.508/2011:\n\nI. Tanto em relação à RENASES (art. 24) quanto em relação à RENAME (art. 27), o Estado, o Distrito Federal e o Município poderão adotar relações específicas e complementares, respeitadas as responsabilidades dos entes pelo financiamento, de acordo com o pactuado nas Comissões Intergestores.\nII. A adoção de relação específica e complementar de medicamentos por um Município obriga automaticamente a União e o Estado a cofinanciarem na proporção tripartite os itens acrescidos além da RENAME.\nIII. A relação específica e complementar estadual, distrital ou municipal de medicamentos somente poderá conter produtos com registro na Agência Nacional de Vigilância Sanitária (Anvisa).\nIV. A prescrição em conformidade com a relação específica complementar estadual, distrital ou municipal — desde que atendidos os demais requisitos cumulativos do art. 28 — habilita o acesso à assistência farmacêutica no respectivo âmbito.\n\nEstão corretas:",
     "alternativas": [
-      "restrinjam a oferta complementar aos medicamentos sem registro na Anvisa que apresentem menor custo unitário de aquisição no mercado regional.",
-      "cobrem taxa administrativa moderadora dos usuários para custear o excedente orçamentário gerado pela inclusão de novos procedimentos complementares.",
-      "estejam em consonância com a RENASES e a RENAME e respeitem as responsabilidades dos entes pelo financiamento, conforme pactuado nas Comissões Intergestores.",
-      "substituam integralmente as listas nacionais no território local, ficando a União obrigada a financiar automaticamente todos os itens acrescentados pelo Município.",
-      "obtenham aprovação legislativa prévia do Congresso Nacional e parecer favorável da Agência Nacional de Saúde Suplementar antes da publicação."
+      "III e IV, apenas.",
+      "I, III e IV, apenas.",
+      "I, II, III e IV.",
+      "I e III, apenas.",
+      "I, II e IV, apenas."
     ],
-    "gabarito": 2,
-    "comentario": "A alternativa correta reproduz os arts. 24 e 27 do Decreto nº 7.508/2011: Estados, DF e Municípios podem adotar relações específicas e complementares de ações/serviços e medicamentos em consonância com a RENASES e a RENAME, respeitadas as responsabilidades dos entes pelo financiamento, de acordo com o pactuado nas Comissões Intergestores (e sempre contendo apenas produtos com registro na Anvisa, art. 29)."
+    "gabarito": 1,
+    "comentario": "I (arts. 24 e 27), III (art. 29) e IV (art. 28, III) estão perfeitas! O item II é FALSO justamente por violar a cláusula expressa dos arts. 24 e 27: 'respeitadas as responsabilidades dos entes pelo seu financiamento, de acordo com o pactuado nas Comissões Intergestores' — um Município não pode incluir unilateralmente um fármaco em lista complementar local e impor cofinanciamento automático à União sem pactuação!"
   },
   {
     "id": "MS-SUS-194",
     "edital": "ms403",
     "simulado": 4,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Decreto nº 7.508/2011 — Matérias Pactuadas nas Comissões Intergestores (Art. 31)",
+    "assunto": "Decreto nº 7.508/2011 — Representação e Pactuação nas Comissões Intergestores (Arts. 30 a 32)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Conforme o art. 31 do Decreto nº 7.508/2011, nas Comissões Intergestores (CIT, CIB e CIR), os gestores públicos de saúde pactuarão sobre aspectos relevantes da gestão compartilhada. NÃO constitui matéria pactuada no rol do art. 31:",
+    "enunciado": "Acerca da organização, representação e competências das Comissões Intergestores no Decreto nº 7.508/2011 (arts. 30 a 32), assinale a alternativa correta.",
     "alternativas": [
-      "composição paritária dos Conselhos de Saúde e aprovação do regimento interno das Conferências Municipais e Estaduais de Saúde.",
-      "aspectos operacionais, financeiros e administrativos da gestão compartilhada do SUS, de acordo com a política de saúde dos entes federativos.",
-      "diretrizes de âmbito nacional, estadual, regional e interestadual a respeito da organização das redes de atenção à saúde.",
-      "diretrizes gerais sobre Regiões de Saúde, integração de limites geográficos, referência e contrarreferência e organização do fluxo assistencial.",
-      "responsabilidades dos entes federativos na Rede de Atenção à Saúde conforme seu porte demográfico e desenvolvimento econômico-financeiro."
+      "CONASS, CONASEMS e COSEMS podem representar os gestores na CIT, CIB e CIR, pactuando aspectos operacionais, financeiros e administrativos, diretrizes sobre Regiões e responsabilidades na RAS.",
+      "A pactuação das diretrizes nacionais, do financiamento e das questões operacionais das Regiões de Saúde situadas em fronteiras com outros países compete conjuntamente à CIB do Estado fronteiriço e à CIR local.",
+      "Incluem-se entre as matérias pactuadas nas Comissões Intergestores a aprovação do parecer conclusivo sobre o Relatório Anual de Gestão e a fixação dos percentuais mínimos constitucionais de aplicação em ASPS de cada Município da Região.",
+      "Os gestores municipais são representados nas Comissões Intergestores Regionais (CIR) pelo CONASEMS nacional, uma vez que o decreto não reconhece os Conselhos Estaduais de Secretarias Municipais de Saúde (COSEMS) como representantes formais.",
+      "As Comissões Intergestores decidem por maioria simples de votos, assegurado poder de veto ao representante do Ministério da Saúde na CIT e ao Secretário Estadual de Saúde na CIB e na CIR quando a matéria envolver impacto financeiro."
     ],
     "gabarito": 0,
-    "comentario": "A alternativa correta identifica o item estranho ao art. 31 do Decreto nº 7.508/2011: a composição paritária e o regimento interno dos Conselhos e Conferências de Saúde são matérias de controle social reguladas pela Lei nº 8.142/1990 (art. 1º, §§ 4º e 5º — regimento próprio aprovado pelo respectivo Conselho), e não objeto de pactuação entre gestores nas Comissões Intergestores. As demais reproduzem fielmente os incisos I a IV do art. 31."
+    "comentario": "Riqueza total de detalhes dos arts. 2º (VII), 30 (parágrafo único), 31 (I a IV) e 32 (III) do Decreto nº 7.508/2011: (1) as Comissões Intergestores são instâncias de PACTUAÇÃO CONSENSUAL (art. 2º, VII — não decidem por maioria simples com poder de veto!); (2) o art. 30, parágrafo único, prevê expressamente representação pelo CONASS, pelo CONASEMS e pelo COSEMS!; (3) parecer conclusivo do RAG é do Conselho de Saúde e pisos mínimos estão na CF/LC 141; e (4) fronteiras internacionais são competência EXCLUSIVA da CIT (art. 32, III)."
   },
   {
     "id": "MS-SUS-195",
     "edital": "ms403",
     "simulado": 4,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Decreto nº 7.508/2011 — Gestão Participativa, Humanização e Controle do COAP (Arts. 36 a 39)",
+    "assunto": "Decreto nº 7.508/2011 — Plano Operativo, Humanização, Auditoria e Publicidade no COAP (Arts. 36 a 41)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "De acordo com os arts. 36 a 39 do Decreto nº 7.508/2011, no tocante às diretrizes básicas de gestão participativa e ao controle do cumprimento do Contrato Organizativo da Ação Pública da Saúde (COAP), assinale a alternativa correta.",
+    "enunciado": "Sobre o Contrato Organizativo da Ação Pública da Saúde (COAP) nos arts. 36 a 41 do Decreto nº 7.508/2011, informe se é verdadeiro (V) ou falso (F):\n\n( ) O COAP conterá as normas básicas para elaboração dos planos operativos pelos entes signatários e observará diretrizes de gestão participativa, como a publicidade dos direitos e deveres do usuário em todas as unidades do SUS, inclusive nas conveniadas.\n( ) A humanização do atendimento do usuário será fator determinante para o estabelecimento das metas de saúde previstas no COAP.\n( ) As normas de elaboração e fluxos do COAP serão pactuadas pela Comissão Intergestores Tripartite (CIT), cabendo à Secretaria de Saúde estadual coordenar a sua implementação.\n( ) O controle e a fiscalização do cumprimento do COAP competem exclusivamente às Comissões Intergestores Regionais (CIR), ficando a atuação do Sistema Nacional de Auditoria condicionada à provocação judicial.\n\nA sequência correta é:",
     "alternativas": [
-      "O controle do cumprimento das metas pactuadas no COAP é atribuição privativa das Secretarias Municipais de Fazenda, afastada a atuação do Sistema Nacional de Auditoria.",
-      "A divulgação dos resultados alcançados pelo COAP tem caráter reservado aos chefes do Poder Executivo signatários, vedada a publicidade dos direitos e deveres dos usuários.",
-      "O COAP dispensa mecanismos de escuta ou avaliação dos usuários, cabendo o controle de seu cumprimento ao Tribunal de Justiça estadual sem participação do Ministério da Saúde.",
-      "observa avaliação do usuário e humanização, cabendo ao MS controlar o cumprimento via Sistema Nacional de Auditoria.",
-      "Os entes federativos signatários do COAP ficam dispensados de elaborar relatório de gestão anual enquanto o contrato mantiver vigência na Região de Saúde."
+      "V - V - F - V.",
+      "F - V - V - F.",
+      "V - V - V - F.",
+      "V - V - F - F.",
+      "V - F - V - F."
     ],
-    "gabarito": 3,
-    "comentario": "A alternativa correta sintetiza os arts. 37, 38 e 39 do Decreto nº 7.508/2011: o COAP observa diretrizes de gestão participativa (avaliação do usuário, apuração permanente de necessidades, publicidade de direitos e deveres) e humanização do atendimento, e o Ministério da Saúde, por meio do Sistema Nacional de Auditoria (SNA), controla e fiscaliza o cumprimento das metas (além de avaliar e divulgar anualmente os resultados, sem dispensar o relatório de gestão)."
+    "gabarito": 2,
+    "comentario": "A sequência correta é V - V - V - F. Os três primeiros itens reproduzem fielmente os arts. 36, 37 (III), 38 e 39 do Decreto nº 7.508/2011. O 4º item é FALSO porque o art. 40 determina expressamente que o Sistema Nacional de Auditoria e Avaliação do SUS, por meio de serviço especializado, fará o controle e a fiscalização do COAP (independentemente de provocação judicial!)."
   },
   {
     "id": "MS-SUS-196",
     "edital": "ms403",
     "simulado": 4,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.080/1990 — Vedação de Cobrança e Garantia de Gratuidade no SUS (Art. 43)",
+    "assunto": "Lei nº 8.080/1990 — Gratuidade das Ações e Ressarcimento por Planos Privados (Art. 43 e Art. 32 da Lei 9.656 / CF)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Nos termos do art. 43 da Lei nº 8.080/1990, a gratuidade das ações e serviços de saúde fica preservada nos serviços públicos contratados, ressalvando-se apenas:",
+    "enunciado": "O art. 43 da Lei nº 8.080/1990 dispõe textualmente: 'A gratuidade das ações e serviços de saúde fica preservada nos serviços públicos contratados, ressalvando-se as cláusulas dos contratos ou convênios estabelecidos com as entidades privadas.' No contexto sistemático da Lei nº 8.080/1990 (arts. 7º, I, 24, 26 e 43) e da CF/88, o sentido jurídico correto desse dispositivo é que:",
     "alternativas": [
-      "as cláusulas dos contratos ou convênios estabelecidos com as entidades privadas, sem prejuízo da gratuidade do atendimento ao usuário do SUS.",
-      "a cobrança de taxa de expedição de prontuário e de realização de exames laboratoriais básicos em unidades de pronto atendimento.",
-      "a cobrança de taxa de internação hospitalar dos pacientes que possuam renda familiar superior a cinco salários mínimos mensais.",
-      "o pagamento de honorários médicos complementares em cirurgias eletivas de média e alta complexidade realizadas em hospitais filantrópicos.",
-      "o custeio direto pelo paciente de medicamentos constantes na RENAME sempre que o estoque municipal encontrar-se temporariamente zerado."
+      "os contratos celebrados pelo SUS com prestadores privados podem prever cobrança direta ao paciente quando este possuir plano privado de assistência suplementar à saúde, abatendo-se o valor da fatura pública.",
+      "as entidades privadas com fins lucrativos contratadas complementarmente pelo SUS podem cobrar do usuário diferença de classe para acomodação individual ou honorários médicos suplementares, desde que tal faculdade conste expressamente no contrato administrativo.",
+      "a gratuidade é absoluta apenas nos estabelecimentos públicos da Administração direta, admitindo-se coparticipação proporcional à renda familiar nos hospitais universitários e nos serviços privados contratados.",
+      "assegura-se gratuidade integral ao usuário do SUS mesmo na rede privada contratada ou conveniada, referindo-se a ressalva apenas às cláusulas de remuneração paga pelo ente público ao prestador.",
+      "as entidades filantrópicas conveniadas ao SUS estão autorizadas a instituir taxa moderadora simbólica nos atendimentos ambulatoriais eletivos para cobrir custos operacionais não cobertos pela tabela nacional aprovada pelo CNS."
     ],
-    "gabarito": 0,
-    "comentario": "A alternativa correta reproduz a literalidade do art. 43 da Lei nº 8.080/1990: a gratuidade das ações e serviços de saúde fica preservada nos serviços públicos contratados, ressalvando-se as cláusulas dos contratos ou convênios estabelecidos com as entidades privadas (refere-se à remuneração paga pelo SUS ao prestador privado contratado, jamais cobrança do usuário!). As demais violam frontalmente a gratuidade universal."
+    "gabarito": 3,
+    "comentario": "Questão clássica de interpretação literal-sistemática do art. 43 da Lei nº 8.080/1990! Muitos candidatos tropeçam na redação truncada de 1990 ('ressalvando-se as cláusulas dos contratos ou convênios estabelecidos com as entidades privadas') achando que o contrato poderia autorizar cobrança do paciente. Jamais! Pelo princípio do acesso universal, igualitário e gratuito (art. 2º LC 141 e art. 7º Lei 8.080), é VEDADA qualquer cobrança de paciente pelo SUS (mesmo de diferença de classe ou de portador de plano privado — eventual ressarcimento ao SUS é cobrado da operadora pela ANS, nunca do paciente!). A ressalva refere-se apenas ao fato de o prestador privado ser remunerado pelo ente público conforme o contrato."
   },
   {
     "id": "MS-SUS-197",
     "edital": "ms403",
     "simulado": 4,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.080/1990 — Movimentação de Receitas Geradas no Âmbito do SUS (Art. 32, § 2º)",
+    "assunto": "Lei nº 8.080/1990 — Crédito Direto de Receitas Próprias e Vedações do Art. 32",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "De acordo com o art. 32, § 2º, da Lei nº 8.080/1990, as receitas geradas no âmbito do Sistema Único de Saúde (como taxas, multas, emolumentos e serviços prestados sem prejuízo da assistência) serão:",
+    "enunciado": "Analise as proposições a seguir com base estrita nos parágrafos do art. 32 da Lei nº 8.080/1990:\n\nI. As receitas geradas no âmbito do Sistema Único de Saúde serão creditadas diretamente em contas especiais, movimentadas pela sua direção, na esfera de poder onde forem arrecadadas.\nII. As ações de saneamento que venham a ser executadas supletivamente pelo SUS serão financiadas por recursos tarifários específicos e outros da União, Estados, Distrito Federal, Municípios e, em particular, do Sistema Financeiro da Habitação (SFH).\nIII. As atividades de pesquisa e desenvolvimento científico e tecnológico em saúde serão cofinanciadas pelo SUS, pelas universidades e pelo orçamento fiscal, além de recursos de instituições de fomento e financiamento ou de origem externa e receita própria das instituições executoras.\n\nAssinale a alternativa correta.",
     "alternativas": [
-      "recolhidas integralmente à conta única do Tesouro Nacional para redistribuição discricionária entre todos os ministérios.",
-      "creditadas diretamente em contas especiais, movimentadas pela sua direção, na esfera de poder onde forem arrecadadas.",
-      "revertidas ao orçamento geral do Poder Legislativo local para custeio das emendas impositivas da área de infraestrutura.",
-      "transferidas ao Instituto Nacional do Seguro Social (INSS) para cobertura do déficit atuarial da previdência social.",
-      "depositadas em contas privadas dos hospitais filantrópicos conveniados como forma de compensação tarifária automática."
+      "I, II e III estão corretas.",
+      "Apenas as proposições II e III estão corretas.",
+      "Apenas as proposições I e III estão corretas.",
+      "Apenas a proposição I está correta.",
+      "Apenas as proposições I e II estão corretas."
     ],
-    "gabarito": 1,
-    "comentario": "A alternativa correta reproduz literalmente o art. 32, § 2º, da Lei nº 8.080/1990: as receitas geradas no âmbito do SUS serão creditadas diretamente em contas especiais, movimentadas pela sua direção, na esfera de poder onde forem arrecadadas. As demais violam a vinculação setorial e a autonomia federativa."
+    "gabarito": 0,
+    "comentario": "Todas as três proposições são 100% literais dos §§ 1º, 2º e 5º do art. 32 da Lei nº 8.080/1990 (lembrando que os §§ 3º e 4º originais do art. 32 foram vetados em 1990!). Quem não estudou o art. 32 a fundo sempre desconfia do 'Sistema Financeiro da Habitação (SFH)' no item II ou de 'receita própria das instituições executoras' no item III."
   },
   {
     "id": "MS-SUS-198",
     "edital": "ms403",
     "simulado": 4,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.080/1990 — Financiamento Federal da Assistência Social vs. SUS (Art. 31 e Art. 33)",
+    "assunto": "Lei nº 8.080/1990 — Orçamento da Seguridade Social, Proposta Orçamentária e Repasses (Arts. 31 a 36)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Nos termos dos arts. 31 e 33 da Lei nº 8.080/1990, acerca da alocação de recursos do Orçamento da Seguridade Social ao SUS e da gestão financeira desses valores em cada esfera de atuação, é correto afirmar que:",
+    "enunciado": "Sobre o orçamento e a gestão financeira do SUS disciplinados nos arts. 31 a 36 da Lei nº 8.080/1990, assinale a afirmativa INCORRETA.",
     "alternativas": [
-      "os recursos destinados à saúde na esfera federal são movimentados sem fiscalização do Conselho Nacional de Saúde, sujeitando-se apenas ao controle interno ministerial.",
-      "os recursos do orçamento da seguridade social destinados à saúde são centralizados em conta única da Previdência Social, sendo liberados aos Estados mediante convênio semestral.",
-      "o orçamento da seguridade destinará recursos ao SUS, depositados em conta especial sob fiscalização dos Conselhos.",
-      "os valores depositados na conta especial do SUS podem ser livremente remanejados pelo chefe do Poder Executivo para despesas previdenciárias sem oitiva do Conselho de Saúde.",
-      "a proposta orçamentária do SUS dispensa compatibilização com os planos de saúde aprovados, sendo definida unilateralmente pelo órgão fazendário de cada ente federado."
+      "Nos termos do art. 34, no caso de Estados e Municípios, o montante de recursos destinados à saúde nos respectivos orçamentos deverá constar nos planos de saúde submetidos aos respectivos Conselhos de Saúde.",
+      "Os planos de saúde serão a base das atividades e programações de cada nível de direção do SUS, e seu financiamento será previsto na respectiva proposta orçamentária.",
+      "Nos casos de Estados ou Municípios que ainda não tenham organizado suas contas especiais, o art. 33, § 3º, autoriza a transferência definitiva da gestão financeira local para consórcios privados regionais credenciados pelo Ministério da Saúde.",
+      "O orçamento da seguridade social destinará ao SUS, de acordo com a receita estimada, os recursos necessários à realização de suas finalidades, previstos em proposta elaborada pela sua direção nacional, com a participação dos órgãos da Previdência Social e da Assistência Social, tendo em vista as metas e prioridades estabelecidas na LDO.",
+      "O processo de planejamento e orçamento do SUS será ascendente, do nível local até o federal, ouvidos seus órgãos deliberativos, compatibilizando-se as necessidades da política de saúde com a disponibilidade de recursos em planos de saúde dos Municípios, dos Estados, do Distrito Federal e da União."
     ],
     "gabarito": 2,
-    "comentario": "A alternativa correta combina o art. 31 (o orçamento da seguridade social destinará ao SUS, de acordo com a receita estimada, os recursos necessários à realização de suas finalidades, previstos em proposta elaborada pela sua direção nacional) e o art. 33, caput (os recursos financeiros do SUS serão depositados em conta especial, em cada esfera de sua atuação, e movimentados sob fiscalização dos respectivos Conselhos de Saúde) da Lei nº 8.080/1990."
+    "comentario": "A primeira opção é INCORRETA (o § 2º e o § 3º originais do art. 33 foram vetados/tratavam de administração supletiva temporária pelo MS nas origens do sistema, jamais de transferência da gestão financeira pública a 'consórcios privados'!). Olhe que joia na segunda opção: ela reproduz literalmente o art. 31 da Lei nº 8.080/1990 ('com a participação dos órgãos da Previdência Social e da Assistência Social, tendo em vista as metas e prioridades estabelecidas na Lei de Diretrizes Orçamentárias')!"
   },
   {
     "id": "MS-SUS-199",
     "edital": "ms403",
     "simulado": 4,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Decreto nº 1.232/1994 — Estudo de Caso: Licitação Municipal com Recursos Fundo a Fundo e CICS (Art. 3º-A)",
+    "assunto": "Decreto nº 1.232/1994 — Estudo de Caso: Contratação Estadual/Municipal e CICS (Art. 3º-A)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Determinado Município recebe recursos do Fundo Nacional de Saúde na modalidade fundo a fundo (art. 1º do Decreto nº 1.232/1994) e lança edital de licitação para aquisição de equipamentos hospitalares manufaturados. À luz do art. 3º-A do referido decreto (incluído pelo Decreto nº 12.218/2024), o gestor municipal:",
+    "enunciado": "Uma Secretaria Estadual de Saúde publica edital de pregão eletrônico para aquisição de equipamentos laboratoriais manufaturados e contratação de serviços técnicos associados, utilizando integralmente recursos transferidos de forma regular e automática pelo Fundo Nacional de Saúde nos termos do art. 1º do Decreto nº 1.232/1994. Questionado pela assessoria jurídica sobre a aplicação de margem de preferência nacional à luz do art. 3º-A do referido decreto (incluído pelo Decreto nº 12.218/2024), o analista deve informar que:",
     "alternativas": [
-      "deverá submeter o edital à aprovação prévia do Congresso Nacional antes de aplicar qualquer margem de preferência nacional.",
-      "só poderá aplicar margens de preferência em obras civis hospitalares, estando excluídos bens manufaturados e serviços.",
-      "está proibido de adotar margem de preferência por se tratar de licitação municipal e não de compra direta do Ministério da Saúde.",
-      "poderá prever no edital e no contrato a aplicação das margens de preferência estabelecidas nas resoluções da CICS.",
-      "fica obrigado a adquirir equipamentos importados caso haja diferença de preço superior a cinco por cento."
+      "a aplicação das margens de preferência da CICS alcança a aquisição de bens manufaturados, mas é expressamente vedada pelo art. 3º-A para a contratação de serviços custeados com recursos transferidos pelo FNS.",
+      "o edital deverá prever obrigatoriamente margem de preferência mínima de vinte por cento para bens manufaturados nacionais, independentemente de resolução específica da CICS, por força da origem federal dos recursos do FNS.",
+      "as margens de preferência previstas no art. 3º-A aplicam-se apenas quando os recursos do FNS forem transferidos mediante convênio voluntário, não incidindo sobre os recursos repassados na modalidade fundo a fundo do art. 1º.",
+      "por se tratar de licitação conduzida por órgão estadual — e não pela administração federal direta —, a adoção das margens de preferência da CICS depende de convênio específico prévio com o Ministério da Gestão e da Inovação.",
+      "o edital e o contrato poderão prever as margens de preferência estabelecidas nas resoluções da CICS, instituída pelo Decreto nº 11.890/2024."
     ],
-    "gabarito": 3,
-    "comentario": "A alternativa correta aplica o art. 3º-A do Decreto nº 1.232/1994 (incluído pelo Decreto nº 12.218/2024) a um caso prático típico do Instituto Avalia: os editais e contratos para aquisição de bens manufaturados e serviços que utilizem os recursos transferidos na forma do art. 1º (inclusive por Estados, DF e Municípios!) PODERÃO prever a aplicação das margens de preferência estabelecidas nas resoluções da CICS (Decreto nº 11.890/2024)."
+    "gabarito": 4,
+    "comentario": "Estudo de caso sob medida para o Cargo 403! Veja como os 4 distratores testam armadilhas reais de interpretação do art. 3º-A do Decreto nº 1.232/1994: (1) é 'PODERÃO prever' (não obrigatório de 20% sem resolução); (2) abrange expressamente 'aquisição de BENS MANUFATURADOS E SERVIÇOS' (não exclui serviços!); (3) aplica-se diretamente aos editais de Estados, DF e Municípios que utilizem recursos do art. 1º (sem exigir convênio com o MGI); e (4) incide exatamente sobre os recursos 'de que trata o art. 1º' (transferência fundo a fundo!)."
   },
   {
     "id": "MS-SUS-200",
     "edital": "ms403",
     "simulado": 4,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.080/1990 — Vedação de Recursos para Pagamento de Inativos e Despesas de Pessoal (Art. 32, §§ 3º e 5º)",
+    "assunto": "Lei nº 8.080/1990 — Cofinanciamento de Pesquisa e Desenvolvimento Científico e Tecnológico (Art. 6º, X e Art. 32, § 5º)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Conforme o art. 32, § 5º, da Lei nº 8.080/1990, as atividades de pesquisa e desenvolvimento científico e tecnológico em saúde serão cofinanciadas:",
+    "enunciado": "Relacionando o campo de atuação do SUS em ciência, tecnologia e inovação (art. 6º, X, e art. 15, XVIII e XIX) com a regra específica de financiamento prevista no art. 32, § 5º, da Lei nº 8.080/1990, analise as afirmativas:\n\nI. Inclui-se no campo de atuação do SUS o incremento, em sua área de atuação, do desenvolvimento científico e tecnológico e da inovação.\nII. Constitui atribuição comum da União, dos Estados, do Distrito Federal e dos Municípios realizar pesquisas e estudos na área de saúde.\nIII. As atividades de pesquisa e desenvolvimento científico e tecnológico em saúde serão cofinanciadas pelo SUS, pelas universidades e pelo orçamento fiscal, além de recursos de instituições de fomento e financiamento ou de origem externa e receita própria das instituições executoras.\nIV. É vedado utilizar recursos do orçamento do SUS no cofinanciamento de atividades de pesquisa aplicada quando a instituição executora for universidade pública que já receba dotação do orçamento fiscal da educação.\n\nEstão corretas:",
     "alternativas": [
-      "por empréstimos bancários privados contratados pelas unidades básicas de saúde, vedada a participação de universidades e do orçamento fiscal.",
-      "integralmente por taxas cobradas diretamente dos pacientes participantes de ensaios clínicos nos hospitais universitários federais.",
-      "pelo fundo de assistência social municipal em conjunto com as contribuições sindicais compulsórias dos conselhos regionais de saúde.",
-      "pelos lucros das operadoras de planos privados de saúde, sem aporte de recursos do SUS ou de instituições de fomento.",
-      "pelo SUS, universidades, orçamento fiscal, instituições de fomento ou origem externa e receita própria executora."
+      "II e III, apenas.",
+      "I, II e III, apenas.",
+      "I, II, III e IV.",
+      "I e III, apenas.",
+      "I, II e IV, apenas."
     ],
-    "gabarito": 4,
-    "comentario": "A alternativa correta reproduz a literalidade do art. 32, § 5º, da Lei nº 8.080/1990: as atividades de pesquisa e desenvolvimento científico e tecnológico em saúde serão cofinanciadas pelo SUS, pelas universidades e pelo orçamento fiscal, além de recursos de instituições de fomento e financiamento ou de origem externa e receita própria das instituições executoras. Artigo pouco estudado e excelente para nível superior Analista 403!"
+    "gabarito": 1,
+    "comentario": "I (art. 6º, X), II (art. 15, XIX) e III (art. 32, § 5º) são literais! O item IV contradiz diretamente o próprio § 5º do art. 32 (e o art. 3º, IV, da LC nº 141/2012), que preveem justamente o COFINANCIAMENTO conjunto pelo SUS, pelas universidades e pelo orçamento fiscal!"
   },
   {
     "id": "MS-SUS-201",
     "edital": "ms403",
     "simulado": 4,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "LC nº 141/2012 — Dedução das Transferências aos Municípios na Base Estadual (Art. 6º)",
+    "assunto": "LC nº 141/2012 — Detalhamento Tributário da Base Estadual vs. Municipal (Arts. 6º e 7º)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Nos termos do art. 6º da Lei Complementar nº 141/2012, os Estados e o Distrito Federal (parcela estadual) aplicarão anualmente em ASPS, no mínimo, 12% da arrecadação dos impostos do art. 155 e dos recursos de que tratam o art. 157, a alínea 'a' do inciso I e o inciso II do caput do art. 159, todos da CF/88:",
+    "enunciado": "Um analista econômico do Ministério da Saúde revisa o demonstrativo de receitas que compõem a base de cálculo do mínimo constitucional de 12% de um Estado (art. 6º da LC nº 141/2012). Assinale a alternativa que apresenta CORRETAMENTE a composição dessa base estadual.",
     "alternativas": [
-      "deduzidas as parcelas que forem transferidas aos respectivos Municípios.",
-      "incluindo a totalidade das contribuições previdenciárias dos servidores estaduais.",
-      "deduzidas todas as despesas anuais com o pagamento de servidores inativos do Estado.",
-      "acrescidas das parcelas repassadas pela União a título de convênios voluntários.",
-      "sem deduzir a cota-parte do ICMS e do IPVA pertencente aos respectivos Municípios."
+      "Produto líquido dos impostos estaduais após dedução das transferências constitucionais aos Municípios e das renúncias fiscais concedidas a programas industriais, excluídos os juros e multas da dívida ativa tributária.",
+      "Produto da arrecadação dos impostos estaduais (art. 155 da CF) e do FPE, excluídas a cota-parte estadual do IPI-Exportação (art. 159, II, da CF) e o Imposto de Renda retido na fonte sobre rendimentos pagos pelo Estado (art. 157, I, da CF).",
+      "Produto da arrecadação bruta do ITCMD, do ICMS e do IPVA somado ao Fundo de Participação dos Estados (FPE), sem dedução dos 25% do ICMS e dos 50% do IPVA pertencentes aos Municípios, compensando-se essa parcela no cálculo municipal.",
+      "Arrecadação do art. 155 da CF (ITCMD, ICMS, IPVA) e receitas dos arts. 157 (IRRF estadual) e 159, I, 'a' (FPE) e II (IPI-Exportação), deduzidas as parcelas transferidas aos Municípios.",
+      "Total da Receita Corrente Líquida estadual apurada no exercício financeiro, incluídas as contribuições previdenciárias dos servidores estaduais, as taxas de poder de polícia e as transferências fundo a fundo recebidas da União."
     ],
-    "gabarito": 0,
-    "comentario": "A alternativa correta reproduz a cláusula final essencial do art. 6º da LC nº 141/2012 (e art. 198, § 2º, II, da CF/88): na base de cálculo estadual, são DEDUZIDAS as parcelas que forem transferidas aos respectivos Municípios (ex.: 25% do ICMS e 50% do IPVA que pertencem constitucionalmente aos Municípios, para que não incidam em duplicidade na base estadual e na municipal!)."
+    "gabarito": 3,
+    "comentario": "Nível máximo de precisão fiscal (art. 6º c/c art. 9º da LC nº 141/2012 e art. 198, § 2º, II, da CF/88): entram TODOS os impostos do art. 155 (ITCMD, ICMS, IPVA) + art. 157 (inclui IRRF retido pelo Estado!) + art. 159, I, 'a' (FPE) + art. 159, II (IPI-Exportação, 10%), DEDUZIDAS as parcelas constitucionais transferidas aos respectivos Municípios (como 25% do ICMS, 50% do IPVA e 25% do IPI-Exportação), incluindo ainda dívida ativa, multas e juros desses impostos (art. 9º). Estado NÃO calcula sobre RCL (regra da União!)."
   },
   {
     "id": "MS-SUS-202",
     "edital": "ms403",
     "simulado": 4,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "LC nº 141/2012 — Investimento na Rede Física e Apoio Administrativo como ASPS (Art. 3º, IX e XI)",
+    "assunto": "LC nº 141/2012 — Os Doze Incisos Computáveis do Art. 3º vs. Vedações do Art. 4º",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Conforme o art. 3º da Lei Complementar nº 141/2012, observadas as diretrizes do art. 2º, SÃO CONSIDERADAS despesas com ações e serviços públicos de saúde (ASPS):",
+    "enunciado": "Informe se é verdadeiro (V) ou falso (F) o enquadramento das despesas abaixo como ações e serviços públicos de saúde (ASPS) computáveis no mínimo constitucional, observadas as diretrizes do art. 2º e os arts. 3º e 4º da LC nº 141/2012:\n\n( ) Investimento na rede física do SUS, incluindo a execução de obras de recuperação, reforma, ampliação e construção de estabelecimentos públicos de saúde.\n( ) Ações de apoio administrativo realizadas pelas instituições públicas do SUS e imprescindíveis à execução das ações e serviços públicos de saúde.\n( ) Gestão do sistema público de saúde e operação de unidades prestadoras de serviços públicos de saúde.\n( ) Produção, aquisição e distribuição de insumos específicos dos serviços de saúde, tais como imunobiológicos, sangue e hemoderivados, medicamentos e equipamentos médico-odontológicos, inclusive quando destinados ao atendimento exclusivo de carteira fechada de servidores públicos.\n\nA sequência correta é:",
     "alternativas": [
-      "obras de infraestrutura viária urbana e iluminação pública realizadas pela prefeitura em ruas vizinhas às unidades de pronto atendimento.",
-      "pagamento de aposentadorias e pensões dos médicos e enfermeiros estatutários aposentados vinculados ao regime próprio de previdência estadual.",
-      "ações de assistência social voltadas à transferência direta de renda para famílias de baixa renda cadastradas em programas municipais.",
-      "preservação e recuperação de áreas de proteção ambiental conduzidas por secretaria estadual de meio ambiente sem vínculo com controle de vetores.",
-      "investimento na rede física do SUS (reforma, adequação, construção) e apoio administrativo de instituições do SUS."
+      "V - V - F - F.",
+      "V - V - V - F.",
+      "V - F - V - F.",
+      "F - V - V - F.",
+      "V - V - V - V."
     ],
-    "gabarito": 4,
-    "comentario": "A alternativa correta reproduz os incisos IX (investimento na rede física do SUS, incluindo obras de reforma, adequação e construção de unidades) e XI (ações de apoio administrativo realizadas pelas instituições públicas do SUS e imprescindíveis à execução das ações e serviços públicos de saúde) do art. 3º da LC nº 141/2012. Todas as demais são expressamente vedadas pelo art. 4º."
+    "gabarito": 1,
+    "comentario": "Olhe o finalzinho venenoso do 4º item!! Ele começa copiando palavra por palavra o art. 3º, inciso V, da LC nº 141/2012 ('produção, aquisição e distribuição de insumos específicos... imunobiológicos, sangue e hemoderivados, medicamentos e equipamentos médico-odontológicos'), MAS acrescenta no final 'inclusive quando destinados ao atendimento exclusivo de carteira fechada de servidores públicos' — o que viola frontalmente o art. 2º, I (acesso universal) e o art. 4º, X! Os três primeiros itens são 100% literais (art. 3º, IX, XI e XII)."
   },
   {
     "id": "MS-SUS-203",
     "edital": "ms403",
     "simulado": 4,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "LC nº 141/2012 — Repasse Direto ao Fundo de Saúde e Evidenciação Bancária (Art. 16)",
+    "assunto": "LC nº 141/2012 — Repasse Direto ao Fundo de Saúde e Transparência Bancária (Arts. 14 a 16)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "De acordo com o art. 16, caput e § 3º, da Lei Complementar nº 141/2012, acerca do repasse dos recursos vinculados aos percentuais mínimos (arts. 6º a 8º) e do papel das instituições financeiras oficiais:",
+    "enunciado": "Sobre o funcionamento institucional e financeiro do Fundo de Saúde previsto nos arts. 14 e 16 da Lei Complementar nº 141/2012, assinale a alternativa correta.",
     "alternativas": [
-      "as instituições financeiras privadas que administram folhas de pagamento estão dispensadas de observar normas do Banco Central quanto à identificação dos recursos da saúde.",
-      "o repasse vai diretamente ao Fundo de Saúde (e unidades do MS na União), com evidenciação bancária nos demonstrativos.",
-      "na União, é vedado o repasse direto de recursos orçamentários às unidades orçamentárias vinculadas ao Ministério da Saúde, concentrando-se tudo em fundos estaduais.",
-      "os demonstrativos financeiros das contas correntes dos entes federados têm caráter sigiloso, acessíveis apenas mediante quebra de sigilo bancário por decisão judicial.",
-      "o repasse estadual e municipal permanece na conta única da Secretaria de Fazenda até o último mês do exercício, vedada a divulgação eletrônica dos extratos bancários."
+      "Os Estados e os Municípios podem instituir múltiplos fundos setoriais independentes para atenção primária, vigilância sanitária e assistência hospitalar, cada qual constituindo unidade orçamentária autônoma desvinculada do Fundo de Saúde.",
+      "O Fundo de Saúde deve ser constituído sob a forma de fundação pública de direito privado com personalidade jurídica própria, cabendo à Secretaria de Fazenda repassar-lhe os recursos apenas após a liquidação contábil de cada despesa.",
+      "A evidenciação eletrônica das parcelas transferidas ao Fundo de Saúde pelas instituições financeiras oficiais depende de convênio remunerado firmado entre o banco oficial e o respectivo Conselho Municipal ou Estadual de Saúde.",
+      "Na esfera da União, a totalidade dos recursos federais destinados a ASPS deve transitar exclusivamente pela conta única do Fundo Nacional de Saúde, sendo vedado o repasse orçamentário direto a autarquias e fundações vinculadas ao Ministério da Saúde.",
+      "Instituído por lei e mantido na administração direta sob fiscalização do Conselho de Saúde, o Fundo recebe diretamente os recursos dos arts. 6º a 8º, devendo os bancos oficiais evidenciar tais parcelas inclusive eletronicamente."
     ],
-    "gabarito": 1,
-    "comentario": "A alternativa correta reproduz o art. 16, caput e § 3º, da LC nº 141/2012: o repasse dos recursos dos arts. 6º a 8º será feito diretamente ao Fundo de Saúde do respectivo ente da Federação e, no caso da União, também às demais unidades orçamentárias do Ministério da Saúde; e as instituições financeiras oficiais (art. 164, § 3º, CF) são obrigadas a evidenciar, inclusive em meio eletrônico, os valores globais das transferências e as parcelas destinadas ao Fundo de Saúde."
+    "gabarito": 4,
+    "comentario": "Precisão total sobre os arts. 14 e 16 (caput e § 3º) da LC nº 141/2012: (1) o Fundo de Saúde é instituído por lei e mantido pela ADMINISTRAÇÃO DIRETA (não é fundação de direito privado; é unidade orçamentária e gestora única dos recursos de ASPS); (2) na União, os arts. 12, 14 e 16 ressalvam expressamente os recursos repassados diretamente às demais unidades orçamentárias vinculadas ao Ministério da Saúde; e (3) a evidenciação bancária inclusive em meio eletrônico é obrigação legal direta das instituições financeiras oficiais (art. 16, § 3º, observadas normas do Bacen)."
   },
   {
     "id": "MS-SUS-204",
     "edital": "ms403",
     "simulado": 4,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "LC nº 141/2012 — Transparência, Divulgação Eletrônica e Normas de Contabilidade (Arts. 31 e 32)",
+    "assunto": "LC nº 141/2012 — Visibilidade, Padronização Contábil e Audiências Públicas (Arts. 31 a 36)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Nos termos dos arts. 31 e 32 da Lei Complementar nº 141/2012, no que diz respeito à transparência da gestão fiscal na saúde e à padronização contábil das informações prestadas pelos entes da Federação:",
+    "enunciado": "Acerca das normas de transparência, visibilidade e escrituração contábil previstas nos arts. 31 a 36 da Lei Complementar nº 141/2012, analise as afirmativas:\n\nI. Os órgãos gestores de saúde da União, dos Estados, do Distrito Federal e dos Municípios darão ampla divulgação, inclusive em meios eletrônicos de acesso público, das prestações de contas periódicas da área da saúde, para consulta e apreciação dos cidadãos e de instituições da sociedade, com ênfase no que se refere a comprovação do cumprimento do disposto na referida Lei Complementar.\nII. A transparência e a visibilidade serão asseguradas mediante incentivo à participação popular e realização de audiências públicas, durante o processo de elaboração e discussão do plano de saúde.\nIII. Cabe ao órgão central de contabilidade da União editar e atualizar as normas gerais de consolidação das contas públicas de saúde, de modo a permitir a verificação do cumprimento da LC nº 141/2012.\nIV. A prestação de contas quadrimestral em audiência pública na Casa Legislativa aplica-se aos Estados, ao Distrito Federal e aos Municípios, ficando a União sujeita apenas ao encaminhamento anual do Relatório de Gestão ao Congresso Nacional.\n\nEstão corretas:",
     "alternativas": [
-      "a publicidade dos gastos com ASPS restringe-se à afixação de resumo impresso no mural da prefeitura, dispensada a disponibilização na internet.",
-      "a divulgação eletrônica das prestações de contas periódicas da saúde é facultativa para Municípios com população inferior a cem mil habitantes.",
-      "cada Município adota plano de contas autônomo e incompatível com os padrões nacionais, vedada a padronização pelo órgão central de contabilidade da União.",
-      "os órgãos gestores darão ampla divulgação, inclusive em meios eletrônicos de acesso público, das prestações de contas periódicas, observadas normas contábeis padronizadas.",
-      "os Conselhos de Saúde avaliam as contas da secretaria de saúde uma única vez ao final do mandato de quatro anos do chefe do Poder Executivo."
+      "I, II e III, apenas.",
+      "I, II, III e IV.",
+      "I e II, apenas.",
+      "I, III e IV, apenas.",
+      "II, III e IV, apenas."
     ],
-    "gabarito": 3,
-    "comentario": "A alternativa correta sintetiza os arts. 31 e 32 da LC nº 141/2012: os órgãos gestores de saúde da União, Estados, DF e Municípios darão ampla divulgação, inclusive em meios eletrônicos de acesso público, das prestações de contas periódicas da área da saúde (para consulta e apreciação dos cidadãos e instituições), observada a padronização contábil e a avaliação quadrimestral pelo Conselho de Saúde (art. 31 e art. 36)."
+    "gabarito": 0,
+    "comentario": "I (art. 31, caput), II (art. 31, parágrafo único) e III (art. 32) são literais! O item IV traz uma armadilha excelente sobre o art. 36, caput e § 5º, da LC nº 141/2012: 'O gestor do SUS EM CADA ENTE DA FEDERAÇÃO elaborará Relatório detalhado referente ao quadrimestre anterior' e o apresentará até o final de maio, setembro e fevereiro em audiência pública na Casa Legislativa DO RESPECTIVO ENTE DA FEDERAÇÃO — o que inclui TAMBÉM A UNIÃO (Ministro da Saúde perante comissão do Congresso Nacional!), e não apenas Estados, DF e Municípios!"
   },
   {
     "id": "MS-SUS-205",
     "edital": "ms403",
     "simulado": 4,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "LC nº 141/2012 — Vedação de Assistência Social, Infraestrutura e Fundos Distintos (Art. 4º, VII a IX)",
+    "assunto": "LC nº 141/2012 — Exame Integrado de Todas as Vedações do Art. 4º",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Segundo o art. 4º, incisos VII, VIII e IX, da Lei Complementar nº 141/2012, NÃO podem ser computadas como despesas com ações e serviços públicos de saúde (ASPS) para cumprimento do mínimo constitucional:",
+    "enunciado": "Nos termos estritos do art. 4º da Lei Complementar nº 141/2012, NÃO constituirão despesas com ações e serviços públicos de saúde, para fins de apuração dos percentuais mínimos, aquelas decorrentes de todas as hipóteses abaixo, EXCETO:",
     "alternativas": [
-      "gestão do sistema público de saúde e operação de unidades prestadoras de serviços públicos de saúde de acesso universal, igualitário e gratuito.",
-      "capacitação do pessoal de saúde do SUS, desenvolvimento científico e tecnológico e controle de qualidade promovidos por instituições públicas do SUS.",
-      "ações de assistência social, obras de infraestrutura que beneficiem a saúde e gastos de fundos distintos.",
-      "vigilância em saúde, incluindo a vigilância epidemiológica e a sanitária, e manejo ambiental vinculado diretamente ao controle de vetores de doenças.",
-      "produção, aquisição e distribuição de insumos específicos dos serviços públicos de saúde, como imunobiológicos, sangue, hemoderivados e medicamentos."
+      "assistência à saúde que não atenda ao princípio de acesso universal e ações de assistência social.",
+      "saneamento básico, inclusive quanto às ações financiadas e mantidas com recursos provenientes de taxas, tarifas ou preços públicos instituídos para essa finalidade, ressalvadas as hipóteses expressas do art. 3º.",
+      "capacitação do pessoal de saúde do Sistema Único de Saúde (SUS) e ações de apoio administrativo realizadas pelas instituições públicas do SUS e imprescindíveis à execução das ações e serviços públicos de saúde.",
+      "obras de infraestrutura, ainda que realizadas para beneficiar direta ou indiretamente a rede de saúde, e ações e serviços públicos de saúde custeados com recursos distintos dos especificados na base de cálculo da lei ou vinculados a fundos específicos distintos daqueles da saúde.",
+      "pagamento de aposentadorias e pensões, inclusive dos servidores da saúde, e pessoal ativo da área de saúde quando em atividade alheia à referida área."
     ],
     "gabarito": 2,
-    "comentario": "A alternativa correta reúne despesas expressamente VEDADAS pelo art. 4º da LC nº 141/2012 (incisos VII — ações de assistência social; VIII — obras de infraestrutura ainda que beneficiem direta ou indiretamente a rede de saúde; e IX — ações e serviços custeados com recursos distintos dos especificados na base ou vinculados a fundos específicos distintos da saúde). Todas as demais listam despesas expressamente COMPUTÁVEIS do art. 3º."
+    "comentario": "Revisão cirúrgica do art. 4º inteiro vs. art. 3º da LC nº 141/2012: capacitação do pessoal de saúde do SUS (art. 3º, III) e ações de apoio administrativo imprescindíveis realizadas pelas instituições públicas do SUS (art. 3º, XI) SÃO COMPUTÁVEIS como ASPS! Todas as outras quatro opções reproduzem literalmente os incisos I, II, IV, VII, VIII, IX e X do art. 4º (despesas expressamente vedadas)."
   },
   {
     "id": "MS-PORT-031",
@@ -6280,570 +6280,570 @@ window.BANCO_MS403 = [
     "edital": "ms403",
     "simulado": 5,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "LC nº 141/2012 e Lei nº 8.080/1990 — Conta Específica do Fundo de Saúde",
+    "assunto": "LC nº 141/2012 — Instituição Financeira Oficial Federal e Movimentação (Art. 13, §§ 2º e 4º)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia / AOCP)",
-    "enunciado": "Nos termos do art. 13, § 2º, da Lei Complementar nº 141/2012, em consonância com o art. 33 da Lei nº 8.080/1990, os recursos destinados a ações e serviços públicos de saúde repassados pela União aos demais entes da Federação serão movimentados:",
+    "enunciado": "Nos termos estritos do art. 13, §§ 2º e 4º, da Lei Complementar nº 141/2012, acerca da transferência e movimentação dos recursos da União previstos nessa lei para os demais entes da Federação:",
     "alternativas": [
-      "no orçamento fiscal da União mediante descentralização por convênio anual, liberando-se cada parcela após a prestação de contas trimestral ao TCU.",
-      "em conta de investimento privada indicada pela Secretaria de Fazenda local, sujeita à aprovação anual da Assembleia Legislativa ou da Câmara Municipal.",
-      "por meio de conta corrente específica mantida em instituição financeira oficial, vinculada ao respectivo Fundo de Saúde e fiscalizada pelo Conselho de Saúde.",
-      "diretamente na folha de pagamento centralizada da administração geral, vedada a transferência de saldos remanescentes para o exercício financeiro seguinte.",
-      "na conta única do Tesouro estadual ou municipal, permitindo-se o remanejamento provisório para outras áreas mediante decreto do chefe do Executivo."
+      "serão depositados em contas específicas mantidas em instituição financeira oficial federal ou estadual escolhida pelo gestor local, admitindo-se a consolidação provisória em conta única do Tesouro municipal desde que preservado o registro contábil individualizado por bloco.",
+      "serão transferidos para conta específica em instituição financeira oficial federal, devendo eventual saldo financeiro não empenhado até 31 de dezembro ser restituído automaticamente ao Fundo Nacional de Saúde no primeiro decêndio de janeiro.",
+      "serão movimentados em contas específicas em instituição financeira oficial federal, exclusivamente por cheque nominativo, ordem bancária, TED ou meio autorizado pelo Bacen que identifique destinação e credor.",
+      "serão movimentados em contas específicas vinculadas ao Fundo de Saúde em qualquer instituição bancária credenciada pelo Banco Central, exigindo-se ordem bancária ou transferência eletrônica apenas para pagamentos superiores ao limite legal de dispensa de licitação.",
+      "serão creditados em conta especial do Fundo de Saúde mantida em banco oficial, ficando a movimentação financeira condicionada à assinatura conjunta do gestor local do SUS e do presidente do respectivo Conselho de Saúde."
     ],
     "gabarito": 2,
-    "comentario": "A alternativa correta combina o art. 13, § 2º, da LC nº 141/2012 (movimentação dos recursos do Fundo de Saúde em conta específica mantida em instituição financeira oficial, conforme critério de transferência fundo a fundo) com o art. 33 da Lei nº 8.080/1990 (depósito em conta especial em cada esfera de atuação e movimentação sob fiscalização dos respectivos Conselhos de Saúde). As demais admitem mistura com conta única do Tesouro, remanejamento fora da saúde ou uso de instituição privada."
+    "comentario": "Nível cirúrgico de prova financeira: o art. 13, § 2º, exige instituição financeira oficial FEDERAL (não basta estadual nem privada credenciada, e não cabe mistura na conta única do Tesouro); o § 4º exige exclusivamente cheque nominativo, ordem bancária, TED ou modalidade autorizada pelo Bacen identificando destinação e credor (sem piso de dispensa de licitação!); saldos permanecem no Fundo de Saúde; e o Conselho de Saúde fiscaliza a movimentação (art. 33 da Lei 8.080), mas seu presidente não coassina ordens bancárias como ordenador de despesa."
   },
   {
     "id": "MS-SUS-072",
     "edital": "ms403",
     "simulado": 5,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Decreto nº 7.508/2011 — Planejamento da Saúde (Arts. 15 a 19)",
+    "assunto": "Decreto nº 7.508/2011 — Processo de Planejamento da Saúde (Arts. 15 a 19)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia / AOCP)",
-    "enunciado": "De acordo com os arts. 15 a 19 do Decreto nº 7.508/2011, o processo de planejamento da saúde será ascendente e integrado, do nível local até o federal, ouvidos os respectivos Conselhos de Saúde, sendo correto afirmar que esse planejamento é:",
+    "enunciado": "Sobre o Planejamento da Saúde disciplinado nos arts. 15 a 19 do Decreto nº 7.508/2011, julgue os itens a seguir:\n\nI. O processo de planejamento da saúde será ascendente e integrado, do nível local até o federal, ouvidos os respectivos Conselhos de Saúde, compatibilizando-se as necessidades das políticas de saúde com a disponibilidade de recursos financeiros.\nII. O planejamento da saúde é obrigatório para os entes públicos e será vinculante para as instituições privadas que participem de forma complementar do SUS, sendo meramente orientador para as demais operadoras privadas.\nIII. No planejamento devem ser considerados os serviços e as ações prestados pela iniciativa privada, de forma complementar ou não ao SUS, os quais deverão compor os Mapas da Saúde regional, estadual e nacional.\nIV. Compete à Comissão Intergestores Bipartite (CIB) pactuar as etapas do processo e os prazos do planejamento municipal em consonância com os planejamentos estadual e nacional.\n\nEstão corretos apenas os itens:",
     "alternativas": [
-      "obrigatório para os entes públicos e indutor de políticas para a iniciativa privada, devendo considerar os serviços e ações prestados pela iniciativa privada.",
-      "elaborado diretamente pela Comissão Intergestores Tripartite sem participação dos Conselhos de Saúde, com vigência coincidente ao orçamento fiscal anual.",
-      "descendente a partir das metas definidas pelo Ministério da Saúde, vinculando de modo compulsório tanto a rede pública quanto os hospitais privados lucrativos.",
-      "facultativo para os Municípios com menos de vinte mil habitantes e vinculante para as operadoras de planos privados de assistência à saúde.",
-      "obrigatório para a União e os Estados, porém meramente orientador para os Municípios, que elaboram sua programação independentemente do Mapa da Saúde."
+      "I, III e IV.",
+      "II, III e IV.",
+      "I e III.",
+      "I, II e IV.",
+      "I, II, III e IV."
     ],
     "gabarito": 0,
-    "comentario": "A alternativa correta reproduz a célebre pegadinha literal do art. 15, § 1º, e do art. 16 do Decreto nº 7.508/2011: o planejamento da saúde é obrigatório para os entes públicos e será INDUTOR de políticas para a iniciativa privada, considerando também os serviços e ações prestados por esta (integrados ao Mapa da Saúde). As demais invertem o caráter ascendente, transformam o planejamento em vinculante/compulsório para o setor privado ou excluem os Conselhos."
+    "comentario": "Os itens I, III e IV reproduzem literalmente os arts. 15 (caput), 16 e 18 (parágrafo único/19) do Decreto nº 7.508/2011 — inclusive o detalhe importantíssimo do art. 16 ('prestados pela iniciativa privada, de forma complementar OU NÃO ao SUS, os quais deverão compor os Mapas da Saúde'). O item II cai na pegadinha clássica do art. 15, § 1º: o planejamento da saúde é obrigatório para os entes públicos e será INDUTOR de políticas para a iniciativa privada (a lei não o divide em 'vinculante para conveniados e orientador para operadoras')."
   },
   {
     "id": "MS-SUS-073",
     "edital": "ms403",
     "simulado": 5,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "LC nº 141/2012 — Restos a Pagar e Aplicação Mínima (Art. 24)",
+    "assunto": "LC nº 141/2012 — Cômputo de Despesas e Restos a Pagar no Mínimo Anual (Art. 24)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia / AOCP)",
-    "enunciado": "Conforme o art. 24 da Lei Complementar nº 141/2012, para efeito de cálculo dos recursos mínimos aplicados anualmente em ações e serviços públicos de saúde, serão consideradas as despesas:",
+    "enunciado": "De acordo com o art. 24, caput e §§ 1º e 2º, da Lei Complementar nº 141/2012, para efeito de cálculo dos recursos mínimos aplicados anualmente em ações e serviços públicos de saúde e do tratamento aplicável aos Restos a Pagar, assinale a alternativa correta.",
     "alternativas": [
-      "executadas por meio de emendas parlamentares individuais destinadas a obras de saneamento básico urbano e drenagem pluvial em áreas metropolitanas.",
-      "previstas inicialmente na Lei Orçamentária Anual e abertas por créditos suplementares, independentemente de empenho ou liquidação efetiva.",
-      "realizadas por organizações sociais sem comprovação contábil perante o Fundo de Saúde, desde que homologadas pela Secretaria Estadual de Planejamento.",
-      "empenhadas e não liquidadas inscritas em restos a pagar não processados, ainda que inexistente disponibilidade de caixa ao término do exercício.",
-      "liquidadas e pagas no exercício e as inscritas em restos a pagar até o limite das disponibilidades de caixa consolidadas no Fundo de Saúde."
+      "Computam-se apenas as despesas empenhadas, liquidadas e efetivamente pagas dentro do exercício financeiro de competência, vedado o cômputo de Restos a Pagar não processados, ainda que haja disponibilidade financeira vinculada no Fundo de Saúde.",
+      "Computam-se todas as despesas empenhadas no exercício, processadas ou não processadas, até o limite da disponibilidade de caixa global do Tesouro do respectivo ente federativo, devendo os Restos a Pagar cancelados ser recompostos no prazo máximo de dois exercícios financeiros.",
+      "Computam-se as despesas liquidadas no exercício, pagas ou inscritas em Restos a Pagar processados, ficando vedada a inscrição de despesas não liquidadas para fins de apuração do mínimo constitucional, salvo nos casos de obras hospitalares plurianuais aprovadas pela CIB.",
+      "Computam-se as despesas liquidadas e pagas e os Restos a Pagar com lastro no Fundo de Saúde, podendo o valor dos Restos a Pagar posteriormente prescritos ser deduzido da base de cálculo caso o ente tenha superado o mínimo constitucional no exercício da inscrição.",
+      "Computam-se as liquidadas e pagas no exercício e as empenhadas não liquidadas em Restos a Pagar até o limite de caixa consolidado no Fundo de Saúde, reaplicando-se em ASPS até o fim do exercício seguinte as canceladas ou prescritas."
     ],
     "gabarito": 4,
-    "comentario": "A alternativa correta reproduz o art. 24, incisos I e II, da LC nº 141/2012: computam-se no mínimo anual as despesas liquidadas e pagas no exercício e as despesas empenhadas e não liquidadas, inscritas em restos a pagar até o limite das disponibilidades de caixa ao final do exercício, consolidadas no Fundo de Saúde. As demais incluem previsões sem execução, restos a pagar sem lastro financeiro ou despesas vedadas pelo art. 4º."
+    "comentario": "Veja como todas as alternativas usam jargão contábil público real (processados vs. não processados, disponibilidade global do Tesouro, 2 exercícios). O art. 24, incisos I e II e §§ 1º e 2º, da LC nº 141/2012 admite SIM despesas empenhadas e NÃO liquidadas (RAP não processados!), DESDE QUE até o limite das disponibilidades de caixa ao final do exercício CONSOLIDADAS NO FUNDO DE SAÚDE (não do Tesouro geral!), e exige que valores cancelados ou prescritos sejam aplicados em ASPS até o término do exercício seguinte ao do cancelamento/prescrição, mediante dotação específica e sem prejuízo do mínimo ordinário."
   },
   {
     "id": "MS-SUS-074",
     "edital": "ms403",
     "simulado": 5,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.080/1990 — Direito a Acompanhante para Mulheres (Art. 19-J, Lei nº 14.737/2023)",
+    "assunto": "Lei nº 8.080/1990 — Direito da Mulher a Acompanhante (Art. 19-J — Lei nº 14.737/2023)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia / AOCP)",
-    "enunciado": "De acordo com a redação vigente do art. 19-J da Lei nº 8.080/1990 (alterada pela Lei nº 14.737/2023), em consultas, exames e procedimentos realizados em unidades de saúde públicas ou privadas:",
+    "enunciado": "Considerando a integralidade das regras do art. 19-J da Lei nº 8.080/1990, na redação conferida pela Lei nº 14.737/2023, assinale a afirmativa INCORRETA.",
     "alternativas": [
-      "a indicação do acompanhante deve recair obrigatoriamente sobre familiar de até segundo grau, vedada a escolha de pessoa sem vínculo de parentesco.",
-      "o ingresso do acompanhante em consultas ambulatoriais e exames laboratoriais depende de autorização escrita prévia do diretor clínico da unidade.",
-      "a mulher tem direito de fazer-se acompanhar por pessoa maior de idade durante todo o período do atendimento, independentemente de notificação prévia.",
-      "o direito à presença de acompanhante permanece restrito ao trabalho de parto, ao parto e ao pós-parto imediato nos hospitais da rede pública.",
-      "nos procedimentos com sedação ou rebaixamento do nível de consciência, é vedada a presença de acompanhante indicado pela unidade quando a paciente não o designar."
+      "No caso de atendimento realizado em centro cirúrgico ou unidade de terapia intensiva com restrições relacionadas à segurança ou à saúde dos pacientes, será assegurado acompanhante de livre escolha da paciente, desde que firme termo de responsabilidade sanitária na admissão.",
+      "No caso de atendimento que envolva qualquer tipo de sedação ou rebaixamento do nível de consciência, caso a paciente não indique acompanhante, a unidade de saúde responsável indicará pessoa para acompanhá-la, preferencialmente profissional de saúde do sexo feminino, sem custo adicional.",
+      "O acompanhante de que trata o art. 19-J será de livre indicação da paciente ou, nos casos em que ela esteja impossibilitada de manifestar sua vontade, de seu representante legal, e estará obrigado a preservar o sigilo das informações de saúde de que tiver conhecimento.",
+      "Em consultas, exames e procedimentos realizados em unidades de saúde públicas ou privadas, toda mulher tem o direito de fazer-se acompanhar por pessoa maior de idade durante todo o período do atendimento, independentemente de notificação prévia.",
+      "A paciente poderá recusar o acompanhante indicado pela unidade nos casos de sedação mediante documento assinado com antecedência mínima de vinte e quatro horas, ficando essa renúncia arquivada em seu prontuário."
     ],
-    "gabarito": 2,
-    "comentario": "A alternativa correta reproduz o art. 19-J, caput e § 1º, da Lei nº 8.080/1990 (Lei nº 14.737/2023): toda mulher tem direito de fazer-se acompanhar por pessoa maior de idade durante todo o período do atendimento em consultas, exames e procedimentos em unidades públicas ou privadas, de sua livre indicação e independentemente de notificação prévia. As demais trazem a redação antiga revogada ou criam restrições inexistentes (em casos de sedação sem indicação, a própria unidade indicará acompanhante, preferencialmente profissional de saúde do sexo feminino)."
+    "gabarito": 0,
+    "comentario": "Armadilha cirúrgica sobre o § 2º-A / § 4º do art. 19-J da Lei nº 8.080/1990 (incluído pela Lei nº 14.737/2023): no caso de atendimento realizado em CENTRO CIRÚRGICO ou UNIDADE DE TERAPIA INTENSIVA com restrições relacionadas à segurança ou à saúde dos pacientes, devidamente justificadas pelo corpo clínico, SOMENTE SERÁ ADMITIDO ACOMPANHANTE QUE SEJA PROFISSIONAL DE SAÚDE! (Não basta qualquer acompanhante leigo assinar termo de responsabilidade!). Todas as demais alternativas reproduzem fielmente o caput e os §§ 1º, 2º e 3º do art. 19-J."
   },
   {
     "id": "MS-SUS-075",
     "edital": "ms403",
     "simulado": 5,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "CF/88 Art. 200 — Competências do SUS",
+    "assunto": "CF/88 Art. 200 vs. Lei nº 8.080/1990 Art. 6º — Atribuições Constitucionais do SUS",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia / AOCP)",
-    "enunciado": "Nos termos do art. 200 da Constituição Federal de 1988, compete ao Sistema Único de Saúde (SUS), além de outras atribuições previstas em lei:",
+    "enunciado": "À luz literal do art. 200 da Constituição Federal de 1988 (com a redação dada pela EC nº 85/2015), compete ao Sistema Único de Saúde, além de outras atribuições, nos termos da lei:\n\nI. Controlar e fiscalizar procedimentos, produtos e substâncias de interesse para a saúde e participar da produção de medicamentos, equipamentos, imunobiológicos, hemoderivados e outros insumos.\nII. Ordenar a formação de recursos humanos na área de saúde e participar da formulação da política e da execução das ações de saneamento básico.\nIII. Incrementar, em sua área de atuação, o desenvolvimento científico e tecnológico e a inovação.\nIV. Executar privativamente as ações de fiscalização do meio ambiente geral e do trabalho, aplicando as sanções trabalhistas decorrentes do descumprimento de normas de biossegurança.\n\nEstão corretas:",
     "alternativas": [
-      "conceder benefícios previdenciários de aposentadoria por incapacidade permanente aos trabalhadores rurais e urbanos.",
-      "regulamentar e autorizar a comercialização onerosa de órgãos, tecidos e hemoderivados humanos para fins de transplante.",
-      "administrar diretamente os hospitais privados com fins lucrativos e fixar mensalidades dos planos de saúde suplementar.",
-      "fiscalizar e inspecionar alimentos, água e bebidas destinados à exportação agropecuária, excluído o mercado interno.",
-      "ordenar a formação de recursos humanos na área de saúde e colaborar na proteção do meio ambiente, nele compreendido o do trabalho."
+      "I, III e IV, apenas.",
+      "I e II, apenas.",
+      "I, II e III, apenas.",
+      "II e III, apenas.",
+      "I, II, III e IV."
     ],
-    "gabarito": 4,
-    "comentario": "A alternativa correta reproduz os incisos III e VIII do art. 200 da CF/88 (ordenar a formação de recursos humanos na área de saúde e colaborar na proteção do meio ambiente, nele compreendido o do trabalho). As demais invadem a saúde suplementar/iniciativa privada, a Previdência Social (art. 201), distorcem o inciso VI (consumo humano) ou violam a vedação absoluta de comercialização do art. 199, § 4º."
+    "gabarito": 2,
+    "comentario": "I, II e III reproduzem literalmente os incisos I, III, IV e V do art. 200 da CF/88 (com destaque para 'e a inovação' no inciso V, acrescentado pela EC nº 85/2015!). O item IV tem dupla falha sutil frente aos incisos II e VIII do art. 200: o SUS executa ações de vigilância sanitária/epidemiológica e de saúde do trabalhador (II) e COLABORA na proteção do meio ambiente, nele compreendido o do trabalho (VIII) — não 'executa privativamente' a fiscalização ambiental geral nem aplica sanções trabalhistas (competência da Inspeção do Trabalho/União, art. 21, XXIV, CF)."
   },
   {
     "id": "MS-SUS-206",
     "edital": "ms403",
     "simulado": 5,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.080/1990 — Integração Saúde, Meio Ambiente e Saneamento e Conjugação de Recursos (Art. 7º, X e XI)",
+    "assunto": "Lei nº 8.080/1990 — Princípios do Art. 7º: Meio Ambiente, Conjugação de Recursos e Duplicidade",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "De acordo com o art. 7º, incisos X e XI, da Lei nº 8.080/1990, constituem princípios expressos do Sistema Único de Saúde:",
+    "enunciado": "Sobre os princípios organizativos e operacionais previstos nos incisos X, XI, XII e XIII do art. 7º da Lei nº 8.080/1990, informe se é verdadeiro (V) ou falso (F):\n\n( ) Integração em nível executivo das ações de saúde, meio ambiente e saneamento básico.\n( ) Conjugação dos recursos financeiros, tecnológicos, materiais e humanos da União, dos Estados, do Distrito Federal e dos Municípios na prestação de serviços de assistência à saúde da população.\n( ) Capacidade de resolução dos serviços concentrada nos níveis secundário e terciário de assistência, reservando-se ao nível primário a coordenação cadastral e o encaminhamento.\n( ) Organização dos serviços públicos de modo a evitar duplicidade de meios para fins idênticos.\n\nA sequência correta é:",
     "alternativas": [
-      "a integração em nível executivo das ações de saúde, meio ambiente e saneamento básico, e a conjugação dos recursos financeiros, tecnológicos, materiais e humanos dos entes federativos.",
-      "a substituição da participação da comunidade por auditorias privadas, e a limitação da integralidade aos procedimentos de baixa complexidade.",
-      "a vinculação obrigatória da rede básica aos planos privados de saúde, e a centralização dos recursos humanos em autarquia federal única.",
-      "a separação rígida entre políticas ambientais e políticas de saúde, e o custeio isolado de cada município sem cooperação técnica ou financeira dos Estados e da União.",
-      "a cobrança escalonada de tarifas de saneamento nas unidades básicas, e a proibição de consórcios públicos intermunicipais na atenção especializada."
+      "F - V - F - V.",
+      "V - V - V - F.",
+      "V - F - V - V.",
+      "V - F - F - V.",
+      "V - V - F - V."
     ],
-    "gabarito": 0,
-    "comentario": "A alternativa correta reproduz os incisos X (integração em nível executivo das ações de saúde, meio ambiente e saneamento básico) e XI (conjugação dos recursos financeiros, tecnológicos, materiais e humanos da União, Estados, DF e Municípios na prestação de serviços de assistência à saúde da população) do art. 7º da Lei nº 8.080/1990."
+    "gabarito": 4,
+    "comentario": "A sequência correta é V - V - F - V. O 3º item adultera o inciso XII do art. 7º da Lei nº 8.080/1990, cuja literalidade exige 'capacidade de resolução dos serviços EM TODOS OS NÍVEIS DE ASSISTÊNCIA' (e jamais concentrada apenas nos níveis secundário e terciário!). Os itens 1º (X), 2º (XI) e 4º (XIII) são literais."
   },
   {
     "id": "MS-SUS-207",
     "edital": "ms403",
     "simulado": 5,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.080/1990 — Subsistema de Saúde Indígena: DSEI, Cultura Local e Participação (Arts. 19-F a 19-H)",
+    "assunto": "Lei nº 8.080/1990 — Subsistema de Atenção à Saúde Indígena: Estrutura Completa (Arts. 19-A a 19-H)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Nos termos dos arts. 19-F, 19-G e 19-H da Lei nº 8.080/1990, sobre o modelo de organização e funcionamento do Subsistema de Atenção à Saúde Indígena (SasiSUS), é correto afirmar que:",
+    "enunciado": "Analise as afirmativas abaixo sobre o Subsistema de Atenção à Saúde Indígena instituído nos arts. 19-A a 19-H da Lei nº 8.080/1990:\n\nI. As ações e serviços de saúde voltados para o atendimento das populações indígenas, em todo o território nacional, coletiva ou individualmente, obedecerão ao disposto na Lei nº 8.080/1990.\nII. O Subsistema de Atenção à Saúde Indígena é componente do SUS, criado e definido na lei, e com o qual funcionará em perfeita integração, cabendo à União, com seus recursos próprios, financiar o subsistema.\nIII. O SUS promoverá a articulação do subsistema com os órgãos responsáveis pela Política Indígena do País, podendo os Estados, Municípios e outras instituições governamentais e não-governamentais atuar complementarmente no custeio e execução das ações.\nIV. O Subsistema de Atenção à Saúde Indígena terá como base os Distritos Sanitários Especiais Indígenas, delimitados estritamente pelas divisas político-administrativas de cada Município para coincidir com os Fundos Municipais de Saúde.\n\nEstão corretas:",
     "alternativas": [
-      "restringirá a representação das populações indígenas ao Conselho Nacional de Saúde, não lhes assegurando assento nos Conselhos Estaduais e Municipais de Saúde.",
-      "funcionará de modo completamente isolado da rede de referência do SUS, ficando os hospitais estaduais e municipais desobrigados de receber pacientes indígenas referenciados.",
-      "substituirá a atuação da União pelo financiamento exclusivo dos Municípios onde estejam situadas aldeias, dispensada a organização em Distritos Sanitários Especiais Indígenas.",
-      "adotará protocolos clínicos estritamente padronizados aos dos grandes centros urbanos, vedada a adaptação às práticas tradicionais e às especificidades culturais indígenas.",
-      "considerará realidade local e especificidades culturais, terá base nos DSEI e assegurará participação nos Conselhos."
+      "I, II e III, apenas.",
+      "I e II, apenas.",
+      "II, III e IV, apenas.",
+      "I, II, III e IV.",
+      "I, III e IV, apenas."
     ],
-    "gabarito": 4,
-    "comentario": "A alternativa correta combina os arts. 19-F (dever-se-á obrigatoriamente levar em consideração a realidade local e as especificidades da cultura dos povos indígenas), 19-G (base nos Distritos Sanitários Especiais Indígenas — DSEI, articulado com o SUS para referência e contrarreferência) e 19-H (direito de participação das populações indígenas nos organismos colegiados de formulação, acompanhamento e avaliação das políticas de saúde, como CNS, CES e CMS)."
+    "gabarito": 0,
+    "comentario": "Olhe a pegadinha finíssima no item IV! I (art. 19-A), II (arts. 19-B e 19-C) e III (arts. 19-D e 19-E) são literais. Já os Distritos Sanitários Especiais Indígenas (DSEI, art. 19-G) obedecem a critérios etnoculturais, demográficos e geográficos indígenas (frequentemente abrangendo terras em múltiplos Municípios e até Estados distintos!), JAMAIS ficando restritos às divisas político-administrativas de um único Município!"
   },
   {
     "id": "MS-SUS-208",
     "edital": "ms403",
     "simulado": 5,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.080/1990 — Conteúdo do Protocolo Clínico e Diretriz Terapêutica (Art. 19-O)",
+    "assunto": "Lei nº 8.080/1990 — Protocolo Clínico e Diretriz Terapêutica: Fases Evolutivas e Segunda Escolha (Arts. 19-N e 19-O)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Segundo o art. 19-O da Lei nº 8.080/1990, os protocolos clínicos e as diretrizes terapêuticas (PCDT) deverão estabelecer os medicamentos ou produtos necessários nas diferentes fases evolutivas da doença ou do agravo à saúde de que tratam, bem como:",
+    "enunciado": "Nos termos literais dos arts. 19-N (inciso II) e 19-O (caput e parágrafo único) da Lei nº 8.080/1990, sobre o conteúdo obrigatório e os critérios de avaliação dos medicamentos constantes nos Protocolos Clínicos e Diretrizes Terapêuticas (PCDT), assinale a alternativa correta.",
     "alternativas": [
-      "a lista de medicamentos experimentais sem registro na Anvisa autorizados para prescrição imediata em hospitais universitários sem consulta pública.",
-      "os preços máximos de comercialização nas drogarias privadas de todo o País e a margem de lucro permitida aos distribuidores atacadistas de fármacos.",
-      "os indicados para perda de eficácia, intolerância ou reação adversa relevante da tecnologia de primeira escolha.",
-      "as regras de importação direta de insumos hospitalares sem licitação pelos conselhos municipais de saúde em situações de rotina ambulatorial.",
-      "os critérios salariais de remuneração adicional dos médicos prescriptores e o percentual de coparticipação financeira exigido do paciente ambulatorial."
+      "Os PCDT têm vigência decenal improrrogável e estabelecem critérios diagnósticos e posologias recomendadas, ficando os mecanismos de controle clínico e verificação de resultados terapêuticos a cargo dos conselhos profissionais.",
+      "Os PCDT fixarão os itens para as fases evolutivas do agravo e para perda de eficácia, intolerância ou reação adversa relevante à primeira escolha, avaliados por eficácia, segurança, efetividade e custo-efetividade.",
+      "Em caso de reação adversa relevante ao medicamento de primeira escolha previsto no PCDT, a Lei nº 8.080/1990 autoriza a substituição direta por fármaco experimental ainda sem registro na Anvisa mediante relatório médico fundamentado.",
+      "Os PCDT estabelecerão apenas o medicamento ou procedimento padrão de primeira escolha para o estágio inicial do agravo, cabendo a prescrição de segunda linha em caso de intolerância ou reação adversa à decisão individual de cada comissão de farmácia hospitalar.",
+      "Os medicamentos incluídos nos PCDT para casos de perda de eficácia da primeira escolha são dispensados da avaliação de custo-efetividade, exigindo-se apenas comprovação clínica de segurança e eficácia em ensaios de fase III."
     ],
-    "gabarito": 2,
-    "comentario": "A alternativa correta reproduz literalmente o art. 19-O, caput, da Lei nº 8.080/1990: os PCDT devem estabelecer os medicamentos ou produtos necessários nas diferentes fases evolutivas da doença ou agravo, bem como aqueles indicados em casos de perda de eficácia e de surgimento de intolerância ou reação adversa relevante provocadas pela primeira escolha (devendo os medicamentos ser avaliados quanto a eficácia, segurança, efetividade e custo-efetividade, parágrafo único)."
+    "gabarito": 1,
+    "comentario": "Domínio total dos arts. 19-N, II, 19-O e 19-T da Lei nº 8.080/1990 (c/c art. 26 do Decreto nº 7.508/2011): (1) o PCDT DEVE prever tanto as diferentes fases evolutivas quanto as opções para perda de eficácia e surgimento de intolerância ou reação adversa relevante à primeira escolha (art. 19-O, caput); (2) EM QUALQUER CASO, os medicamentos serão avaliados quanto a eficácia, segurança, efetividade E CUSTO-EFETIVIDADE (parágrafo único); (3) o próprio PCDT estabelece mecanismos de controle clínico e acompanhamento/verificação de resultados (art. 19-N, II, com atualização bienal pelo MS); e (4) o art. 19-T veda fármaco experimental/sem registro."
   },
   {
     "id": "MS-SUS-209",
     "edital": "ms403",
     "simulado": 5,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.080/1990 — Critérios de Remuneração e Equilíbrio Econômico-Financeiro Privado (Art. 26, §§ 1º e 2º)",
+    "assunto": "Lei nº 8.080/1990 — Fixação da Remuneração e Equilíbrio Contratual Privado (Art. 26)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Nos termos do art. 26, §§ 1º e 2º, da Lei nº 8.080/1990, relativamente aos serviços privados contratados ou conveniados pelo SUS, a legislação estabelece que:",
+    "enunciado": "A respeito dos critérios, valores e condições aplicáveis aos serviços privados contratados ou conveniados no SUS, disciplinados no art. 26 e seus §§ 1º, 2º e 4º da Lei nº 8.080/1990, analise as afirmativas:\n\nI. Os critérios e valores para a remuneração de serviços e os parâmetros de cobertura assistencial serão estabelecidos pela direção nacional do SUS, aprovados no Conselho Nacional de Saúde.\nII. Na fixação dos critérios, valores, formas de reajuste e de pagamento da remuneração, a direção nacional do SUS deverá fundamentar seu ato em demonstrativo econômico-financeiro que garanta a efetiva qualidade de execução dos serviços contratados.\nIII. Os serviços contratados submeter-se-ão às normas técnicas e administrativas e aos princípios e diretrizes do SUS, mantido o equilíbrio econômico e financeiro do contrato.\nIV. Aos proprietários, administradores e dirigentes de entidades ou serviços contratados é permitido exercer função de confiança de assessoria técnica no SUS, vedado apenas o exercício de cargo de ordenador de despesas.\n\nEstão corretas:",
     "alternativas": [
-      "garantirão equilíbrio econômico-financeiro e qualidade, submetendo-se os serviços às normas e princípios do SUS.",
-      "os contratos com entidades filantrópicas prescindem de equilíbrio econômico-financeiro e dispensam a observância do regime jurídico de direito público.",
-      "os prestadores privados conveniados podem cobrar complementação direta do usuário do SUS sempre que considerarem insuficiente o valor fixado na tabela nacional.",
-      "as entidades privadas contratadas possuem autonomia normativa plena, não se submetendo às diretrizes administrativas nem às normas técnicas expedidas pelo SUS.",
-      "os critérios de remuneração dos serviços privados são estabelecidos por portaria individual de cada município, dispensada a aprovação do Conselho Nacional de Saúde."
+      "II, III e IV, apenas.",
+      "I, II, III e IV.",
+      "I, II e IV, apenas.",
+      "I e III, apenas.",
+      "I, II e III, apenas."
     ],
-    "gabarito": 0,
-    "comentario": "A alternativa correta reproduz os §§ 1º e 2º do art. 26 da Lei nº 8.080/1990: na fixação dos critérios, valores, formas de reajuste e de pagamento da remuneração aludida no caput, a direção nacional do SUS deverá fundamentar seu ato em demonstrativo econômico-financeiro que garanta a efetiva qualidade de execução dos serviços contratados (§ 1º), e os serviços contratados submeter-se-ão às normas técnicas e administrativas e aos princípios e diretrizes do SUS, mantido o equilíbrio econômico e financeiro do contrato (§ 2º)."
+    "gabarito": 4,
+    "comentario": "I (caput), II (§ 1º) e III (§ 2º) reproduzem literalmente o art. 26 da Lei nº 8.080/1990 (note que o § 3º original foi vetado). O item IV cai na armadilha do § 4º do art. 26: 'Aos proprietários, administradores e dirigentes de entidades ou serviços contratados é vedado exercer CARGO DE CHEFIA OU FUNÇÃO DE CONFIANÇA no Sistema Único de Saúde' (a proibição abrange TODA função de confiança ou cargo de chefia no SUS, não apenas ordenador de despesas!)."
   },
   {
     "id": "MS-SUS-210",
     "edital": "ms403",
     "simulado": 5,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.080/1990 — Competência Municipal sobre Contratos Privados e Normatização Complementar (Art. 18, X a XII)",
+    "assunto": "Lei nº 8.080/1990 — Quadro Comparativo das Competências Municipais (Art. 18)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Conforme o art. 18, incisos X, XI e XII, da Lei nº 8.080/1990, compete à direção MUNICIPAL do Sistema Único de Saúde (SUS):",
+    "enunciado": "Com base na redação vigente do art. 18 da Lei nº 8.080/1990, informe se é verdadeiro (V) ou falso (F) o que se afirma sobre as competências da direção MUNICIPAL do Sistema Único de Saúde:\n\n( ) Participar do planejamento, programação e organização da rede regionalizada e hierarquizada do SUS, em articulação com sua direção estadual.\n( ) Participar da execução, controle e avaliação das ações referentes às condições e aos ambientes de trabalho, bem como executar serviços de vigilância epidemiológica, vigilância sanitária, alimentação e nutrição, saneamento básico e saúde do trabalhador.\n( ) Celebrar contratos e convênios com entidades prestadoras de serviços privados de saúde, bem como controlar e fiscalizar os procedimentos dos serviços privados de saúde e normatizar complementarmente as ações e serviços públicos de saúde no seu âmbito de atuação.\n( ) Formar consórcios administrativos intermunicipais e autorizar, em caráter excepcional, a comercialização controlada de plasma excedente por hemocentros municipais para custeio da rede laboratorial local.\n\nA sequência correta é:",
     "alternativas": [
-      "formular a política nacional de medicamentos, equipamentos, imunobiológicos e outros insumos de interesse para a saúde, com validade obrigatória em todos os Estados.",
-      "celebrar contratos e convênios privados, controlar seus procedimentos e normatizar complementarmente no Município.",
-      "gerir os sistemas públicos de alta complexidade de referência estadual e regional e coordenar a rede estadual de laboratórios de saúde pública e hemocentros.",
-      "definir e coordenar em caráter nacional o Sistema Nacional de Vigilância Sanitária e estabelecer normas gerais de controle sanitário de portos, aeroportos e fronteiras.",
-      "estabelecer os parâmetros nacionais de remuneração dos serviços privados contratados em todo o País, submetendo-os diretamente ao Conselho Nacional de Saúde."
+      "F - V - V - F.",
+      "V - F - V - F.",
+      "V - V - V - F.",
+      "V - V - F - F.",
+      "V - V - V - V."
     ],
-    "gabarito": 1,
-    "comentario": "A alternativa correta reproduz literalmente os incisos X, XI e XII do art. 18 da Lei nº 8.080/1990 (atribuições da direção municipal do SUS: celebrar contratos e convênios com entidades privadas, controlar e fiscalizar seus procedimentos, e normatizar complementarmente as ações e serviços de saúde no seu âmbito de atuação). As demais listam competências da direção nacional (art. 16) ou estadual (art. 17)."
+    "gabarito": 2,
+    "comentario": "A sequência correta é V - V - V - F. Os três primeiros itens cobrem fielmente os incisos II, III, IV, X, XI e XII do art. 18 da Lei nº 8.080/1990. O 4º item começa verdadeiro ('formar consórcios administrativos intermunicipais', art. 18, VII), mas termina violando a proibição constitucional absoluta de qualquer tipo de comercialização de sangue e seus derivados (art. 199, § 4º, da CF/88)!"
   },
   {
     "id": "MS-SUS-211",
     "edital": "ms403",
     "simulado": 5,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.142/1990 — Estudo de Caso: Recusa de Homologação e Natureza Deliberativa (Art. 1º, § 2º)",
+    "assunto": "Lei nº 8.142/1990 e LC nº 141/2012 — Controle Econômico-Financeiro e Homologação no Conselho de Saúde",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Durante uma sessão ordinária, o Conselho Municipal de Saúde deliberou sobre diretrizes de controle econômico-financeiro da política local de saúde. Com base estritamente na Lei nº 8.142/1990 (art. 1º, § 2º), a atuação desse colegiado caracteriza-se por ter:",
+    "enunciado": "Durante a análise quadrimestral da execução orçamentária do Fundo Municipal de Saúde, o Conselho Municipal de Saúde aprovou deliberação apontando necessidade de medidas corretivas e emitindo diretrizes de controle econômico-financeiro. Considerando conjuntamente o art. 1º, § 2º, da Lei nº 8.142/1990 e o art. 41 da Lei Complementar nº 141/2012, assinale a alternativa correta.",
     "alternativas": [
-      "caráter permanente e executivo, assumindo diretamente a ordenação de despesas e a assinatura de contratos administrativos da secretaria municipal.",
-      "caráter deliberativo restrito às políticas assistenciais, cabendo o controle financeiro à Comissão Intergestores Regional vinculada ao Estado.",
-      "caráter permanente e deliberativo, inclusive nos aspectos econômicos e financeiros, com decisões homologadas pelo chefe do poder constituído.",
-      "caráter temporário e consultivo, atuando na avaliação epidemiológica sem ingerência sobre os aspectos econômicos e financeiros do fundo de saúde.",
-      "caráter eventual e normativo, cujas decisões produzem efeitos independentemente de homologação pelo chefe do Poder Executivo de cada esfera."
+      "O Conselho atua em caráter permanente e deliberativo inclusive nos aspectos econômicos e financeiros, cabendo-lhe encaminhar indicações de medidas corretivas e tendo suas decisões homologadas pelo chefe do poder constituído.",
+      "A deliberação sobre aspectos econômicos e financeiros exige quórum unânime dos representantes do governo e dos prestadores de serviço no Conselho de Saúde, ficando a homologação a cargo da Câmara Municipal.",
+      "O Conselho de Saúde encaminhará as indicações de medidas corretivas diretamente à Comissão Intergestores Bipartite (CIB), a quem compete suspender temporariamente os repasses fundo a fundo até o saneamento da falha.",
+      "As indicações de medidas corretivas aprovadas quadrimestralmente pelo Conselho de Saúde vinculam automaticamente a execução contábil do Fundo de Saúde, dispensando homologação pelo Chefe do Poder Executivo local.",
+      "O Conselho detém caráter deliberativo apenas sobre diretrizes assistenciais do Plano de Saúde, atuando em caráter estritamente opinativo nos aspectos econômicos e financeiros, cujos atos são homologados pelo Secretário de Saúde."
     ],
-    "gabarito": 2,
-    "comentario": "A alternativa correta aplica o art. 1º, § 2º, da Lei nº 8.142/1990: o Conselho de Saúde tem caráter permanente e deliberativo, atua na formulação de estratégias e no controle da execução da política de saúde na instância correspondente, INCLUSIVE nos aspectos econômicos e financeiros, e suas decisões serão homologadas pelo chefe do poder legalmente constituído em cada esfera do governo."
+    "gabarito": 0,
+    "comentario": "Integração cirúrgica do art. 1º, § 2º, da Lei nº 8.142/1990 com o art. 41 da LC nº 141/2012: o Conselho de Saúde tem caráter permanente e deliberativo INCLUSIVE nos aspectos econômicos e financeiros, suas decisões são homologadas pelo CHEFE DO PODER LEGALMENTE CONSTITUÍDO em cada esfera (Prefeito/Governador/Presidente, e não pelo Secretário de Saúde nem pela Câmara), e cabe-lhe avaliar a cada quadrimestre o relatório consolidado, encaminhando ao Chefe do Poder Executivo as indicações para adoção das medidas corretivas."
   },
   {
     "id": "MS-SUS-212",
     "edital": "ms403",
     "simulado": 5,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.142/1990 — Paridade dos Usuários nas Conferências e Conselhos (Art. 1º, § 4º)",
+    "assunto": "Lei nº 8.142/1990 e Decreto nº 7.508/2011 — Paridade no Controle Social vs. Pactuação Intergestores",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "De acordo com a redação literal do art. 1º, § 4º, da Lei nº 8.142/1990, a regra de paridade na representação dos usuários no âmbito da participação da comunidade na gestão do SUS aplica-se:",
+    "enunciado": "Acerca da composição e do funcionamento dos órgãos colegiados de controle social (Lei nº 8.142/1990) em contraposição às Comissões Intergestores (Lei nº 8.080/1990 e Decreto nº 7.508/2011), analise as afirmativas:\n\nI. A representação dos usuários nos Conselhos de Saúde e nas Conferências de Saúde será paritária em relação ao conjunto dos demais segmentos.\nII. O Conselho Nacional de Secretários de Saúde (CONASS) e o Conselho Nacional de Secretários Municipais de Saúde (CONASEMS) têm representação assegurada tanto no Conselho Nacional de Saúde quanto na Comissão Intergestores Tripartite.\nIII. As Comissões Intergestores (CIT, CIB e CIR) são instâncias de pactuação consensual entre os entes federativos para definição das regras da gestão compartilhada do SUS, não integrando os usuários a sua composição deliberativa.\nIV. Tanto as Conferências de Saúde quanto as Comissões Intergestores Bipartites têm suas normas de funcionamento definidas em regimento próprio aprovado pelo respectivo Conselho Estadual de Saúde.\n\nEstão corretas:",
     "alternativas": [
-      "aos Conselhos de Saúde, assegurando aos usuários um terço das vagas frente aos profissionais e prestadores de serviço.",
-      "aos Conselhos de Saúde e às Conferências de Saúde, sendo paritária em relação ao conjunto dos demais segmentos.",
-      "aos Conselhos de Saúde de âmbito municipal e estadual, não se aplicando às Conferências de Saúde nem ao CNS.",
-      "às Comissões Intergestores Tripartite e Bipartite, em paridade entre usuários e secretários municipais de saúde.",
-      "às Conferências de Saúde extraordinárias, ficando a composição dos Conselhos submetida à livre escolha do Executivo."
+      "II, III e IV, apenas.",
+      "I, II e III, apenas.",
+      "I, II, III e IV.",
+      "I e III, apenas.",
+      "I, II e IV, apenas."
     ],
     "gabarito": 1,
-    "comentario": "A alternativa correta reproduz a pegadinha literal do art. 1º, § 4º, da Lei nº 8.142/1990: a representação dos usuários nos CONSELHOS de Saúde E CONFERÊNCIAS será paritária em relação ao conjunto dos demais segmentos (ou seja, vale tanto nos Conselhos quanto nas Conferências — e NÃO nas Comissões Intergestores!)."
+    "comentario": "I (art. 1º, § 4º, Lei 8.142), II (art. 1º, § 3º, Lei 8.142 c/c art. 30, parágrafo único, Dec. 7.508) e III (art. 2º, VII, Dec. 7.508 e art. 14-A, Lei 8.080) são perfeitas! O item IV mistura alhos com bugalhos: o art. 1º, § 5º, da Lei nº 8.142/1990 dispõe que as CONFERÊNCIAS DE SAÚDE E OS CONSELHOS DE SAÚDE têm regimento próprio aprovado pelo respectivo Conselho — as Comissões Intergestores (CIB/CIT/CIR) são foros exclusivos de gestores, jamais tendo seu regimento aprovado pelo Conselho de Saúde!"
   },
   {
     "id": "MS-SUS-213",
     "edital": "ms403",
     "simulado": 5,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.142/1990 — Alocação do FNS: Investimentos de Iniciativa do Legislativo (Art. 2º, II)",
+    "assunto": "Lei nº 8.142/1990 — Alocação de Recursos do FNS e Investimentos Legislativos (Art. 2º)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Segundo o art. 2º da Lei nº 8.142/1990, os recursos do Fundo Nacional de Saúde (FNS) serão alocados em quatro grandes destinações, entre as quais se incluem os investimentos previstos em lei orçamentária:",
+    "enunciado": "Sobre as quatro modalidades de alocação dos recursos do Fundo Nacional de Saúde (FNS) previstas nos incisos I a IV e no parágrafo único do art. 2º da Lei nº 8.142/1990, informe se é verdadeiro (V) ou falso (F):\n\n( ) Os recursos do FNS serão alocados como despesas de custeio e de capital do Ministério da Saúde, seus órgãos e entidades, da administração direta e indireta.\n( ) Os recursos do FNS serão alocados como investimentos previstos em lei orçamentária, de iniciativa do Poder Legislativo e aprovados pelo Congresso Nacional.\n( ) Os recursos do FNS serão alocados como investimentos previstos no Plano Quinquenal do Ministério da Saúde.\n( ) Os recursos alocados para cobertura das ações e serviços de saúde a serem implementados pelos Municípios, Estados e Distrito Federal não podem financiar investimentos físicos na rede de serviços, limitando-se às despesas correntes de custeio assistencial.\n\nA sequência correta é:",
     "alternativas": [
-      "de iniciativa das operadoras privadas e aprovados pelo Ministério da Fazenda.",
-      "de iniciativa das Assembleias Legislativas estaduais sem passagem pelo Congresso.",
-      "de iniciativa dos Conselhos Estaduais de Saúde e ratificados pela CIT.",
-      "de iniciativa do Poder Judiciário e homologados pelo Tribunal de Contas da União.",
-      "de iniciativa do Poder Legislativo e aprovados pelo Congresso Nacional."
+      "F - V - V - F.",
+      "V - F - V - F.",
+      "V - V - F - F.",
+      "V - V - V - F.",
+      "V - V - V - V."
     ],
-    "gabarito": 4,
-    "comentario": "A alternativa correta reproduz literalmente o inciso II do art. 2º da Lei nº 8.142/1990: investimentos previstos em lei orçamentária, de iniciativa do Poder Legislativo e aprovados pelo Congresso Nacional (os outros incisos são: I - custeio/capital do MS; III - investimentos no Plano Quinquenal do MS; e IV - cobertura de ações e serviços de Municípios, Estados e DF)."
+    "gabarito": 3,
+    "comentario": "A sequência correta é V - V - V - F. Os três primeiros itens reproduzem literalmente os incisos I, II e III do art. 2º da Lei nº 8.142/1990 (inclusive 'investimentos de iniciativa do Poder Legislativo e aprovados pelo Congresso Nacional' e 'Plano Quinquenal do MS', que muitos candidatos acham estranhos se não leram a lei seca!). O 4º item é FALSO porque o parágrafo único do art. 2º diz textualmente que os recursos do inciso IV 'serão destinados a INVESTIMENTOS NA REDE DE SERVIÇOS, à cobertura assistencial ambulatorial e hospitalar e às demais ações de saúde'."
   },
   {
     "id": "MS-SUS-214",
     "edital": "ms403",
     "simulado": 5,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.142/1990 — Autorização ao Ministério da Saúde para Estabelecer Condições (Art. 5º)",
+    "assunto": "Lei nº 8.142/1990 — Disposições Finais e Competência Regulamentar (Arts. 3º a 5º)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Conforme a redação literal do art. 5º da Lei nº 8.142/1990, no tocante à expedição de atos necessários para estabelecer condições para aplicação da referida lei, é autorizado a fazê-lo, mediante portaria do Ministro de Estado, o:",
+    "enunciado": "Considerando a literalidade dos arts. 3º, 4º e 5º da Lei nº 8.142/1990, assinale a alternativa correta.",
     "alternativas": [
-      "Ministério da Fazenda.",
-      "Conselho Federal de Medicina.",
-      "Tribunal de Contas da União.",
-      "Ministério da Saúde.",
-      "Congresso Nacional."
+      "Na hipótese de descumprimento dos requisitos do art. 4º por um Município, caberá ao Conselho Estadual de Saúde assumir diretamente a ordenação de despesas e a gestão dos recursos concernentes.",
+      "Para receberem os recursos do art. 3º, os Estados e Municípios devem comprovar Plano de Carreira, Cargos e Salários já integralmente implantado na data de publicação da lei orçamentária anual.",
+      "É o Ministério da Saúde, mediante portaria do Ministro de Estado, autorizado a estabelecer condições para aplicação da Lei nº 8.142/1990.",
+      "Os recursos referidos no inciso IV do art. 2º serão repassados de forma regular e automática, destinando-se pelo menos sessenta e cinco por cento aos Municípios e trinta e cinco por cento aos Estados.",
+      "É a Comissão Intergestores Tripartite, mediante resolução consensual homologada pelo Conselho Nacional de Saúde, o único órgão autorizado pelo art. 5º a estabelecer condições para aplicação da Lei nº 8.142/1990."
     ],
-    "gabarito": 3,
-    "comentario": "A alternativa correta reproduz a literalidade exata do art. 5º da Lei nº 8.142/1990: 'É o Ministério da Saúde, mediante portaria do Ministro de Estado, autorizado a estabelecer condições para aplicação desta lei.' Dispositivo curto e clássico em questões literais."
+    "gabarito": 2,
+    "comentario": "Literalidade pura do art. 5º da Lei nº 8.142/1990 ('É o Ministério da Saúde, mediante portaria do Ministro de Estado, autorizado a estabelecer condições para aplicação desta lei'). Nas demais: a CIT ainda não constava no art. 5º de 1990; o percentual mínimo municipal é 70% (art. 3º, § 2º, não 65%); o art. 4º, VI exige COMISSÃO de elaboração do PCCS com prazo de 2 anos para implantação; e quem administra supletivamente os recursos é o ESTADO ou a UNIÃO (art. 4º, parágrafo único), jamais o Conselho Estadual."
   },
   {
     "id": "MS-SUS-215",
     "edital": "ms403",
     "simulado": 5,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.080/1990 — Subsistema de Acompanhamento durante o Trabalho de Parto, Parto e Pós-Parto (Art. 19-J)",
+    "assunto": "Lei nº 8.080/1990 — Estudo de Caso: Direito a Acompanhante na Rede Conveniada e Restrições (Art. 19-J)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Em uma maternidade conveniada ao SUS, uma gestante solicita a presença de uma amiga maior de idade durante o trabalho de parto, o parto e o pós-parto imediato, mas o hospital recusa alegando que o acompanhante deve ser cônjuge ou parente consanguíneo. À luz do art. 19-J da Lei nº 8.080/1990, a conduta do hospital é:",
+    "enunciado": "Em um hospital filantrópico conveniado ao SUS, duas pacientes aguardam procedimentos distintos: Maria será submetida a exame endoscópico sob sedação e não indicou acompanhante; Júlia será submetida a cirurgia eletiva em centro cirúrgico com restrições justificadas pelo corpo clínico relacionadas à segurança e à saúde dos pacientes, tendo indicado sua irmã (contadora, maior de idade) para acompanhá-la dentro da sala cirúrgica. À luz do art. 19-J da Lei nº 8.080/1990 (redação da Lei nº 14.737/2023), a conduta legalmente correta da unidade é:",
     "alternativas": [
-      "ilegal, pois o direito ao acompanhante de livre indicação da parturiente vigora tanto na rede própria quanto na conveniada, sem exigir parentesco.",
-      "legal, uma vez que a garantia do art. 19-J obriga os hospitais públicos da administração direta, não alcançando estabelecimentos privados conveniados.",
-      "legal, desde que a maternidade comprove que o parto será realizado por via cesariana em centro cirúrgico com restrição sanitária de acompanhantes.",
-      "legal, visto que a Lei Orgânica da Saúde restringe a indicação do acompanhante em partos hospitalares ao cônjuge, companheiro ou familiar de primeiro grau.",
-      "ilegal apenas se a gestante tiver protocolado pedido formal de autorização perante a diretoria técnica da maternidade com trinta dias de antecedência."
+      "indicar qualquer funcionária administrativa para acompanhar Maria apenas se o procedimento ocorrer em hospital público próprio, pois as regras da Lei nº 14.737/2023 sobre sedação não obrigam entidades privadas conveniadas.",
+      "designar profissional de saúde do sexo feminino para Maria mediante ressarcimento tarifário ao SUS, e substituir a irmã de Júlia no centro cirúrgico exclusivamente se houver determinação da vigilância sanitária municipal.",
+      "realizar o exame de Maria sem acompanhante caso ela assine termo verbal de dispensa no momento da sedação, e autorizar o ingresso da irmã de Júlia no centro cirúrgico mediante paramentação hospitalar padrão.",
+      "adiar o exame de Maria até a indicação de familiar maior de idade, e permitir o acompanhamento de Júlia por qualquer pessoa maior de idade por tratar-se de garantia legal irrestrita mesmo em centro cirúrgico ou UTI.",
+      "indicar acompanhante para Maria, preferencialmente profissional de saúde do sexo feminino, sem custo, e restringir o acompanhamento de Júlia no centro cirúrgico a profissional de saúde."
     ],
-    "gabarito": 0,
-    "comentario": "A alternativa correta aplica o art. 19-J da Lei nº 8.080/1990 (tanto na regra histórica do parto quanto na ampliação pela Lei nº 14.737/2023): os serviços de saúde do SUS, da rede própria ou conveniada (e demais unidades públicas ou privadas), são obrigados a permitir a presença de 1 acompanhante indicado livremente pela mulher/parturiente, sem exigência de parentesco nem notificação prévia."
+    "gabarito": 4,
+    "comentario": "Estudo de caso digno de prova difícil da Avalia sobre o art. 19-J (redação da Lei nº 14.737/2023): (1) aplica-se a unidades de saúde PÚBLICAS OU PRIVADAS; (2) no caso de sedação sem indicação pela paciente, a unidade indicará pessoa para acompanhá-la, preferencialmente profissional de saúde do sexo feminino, sem custo adicional (e eventual renúncia exige documento escrito com no mínimo 24h de antecedência, não verbal na hora!); e (3) em CENTRO CIRÚRGICO ou UTI com restrições de segurança/saúde devidamente justificadas pelo corpo clínico, SOMENTE será admitido acompanhante que seja PROFISSIONAL DE SAÚDE!"
   },
   {
     "id": "MS-SUS-216",
     "edital": "ms403",
     "simulado": 5,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Decreto nº 7.508/2011 — Criação de Novas Portas de Entrada (Art. 9º, parágrafo único)",
+    "assunto": "Decreto nº 7.508/2011 — Criação de Novas Portas de Entrada e Fluxo de Referência (Arts. 9º e 10)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Um Estado e seus Municípios, diante das peculiaridades epidemiológicas de determinada Região de Saúde, decidem criar uma nova Porta de Entrada às ações e serviços nas Redes de Atenção à Saúde além das quatro previstas no art. 9º, caput, do Decreto nº 7.508/2011. Nos termos do art. 9º, parágrafo único, essa criação:",
+    "enunciado": "Acerca das Portas de Entrada às ações e aos serviços de saúde nas Redes de Atenção à Saúde previstas nos arts. 9º e 10 do Decreto nº 7.508/2011, analise as afirmativas:\n\nI. São Portas de Entrada originárias os serviços de atenção primária, de atenção de urgência e emergência, de atenção psicossocial e especiais de acesso aberto.\nII. Mediante justificativa técnica e de acordo com o pactuado nas Comissões Intergestores, os entes federativos poderão criar novas Portas de Entrada às ações e serviços de saúde, considerando as características da Região de Saúde.\nIII. A criação de nova Porta de Entrada regional transfere a essa nova unidade a função de ordenar o acesso universal e igualitário em toda a Rede de Atenção à Saúde, em substituição à atenção primária.\nIV. Os serviços de atenção hospitalar e os ambulatoriais especializados, entre outros de maior complexidade e densidade tecnológica, serão referenciados pelas Portas de Entrada.\n\nEstão corretas:",
     "alternativas": [
-      "depende de autorização judicial específica e de parecer vinculante da Agência Nacional de Saúde Suplementar antes da entrada em funcionamento.",
-      "é admitida mediante justificativa técnica e de acordo com o pactuado nas Comissões Intergestores, considerando as características da Região de Saúde.",
-      "exige aprovação prévia de lei complementar federal pelo Congresso Nacional, vedada a instituição por pactuação administrativa entre os gestores.",
-      "pode ser decretada unilateralmente pelo prefeito municipal, dispensada justificativa técnica e sem necessidade de pactuação nas Comissões Intergestores.",
-      "é proibida pelo decreto, pois o rol das quatro Portas de Entrada do art. 9º é absoluto e não admite acréscimo em nenhuma Região de Saúde."
+      "I, II, III e IV.",
+      "II, III e IV, apenas.",
+      "I, II e IV, apenas.",
+      "I, II e III, apenas.",
+      "I e IV, apenas."
     ],
-    "gabarito": 1,
-    "comentario": "A alternativa correta reproduz literalmente o parágrafo único do art. 9º do Decreto nº 7.508/2011: mediante justificativa técnica e de acordo com o pactuado nas Comissões Intergestores, os entes federativos poderão criar novas Portas de Entrada às ações e serviços de saúde, considerando as características da Região de Saúde."
+    "gabarito": 2,
+    "comentario": "I (art. 9º, I a IV), II (art. 9º, parágrafo único) e IV (art. 10) são literais. O item III cria uma consequência falsa: ainda que existam 4 Portas de Entrada (e possam ser criadas novas Portas de Entrada mediante justificativa técnica e pactuação nas Comissões Intergestores), o art. 11 do Decreto nº 7.508/2011 mantém como regra expressa que o acesso universal e igualitário continuará sendo ORDENADO PELA ATENÇÃO PRIMÁRIA!"
   },
   {
     "id": "MS-SUS-217",
     "edital": "ms403",
     "simulado": 5,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Decreto nº 7.508/2011 — Definição de Acesso Especial vs. Regulação pelo MS (Arts. 12 e 14)",
+    "assunto": "Decreto nº 7.508/2011 — Continuidade do Cuidado, Atribuições dos Entes e Papel do MS (Arts. 12 a 14)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Nos termos dos arts. 12 e 14 do Decreto nº 7.508/2011, sobre a igualdade no atendimento e o papel do Ministério da Saúde na garantia do acesso ordenado ao SUS, é correto afirmar que:",
+    "enunciado": "Nos termos dos arts. 12, 13 e 14 do Decreto nº 7.508/2011, sobre as garantias assistenciais ao usuário e as responsabilidades na ordenação do acesso às ações e serviços do SUS, informe se é verdadeiro (V) ou falso (F):\n\n( ) Ao usuário será assegurada a continuidade do cuidado em saúde, em todas as suas modalidades, nos serviços, hospitais e em outras unidades integrantes da rede de atenção da respectiva região.\n( ) Caberá aos entes federativos garantir a transparência, a integralidade e a equidade no acesso, orientar e ordenar os fluxos, monitorar o acesso e ofertar regionalmente as ações e os serviços de saúde.\n( ) O Ministério da Saúde disporá sobre critérios, diretrizes, procedimentos e demais medidas que auxiliem os entes federativos no cumprimento das atribuições de garantia do acesso universal, igualitário e ordenado.\n( ) A continuidade do cuidado assegurada pelo art. 12 circunscreve-se aos limites geográficos da Região de Saúde de origem do usuário, extinguindo-se a responsabilidade de referenciamento quando o tratamento exigir unidade situada em outro Estado.\n\nA sequência correta é:",
     "alternativas": [
-      "o Ministério da Saúde substitui integralmente os Estados e Municípios na gestão das filas municipais de exames básicos sem pactuação nas Comissões Intergestores.",
-      "a continuidade do cuidado cessa após a alta ambulatorial na atenção primária, ficando o acompanhamento hospitalar fora das diretrizes regulatórias do Ministério da Saúde.",
-      "assegura-se continuidade do cuidado na rede, cabendo ao MS dispor sobre critérios e diretrizes de auxílio.",
-      "a igualdade de atendimento autoriza a criação de filas preferenciais diferenciadas conforme a contribuição tributária ou vínculo funcional do paciente com o Estado.",
-      "os critérios e procedimentos auxiliares editados pelo Ministério da Saúde aplicam-se à rede privada lucrativa, sendo facultativos para as secretarias estaduais de saúde."
+      "F - V - V - F.",
+      "V - F - V - F.",
+      "V - V - F - V.",
+      "V - V - F - F.",
+      "V - V - V - F."
     ],
-    "gabarito": 2,
-    "comentario": "A alternativa correta combina os arts. 12 (garantia da continuidade do cuidado em todas as suas modalidades nos serviços, hospitais e demais unidades integrantes da rede de atenção) e 14 (o Ministério da Saúde disporá sobre critérios, diretrizes, procedimentos e demais medidas que auxiliem os entes federativos no cumprimento do art. 13) do Decreto nº 7.508/2011."
+    "gabarito": 4,
+    "comentario": "A sequência correta é V - V - V - F. Os três primeiros itens reproduzem literalmente os arts. 12, 13 (I a IV) e 14 do Decreto nº 7.508/2011. O 4º item é FALSO porque o art. 20 do mesmo decreto dispõe expressamente que a integralidade da assistência se inicia e se completa na Rede de Atenção à Saúde mediante referenciamento do usuário na rede REGIONAL E INTERESTADUAL, conforme pactuado nas Comissões Intergestores!"
   },
   {
     "id": "MS-SUS-218",
     "edital": "ms403",
     "simulado": 5,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Decreto nº 7.508/2011 — Articulação do Mapa da Saúde com Necessidades Locais (Art. 17)",
+    "assunto": "Decreto nº 7.508/2011 — Mapa da Saúde, Iniciativa Privada e Planejamento Estadual (Arts. 15 a 19)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Conforme o art. 17 do Decreto nº 7.508/2011, o Mapa da Saúde possui finalidade estratégica específica dentro do processo de planejamento integrado do SUS, sendo utilizado:",
+    "enunciado": "Sobre a elaboração e utilização do Mapa da Saúde e sua integração ao planejamento ascendente nos arts. 15 a 19 do Decreto nº 7.508/2011, assinale a alternativa correta.",
     "alternativas": [
-      "na fixação compulsória das tarifas hospitalares praticadas pela iniciativa privada e na punição administrativa de operadoras de planos de saúde.",
-      "na substituição definitiva do Plano Plurianual (PPA) e da Lei de Diretrizes Orçamentárias (LDO) dos Estados e Municípios na área da saúde.",
-      "na emissão do parecer conclusivo anual sobre as contas do gestor municipal, substituindo a deliberação formal do Conselho Municipal de Saúde.",
-      "no rateio automático das cotas constitucionais do Fundo de Participação dos Estados (FPE) realizado mensalmente pela Secretaria do Tesouro Nacional.",
-      "na identificação das necessidades de saúde e na orientação do planejamento integrado para fixar metas."
+      "Por integrar os serviços privados ao Mapa da Saúde, o planejamento da saúde aprovado pelo Conselho de Saúde torna-se juridicamente obrigatório tanto para os entes públicos quanto para os estabelecimentos privados mapeados.",
+      "O Mapa da Saúde abrange a capacidade instalada, os recursos humanos e os investimentos da rede pública e da rede privada contratada ou conveniada ao SUS, excluídos os serviços privados exclusivamente suplementares.",
+      "Compete à Comissão Intergestores Regional (CIR) pactuar em caráter definitivo os prazos e etapas do planejamento municipal, ficando a Comissão Intergestores Bipartite restrita à consolidação estatística do Mapa da Saúde estadual.",
+      "O Mapa da Saúde identifica as necessidades de saúde e orienta o planejamento integrado dos entes, considerando os serviços prestados pela iniciativa privada, de forma complementar ou não ao SUS.",
+      "O planejamento da saúde em âmbito estadual é elaborado a partir da consolidação direta das metas federais do Plano Nacional de Saúde, cabendo aos Municípios adequar posteriormente seus Mapas da Saúde às diretrizes estaduais."
     ],
-    "gabarito": 4,
-    "comentario": "A alternativa correta reproduz a literalidade do art. 17 do Decreto nº 7.508/2011: o Mapa da Saúde será utilizado na identificação das necessidades de saúde e orientará o planejamento integrado dos entes federativos, contribuindo para o estabelecimento de metas de saúde. As demais distorcem sua função técnica."
+    "gabarito": 3,
+    "comentario": "Cinco alternativas que testam todas as sutilezas dos arts. 15 a 19 do Decreto nº 7.508/2011: (1) arts. 16 e 17 -> o Mapa da Saúde orienta o planejamento integrado e inclui os serviços da iniciativa privada, DE FORMA COMPLEMENTAR OU NÃO AO SUS (não só conveniados!); (2) art. 15 e art. 18 -> o planejamento é ASCENDENTE, e em âmbito estadual é realizado de maneira regionalizada A PARTIR DAS NECESSIDADES DOS MUNICÍPIOS (não descendente!); (3) art. 19 -> etapas e prazos do planejamento municipal são pactuados na CIB (não na CIR); e (4) art. 15, § 1º -> é obrigatório para os entes públicos e INDUTOR de políticas para a iniciativa privada."
   },
   {
     "id": "MS-SUS-219",
     "edital": "ms403",
     "simulado": 5,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Decreto nº 7.508/2011 — Responsabilidades pela RENASES e Acesso às Ações (Arts. 22 e 23)",
+    "assunto": "Decreto nº 7.508/2011 — Primeira RENASES, Atualização e Pactuação de Responsabilidades (Arts. 21 a 24)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "De acordo com os arts. 22 e 23 do Decreto nº 7.508/2011, relativamente às responsabilidades dos entes federativos quanto ao rol de ações e serviços constantes da RENASES e ao seu financiamento, é correto afirmar que:",
+    "enunciado": "A respeito da Relação Nacional de Ações e Serviços de Saúde (RENASES), disciplinada nos arts. 21 a 24 do Decreto nº 7.508/2011, assinale a afirmativa INCORRETA.",
     "alternativas": [
-      "a RENASES é atualizada anualmente pelos Conselhos Estaduais de Saúde, cabendo aos Municípios financiar isoladamente todos os procedimentos de alta complexidade.",
-      "o Ministério da Saúde define unilateralmente as obrigações operacionais e financeiras de cada Município na RENASES, sem passar pelas Comissões Intergestores.",
-      "os entes federativos ficam dispensados de ofertar ações constantes na RENASES sempre que não houver celebração de Contrato Organizativo da Ação Pública vigente.",
-      "União, Estados, Distrito Federal e Municípios pactuarão nas respectivas Comissões Intergestores as suas responsabilidades em relação ao rol de ações e serviços da RENASES.",
-      "o rol de ações e serviços da RENASES restringe-se à atenção primária, sendo os procedimentos ambulatoriais especializados disciplinados em lei tributária estadual."
+      "A RENASES compreende todas as ações e serviços que o SUS oferece ao usuário para atendimento da integralidade da assistência à saúde.",
+      "As atualizações da RENASES são consolidadas e publicadas a cada quatro anos pela Comissão Intergestores Tripartite (CIT), coincidindo com o ciclo de elaboração do Plano Nacional de Saúde.",
+      "A União, os Estados, o Distrito Federal e os Municípios pactuarão nas respectivas Comissões Intergestores as suas responsabilidades em relação ao rol de ações e serviços constantes da RENASES.",
+      "O Ministério da Saúde disporá sobre a RENASES em âmbito nacional, observadas as diretrizes pactuadas pela CIT.",
+      "Os Estados, o Distrito Federal e os Municípios poderão adotar relações específicas e complementares de ações e serviços de saúde, em consonância com a RENASES, respeitadas as responsabilidades dos entes pelo seu financiamento, de acordo com o pactuado nas Comissões Intergestores."
     ],
-    "gabarito": 3,
-    "comentario": "A alternativa correta reproduz literalmente o art. 23 do Decreto nº 7.508/2011: a União, os Estados, o Distrito Federal e os Municípios pactuarão nas respectivas Comissões Intergestores as suas responsabilidades em relação ao rol de ações e serviços constantes da RENASES. E pelo art. 22, compete ao MS consolidar e publicar atualizações da RENASES a cada 2 anos."
+    "gabarito": 1,
+    "comentario": "Dupla armadilha cirúrgica na alternativa INCORRETA frente ao art. 22, parágrafo único, do Decreto nº 7.508/2011: quem consolida e publica as atualizações da RENASES é o MINISTÉRIO DA SAÚDE (não a CIT, que apenas pactua as diretrizes gerais, art. 32, I) e a periodicidade é A CADA DOIS ANOS (bienal, e não a cada quatro anos!). Todas as demais alternativas reproduzem literalmente os arts. 21, 22 (caput), 23 e 24."
   },
   {
     "id": "MS-SUS-220",
     "edital": "ms403",
     "simulado": 5,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Decreto nº 7.508/2011 — Avaliação Anual de Resultados do COAP pelo Ministério da Saúde (Arts. 40 e 41)",
+    "assunto": "Decreto nº 7.508/2011 — Monitoramento, Auditoria e Relatório de Gestão no COAP (Arts. 38 a 41)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Nos termos dos arts. 40 e 41 do Decreto nº 7.508/2011, quanto ao monitoramento e à avaliação dos resultados alcançados no âmbito do Contrato Organizativo da Ação Pública da Saúde (COAP), estabelece o regulamento que:",
+    "enunciado": "Analise as proposições abaixo sobre a implementação, a fiscalização e a prestação de contas do Contrato Organizativo da Ação Pública da Saúde (COAP), nos termos dos arts. 38 a 41 do Decreto nº 7.508/2011:\n\nI. As normas de elaboração e fluxos do COAP serão pactuadas pela Comissão Intergestores Tripartite (CIT), cabendo à Secretaria de Saúde estadual coordenar a sua implementação.\nII. O Sistema Nacional de Auditoria e Avaliação do SUS, por meio de serviço especializado, fará o controle e a fiscalização do COAP.\nIII. O Ministério da Saúde informará aos órgãos de controle interno e externo a inobservância de requisitos na celebração do COAP e o descumprimento injustificado de responsabilidades pactuadas.\nIV. Os partícipes incluirão dados sobre o cumprimento do COAP nos respectivos relatórios de gestão anuais encaminhados aos Conselhos de Saúde.\n\nEstão corretas:",
     "alternativas": [
-      "o Sistema Nacional de Auditoria e Avaliação do SUS avaliará os resultados, cabendo aos partícipes incluir dados sobre o cumprimento do COAP no relatório de gestão.",
-      "o acompanhamento das metas do COAP ocorre a cada cinco anos por auditoria privada contratada diretamente pelos hospitais filantrópicos da Região de Saúde.",
-      "a assinatura do COAP dispensa o ente municipal de apresentar o Relatório Anual de Gestão ao Conselho de Saúde durante todo o período de vigência contratual.",
-      "eventual descumprimento das metas pactuadas no COAP implica a extinção imediata da Região de Saúde e o bloqueio das contas bancárias da prefeitura local.",
-      "os resultados do COAP permanecem restritos à Comissão Intergestores Regional, sem necessidade de registro nos relatórios de gestão dos entes signatários."
+      "I, II, III e IV.",
+      "I, III e IV, apenas.",
+      "I, II e IV, apenas.",
+      "II, III e IV, apenas.",
+      "I e II, apenas."
     ],
     "gabarito": 0,
-    "comentario": "A alternativa correta reflete os arts. 39, 40 e 41 do Decreto nº 7.508/2011: o Sistema Nacional de Auditoria e Avaliação do SUS, por meio de serviço especializado, fará o controle e a fiscalização do COAP, e os partícipes incluirão dados sobre o cumprimento do contrato nos respectivos relatórios de gestão (sem dispensá-los!)."
+    "comentario": "Todos os quatro itens (I, II, III e IV) são 100% verdadeiros e cobrem fielmente os arts. 39, 40 e 41 do Decreto nº 7.508/2011! Muita gente erra achando que a implementação do COAP seria coordenada pela CIR (item I -> é pela Secretaria de Saúde estadual!) ou duvidando da comunicação pelo MS aos órgãos de controle interno e externo (item III)."
   },
   {
     "id": "MS-SUS-221",
     "edital": "ms403",
     "simulado": 5,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Decreto nº 1.232/1994 — Estudo de Caso: Convênio Indevido em Repasse Regular do FNS (Art. 1º)",
+    "assunto": "Decreto nº 1.232/1994 e LC nº 141/2012 — Vedação de Convênio e de Restrições no Fundo a Fundo",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Um técnico federal sugeriu condicionar o repasse mensal ordinário de recursos do Fundo Nacional de Saúde a um Município — já regularmente habilitado — à assinatura de um convênio anual específico para cada programa da atenção básica. À luz do art. 1º do Decreto nº 1.232/1994, essa exigência é:",
+    "enunciado": "Durante a análise normativa de uma transferência regular de custeio do Fundo Nacional de Saúde para um Município habilitado, um parecerista sugeriu exigir a celebração prévia de convênio anual e certidão negativa de limite prudencial de despesa com pessoal da LRF. Considerando conjuntamente o art. 1º do Decreto nº 1.232/1994 e o art. 22 da Lei Complementar nº 141/2012, tal exigência é:",
     "alternativas": [
-      "devida para Municípios com menos de cinquenta mil habitantes, aplicando-se a dispensa de convênio aos Estados, ao Distrito Federal e às capitais estaduais.",
-      "indevida, pois os repasses do FNS ocorrem de forma regular e automática, independentemente de convênio.",
-      "devida, uma vez que o Decreto nº 1.232/1994 exige celebração de convênio individualizado sempre que o repasse envolver ações de atenção primária municipal.",
-      "devida caso a programação financeira do Tesouro Nacional apresente contingenciamento trimestral superior a dez por cento da receita corrente líquida.",
-      "indevida apenas quando o Município possuir Contrato Organizativo da Ação Pública assinado há mais de dois anos com aprovação do Senado Federal."
+      "cabível exclusivamente quando o Município não for signatário de Contrato Organizativo da Ação Pública da Saúde (COAP), hipótese em que os repasses do FNS revertem ao regime geral de convênios.",
+      "descabida quanto ao convênio, mas cabível quanto à exigência de depósito prévio de contrapartida financeira específica de dez por cento em cada conta corrente vinculada aos blocos de transferência do FNS.",
+      "cabível caso o repasse destine-se à média e alta complexidade hospitalar, restringindo-se a dispensa de convênio e a vedação de bloqueio aos recursos federais destinados à atenção primária à saúde.",
+      "descabida, pois a transferência regular e automática independe de convênio ou instrumento congênere e é obrigatória, vedada restrição à entrega ou contrapartida adicional específica.",
+      "cabível apenas quanto à certidão de limite de pessoal da LRF, uma vez que o Decreto nº 1.232/1994 dispensa o convênio formal, mas a LC nº 141/2012 submete os repasses fundo a fundo às mesmas restrições fiscais das transferências voluntárias."
     ],
-    "gabarito": 1,
-    "comentario": "A alternativa correta aplica o art. 1º do Decreto nº 1.232/1994 a um caso prático típico do cargo de Analista de Requisitos Processuais e Normativos: o repasse regular e automático fundo a fundo do FNS aos Estados, DF e Municípios ocorre INDEPENDENTEMENTE de convênio ou instrumento congênere, obedecida a programação financeira do Tesouro Nacional."
+    "gabarito": 3,
+    "comentario": "Articulação perfeita entre duas das 5 normas do edital (art. 1º do Decreto nº 1.232/1994 + art. 22 da LC nº 141/2012): os repasses regulares e automáticos fundo a fundo independem de convênio ou instrumento congênere (mesmo sem COAP!) e têm natureza jurídica de TRANSFERÊNCIA OBRIGATÓRIA para custeio de ASPS (em todos os níveis, não só atenção primária), sendo expressamente vedadas a imposição de restrições de entrega típicas de transferências voluntárias e a exigência de contrapartida específica adicional!"
   },
   {
     "id": "MS-SUS-222",
     "edital": "ms403",
     "simulado": 5,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.080/1990 — Competência Nacional sobre Normas de Qualidade e Serviços Privados (Art. 16, XV a XIX)",
+    "assunto": "Lei nº 8.080/1990 — Competências da Direção Nacional: Normas Privadas, Cooperação e SNA (Art. 16)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Conforme o art. 16 da Lei nº 8.080/1990, integra o conjunto de competências da direção NACIONAL do Sistema Único de Saúde (SUS):",
+    "enunciado": "Sobre as competências específicas da direção NACIONAL do Sistema Único de Saúde previstas nos incisos XII a XIX do art. 16 da Lei nº 8.080/1990, informe se é verdadeiro (V) ou falso (F):\n\n( ) Elaborar normas para regular as relações entre o SUS e os serviços privados contratados de assistência à saúde.\n( ) Promover a descentralização para as Unidades Federadas e para os Municípios, dos serviços e ações de saúde, respectivamente, de abrangência estadual e municipal.\n( ) Prestar cooperação técnica e financeira aos Estados, ao Distrito Federal e aos Municípios para o aperfeiçoamento da sua atuação institucional.\n( ) Celebrar diretamente os contratos e convênios locais com clínicas privadas em substituição às direções municipais sempre que o financiamento envolver recursos do Fundo Nacional de Saúde.\n\nA sequência correta é:",
     "alternativas": [
-      "gerir diretamente as unidades básicas de saúde localizadas nas regiões metropolitanas e executar o serviço municipal de coleta de resíduos hospitalares.",
-      "aprovar o orçamento anual das secretarias municipais de saúde e homologar as resoluções plenárias dos Conselhos Municipais de Saúde.",
-      "coordenar a rede estadual de laboratórios públicos em caráter substitutivo aos governadores e administrar os hemocentros estaduais de referência.",
-      "celebrar contratos locais com clínicas odontológicas privadas para atendimento ambulatorial nos municípios do interior de cada unidade federada.",
-      "elaborar normas para regular as relações entre o SUS e os serviços privados contratados de assistência à saúde e estabelecer o Sistema Nacional de Auditoria."
+      "V - V - V - F.",
+      "V - F - V - F.",
+      "F - V - V - F.",
+      "V - F - F - V.",
+      "V - V - F - V."
     ],
-    "gabarito": 4,
-    "comentario": "A alternativa correta reproduz os incisos XIV e XIX do art. 16 da Lei nº 8.080/1990: compete à direção nacional elaborar normas para regular as relações entre o SUS e os serviços privados contratados de assistência à saúde e estabelecer o Sistema Nacional de Auditoria e coordenar a avaliação técnica e financeira do SUS em todo o território nacional em cooperação técnica com os Estados, DF e Municípios."
+    "gabarito": 0,
+    "comentario": "A sequência correta é V - V - V - F. Os três primeiros itens reproduzem literalmente os incisos XIV, XV e XIII do art. 16 da Lei nº 8.080/1990 (repare que a direção nacional promove a descentralização para Estados E Municípios, respectivamente, de abrangência estadual e municipal!). O 4º item é FALSO porque celebrar contratos e convênios com entidades prestadoras de serviços privados de saúde no âmbito local compete à direção MUNICIPAL (art. 18, X), mesmo utilizando recursos transferidos fundo a fundo pelo FNS!"
   },
   {
     "id": "MS-SUS-223",
     "edital": "ms403",
     "simulado": 5,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Decreto nº 1.232/1994 — Estudo de Caso: Falta de Contrapartida no Plano de Saúde (Art. 2º, caput)",
+    "assunto": "Decreto nº 1.232/1994 e Lei nº 8.080/1990 — Previsão da Contrapartida Orçamentária no Plano de Saúde",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Determinado Município instituiu regularmente seu Fundo de Saúde e apresentou Plano de Saúde aprovado pelo Conselho Municipal de Saúde, mas omitiu completamente a previsão da contrapartida de recursos no orçamento municipal. À luz do art. 2º, caput, do Decreto nº 1.232/1994, essa omissão:",
+    "enunciado": "O art. 2º, caput, do Decreto nº 1.232/1994 dialoga diretamente com o art. 34 da Lei nº 8.080/1990 e o art. 4º da Lei nº 8.142/1990 acerca do papel do Plano de Saúde e da contrapartida orçamentária. Com base nesses dispositivos, assinale a alternativa correta.",
     "alternativas": [
-      "compromete requisito expresso para a transferência prevista no art. 1º, pois do plano de saúde deve constar a contrapartida de recursos no orçamento do ente.",
-      "pode ser suprida unilateralmente por declaração do Secretário Estadual de Fazenda, dispensada nova aprovação do Plano de Saúde pelo Conselho local.",
-      "somente impede o recebimento de transferências voluntárias por convênio, não tendo relação alguma com os repasses regulares do Decreto nº 1.232/1994.",
-      "gera sanção apenas aos Estados e ao Distrito Federal, não se aplicando a exigência de contrapartida orçamentária no plano aos entes municipais.",
-      "não impede o repasse automático do FNS, visto que o art. 2º do decreto exige a existência do fundo de saúde e dispensa referência à contrapartida no plano."
+      "A contrapartida de recursos no orçamento do ente recebedor exigida pelo Decreto nº 1.232/1994 consiste em depósito vinculado equivalente a trinta por cento de cada transferência federal recebida, distinto dos pisos constitucionais da LC nº 141/2012.",
+      "Nos termos do art. 34 da Lei nº 8.080/1990, o montante de recursos destinados à saúde nos orçamentos estaduais e municipais deve ser homologado pela Comissão Intergestores Tripartite antes de integrar o respectivo Plano de Saúde.",
+      "A transferência regular e automática do art. 1º condiciona-se à existência de fundo de saúde e à apresentação de plano de saúde aprovado pelo Conselho de Saúde, constando a contrapartida no orçamento do ente.",
+      "A exigência de constar a contrapartida orçamentária no Plano de Saúde aplica-se apenas às despesas de investimento de capital, sendo dispensada para os repasses de custeio regular da rede assistencial.",
+      "Caso o Município já cumpra o percentual mínimo de 15% previsto na LC nº 141/2012, o Decreto nº 1.232/1994 dispensa a aprovação formal do Plano de Saúde pelo Conselho Municipal de Saúde para fins de habilitação ao repasse automático."
     ],
-    "gabarito": 0,
-    "comentario": "A alternativa correta aplica literalmente o art. 2º, caput, do Decreto nº 1.232/1994: a transferência de que trata o art. 1º fica condicionada à existência de fundo de saúde e à apresentação de plano de saúde, aprovado pelo respectivo Conselho de Saúde, DO QUAL CONSTE A CONTRAPARTIDA DE RECURSOS NO ORÇAMENTO DO ESTADO, DO DISTRITO FEDERAL OU DO MUNICÍPIO."
+    "gabarito": 2,
+    "comentario": "Harmonia sistemática entre as 5 normas: a 'contrapartida de recursos no orçamento do Estado, do DF ou do Município' referida no art. 2º, caput, do Decreto nº 1.232/1994 (e no art. 4º, V, da Lei nº 8.142/1990 e art. 34 da Lei nº 8.080/1990) é a alocação orçamentária própria do ente para a saúde (hoje materializada nos pisos de 12% e 15% da LC nº 141/2012, que em seu art. 22 veda exigir contrapartida específica adicional por repasse!), devendo obrigatoriamente constar no Plano de Saúde aprovado pelo respectivo CONSELHO DE SAÚDE (jamais dispensado)."
   },
   {
     "id": "MS-SUS-224",
     "edital": "ms403",
     "simulado": 5,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.080/1990 — Normas para Controle de Fatores Ambientais e Saneamento (Art. 6º, II e V; Art. 17, V)",
+    "assunto": "Lei nº 8.080/1990 — Saneamento Básico e Meio Ambiente nas Três Esferas do SUS (Arts. 6º, 16, 17 e 18)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "No âmbito da repartição de competências da Lei nº 8.080/1990, em relação às ações voltadas à formulação da política de saneamento básico e ao controle de agravos ao meio ambiente que tenham repercussão na saúde humana, é correto afirmar que:",
+    "enunciado": "A interface entre saúde, saneamento básico e meio ambiente aparece repartida de forma específica nos arts. 16, 17 e 18 da Lei nº 8.080/1990. Analise as atribuições abaixo:\n\nI. Participar na formulação e na implementação das políticas de controle das agressões ao meio ambiente, de saneamento básico e relativas às condições e aos ambientes de trabalho: competência da direção nacional (art. 16, II).\nII. Participar, junto com os órgãos afins, do controle dos agravos do meio ambiente que tenham repercussão na saúde humana e participar da formulação da política e da execução de ações de saneamento básico: competência da direção estadual (art. 17, V e VI).\nIII. Executar serviços de saneamento básico e colaborar na fiscalização das agressões ao meio ambiente que tenham repercussão sobre a saúde humana e atuar, junto aos órgãos municipais, estaduais e federais competentes, para controlá-las: competência da direção municipal (art. 18, IV, 'd', e VI).\n\nEstá correto o que se afirma em:",
     "alternativas": [
-      "as questões ambientais relacionadas ao ambiente de trabalho estão excluídas do campo de atuação do SUS, pertencendo integralmente à esfera previdenciária.",
-      "a vigilância nutricional e a orientação alimentar não integram o campo de atuação do art. 6º da Lei nº 8.080/1990, vinculando-se à área educacional.",
-      "os Municípios são impedidos de executar serviços de saneamento básico e de colaborar na fiscalização das agressões ao meio ambiente com repercussão na saúde.",
-      "o SUS participa da política de saneamento e o Estado participa junto a órgãos afins do controle de agravos ambientais.",
-      "a direção nacional do SUS detém monopólio absoluto sobre a execução de obras de água e esgoto, excluindo companhias estaduais e autarquias municipais."
+      "II e III, apenas.",
+      "I, II e III.",
+      "I e III, apenas.",
+      "I e II, apenas.",
+      "III, apenas."
     ],
-    "gabarito": 3,
-    "comentario": "A alternativa correta combina o art. 6º, inciso II (participação na formulação da política e na execução de ações de saneamento básico) e o art. 17, inciso V (compete à direção estadual participar, junto com os órgãos afins, do controle dos agravos do meio ambiente que tenham repercussão na saúde humana) da Lei nº 8.080/1990. As demais violam os arts. 6º (incisos IV e V) e 18 (incisos IV e VI)."
+    "gabarito": 1,
+    "comentario": "Quadro comparativo 100% literal e completo dos arts. 16 (II), 17 (V e VI) e 18 (IV, 'd' e VI) da Lei nº 8.080/1990! Observe a escada de verbos que a Avalia adora cobrar: União = 'participar na formulação e na implementação das políticas'; Estado = 'participar da formulação da política e da execução de ações / controle dos agravos junto com órgãos afins'; Município = 'EXECUTAR serviços de saneamento básico e COLABORAR na fiscalização das agressões ao meio ambiente'."
   },
   {
     "id": "MS-SUS-225",
     "edital": "ms403",
     "simulado": 5,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.080/1990 — Vedação de Utilização de Recursos para Pagamento de Serviços Sem Previsão (Art. 36, § 1º)",
+    "assunto": "Lei nº 8.080/1990 — Planejamento Ascendente, Base dos Planos e Vedações (Arts. 36 a 38)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Nos termos do art. 36, caput e § 1º, da Lei nº 8.080/1990, sobre o processo de planejamento e orçamento do Sistema Único de Saúde e o papel dos planos de saúde em cada nível de direção, é correto afirmar que:",
+    "enunciado": "Acerca do capítulo de Planejamento e Orçamento na Lei nº 8.080/1990 (arts. 36 a 38), assinale a afirmativa INCORRETA.",
     "alternativas": [
-      "o processo será descendente, partindo das metas fiscais federais para imposição compulsória aos Municípios, sem oitiva dos órgãos deliberativos locais.",
-      "os planos de saúde municipais são elaborados diretamente pela Secretaria Estadual de Saúde sempre que o Município receber recursos fundo a fundo.",
-      "o processo será ascendente, do nível local até o federal, compatibilizando necessidades com disponibilidade de recursos, sendo os planos a base das atividades e programações.",
-      "os planos de saúde têm caráter meramente indicativo e acadêmico, não servindo de base para as atividades e programações nem para a proposta orçamentária.",
-      "a compatibilização das necessidades da política de saúde com a disponibilidade de recursos dispensa a participação dos Conselhos de Saúde em nível estadual."
+      "Os planos de saúde serão a base das atividades e programações de cada nível de direção do SUS, e seu financiamento será previsto na respectiva proposta orçamentária.",
+      "O processo de planejamento e orçamento do SUS será ascendente, do nível local até o federal, ouvidos seus órgãos deliberativos, compatibilizando-se as necessidades da política de saúde com a disponibilidade de recursos em planos de saúde dos Municípios, dos Estados, do Distrito Federal e da União.",
+      "É vedada a transferência de recursos para o financiamento de ações não previstas nos planos de saúde, exceto em situações emergenciais ou de calamidade pública, na área de saúde.",
+      "O Conselho Nacional de Saúde estabelecerá as diretrizes a serem observadas na elaboração dos planos de saúde, em função das características epidemiológicas e da organização dos serviços em cada jurisdição administrativa.",
+      "É permitida a concessão de auxílios ou subvenções com recursos públicos da saúde a instituições privadas com fins lucrativos quando estas forem as únicas prestadoras hospitalares instaladas na Região de Saúde."
     ],
-    "gabarito": 2,
-    "comentario": "A alternativa correta reproduz o art. 36, caput e § 1º, da Lei nº 8.080/1990: o processo de planejamento e orçamento do SUS será ascendente, do nível local até o federal, ouvidos seus órgãos deliberativos, compatibilizando-se as necessidades da política de saúde com a disponibilidade de recursos em planos de saúde dos Municípios, dos Estados, do DF e da União; e os planos de saúde serão a base das atividades e programações de cada nível de direção do SUS, e seu financiamento será previsto na respectiva proposta orçamentária."
+    "gabarito": 4,
+    "comentario": "A primeira opção tenta criar uma exceção de 'único prestador na Região de Saúde' que é TERMINANTEMENTE VEDADA pelo art. 38 da Lei nº 8.080/1990 (e pelo art. 199, § 2º, da CF/88): 'Não será permitida a destinação de subvenções e auxílios a instituições prestadoras de serviços de saúde com finalidade lucrativa.' (Se for o único hospital da região e o SUS precisar dele, celebra-se CONTRATO de prestação de serviços remunerados pela tabela, art. 24, jamais auxílio ou subvenção!)."
   },
   {
     "id": "MS-SUS-226",
     "edital": "ms403",
     "simulado": 5,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "LC nº 141/2012 — Apuração e Compensação Quadrimestral no Mesmo Exercício (Art. 23)",
+    "assunto": "LC nº 141/2012 — Fixação Inicial na LOA e Ajustes ao Longo do Exercício (Arts. 23 e 36)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "De acordo com o art. 23 da Lei Complementar nº 141/2012, caso haja alteração na receita realizada durante o exercício financeiro que afete o atendimento dos percentuais mínimos em ações e serviços públicos de saúde, as diferenças entre receita e despesa previstas e realizadas deverão ser apuradas e compensadas:",
+    "enunciado": "Nos termos do art. 23 combinado com os arts. 35, 36 e 41 da Lei Complementar nº 141/2012, sobre a estimativa inicial dos recursos mínimos na Lei Orçamentária Anual (LOA) e o acompanhamento das oscilações de receita durante o exercício financeiro, assinale a alternativa correta.",
     "alternativas": [
-      "somente ao final do plano plurianual de quatro anos, dispensado acompanhamento intermediário.",
-      "em periodicidade bienal, mediante relatório consolidado aprovado pela Câmara dos Deputados.",
-      "mediante créditos adicionais abertos pela União em favor dos Estados e Municípios.",
-      "uma única vez por década, coincidindo com a revisão do censo demográfico oficial do País.",
-      "a cada quadrimestre, sem prejuízo da apuração final ao término do exercício financeiro."
+      "Caso ocorra frustração da receita efetivamente arrecadada em relação à receita estimada na LOA, o percentual mínimo de 12% ou 15% continuará incidindo sobre o valor nominal estimado inicialmente, vedada a adequação à receita efetivamente realizada.",
+      "Verificada diferença negativa no segundo quadrimestre do exercício, o Conselho de Saúde abrirá diretamente crédito adicional suplementar por resolução própria para recompor a dotação do Fundo de Saúde.",
+      "Na fixação inicial dos mínimos na LOA considera-se a receita estimada, compensando-se ao longo do exercício as diferenças entre receitas e despesas previstas e as efetivamente realizadas.",
+      "As diferenças entre a receita prevista e a efetivamente realizada somente são apuradas após o encerramento do exercício financeiro por ocasião do envio do Relatório Anual de Gestão em 30 de março, sem acompanhamento bimestral ou quadrimestral.",
+      "Caso a arrecadação efetiva de impostos supere a receita inicialmente estimada na LOA, o ente federativo fica obrigado apenas a cumprir o valor nominal fixado na abertura do orçamento, diferindo o ajuste percentual sobre o excesso de arrecadação para o exercício seguinte."
     ],
-    "gabarito": 4,
-    "comentario": "A alternativa correta reflete a sistemática de acompanhamento quadrimestral da LC nº 141/2012 (art. 23 / art. 36): eventuais diferenças entre a receita e a despesa previstas e as efetivamente realizadas que resultem no não atendimento dos percentuais mínimos serão apuradas a cada quadrimestre para correção ao longo do exercício (e, persistindo diferença ao final do ano, aplica-se a compensação no exercício imediatamente subsequente do art. 25)."
+    "gabarito": 2,
+    "comentario": "Excelente questão de execução orçamentária da saúde (art. 23 da LC nº 141/2012): na LOA usa-se a receita ESTIMADA, mas o cumprimento final do piso de 12%/15% incide sobre a receita EFETIVAMENTE REALIZADA no exercício (se arrecadar mais, tem de aplicar 12%/15% sobre o excesso ainda dentro do exercício; se arrecadar menos, o piso ajusta-se à receita realizada), apurando-se nos demonstrativos bimestrais/quadrimestrais e cabendo ao Conselho encaminhar indicações de medidas corretivas ao Chefe do Executivo (art. 41, jamais abrir crédito por resolução própria!)."
   },
   {
     "id": "MS-SUS-227",
     "edital": "ms403",
     "simulado": 5,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "LC nº 141/2012 — Produção de Insumos e Gestão do Sistema como ASPS (Art. 3º, IV, V e XII)",
+    "assunto": "LC nº 141/2012 — Análise Fina de Despesas Computáveis vs. Vedadas (Arts. 2º, 3º e 4º)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Nos termos do art. 3º da Lei Complementar nº 141/2012, atendidas as diretrizes do art. 2º, SÃO COMPUTÁVEIS como despesas com ações e serviços públicos de saúde (ASPS), EXCETO:",
+    "enunciado": "Um Município incluiu cinco despesas no demonstrativo de ASPS para comprovar o atingimento dos 15% constitucionais. À luz dos arts. 2º, 3º e 4º da Lei Complementar nº 141/2012, assinale a alternativa em que AMBAS as despesas citadas são LEGALMENTE COMPUTÁVEIS no mínimo constitucional.",
     "alternativas": [
-      "produção, aquisição e distribuição de insumos específicos dos serviços públicos de saúde, como vacinas e sangue.",
-      "gestão do sistema público de saúde e operação de unidades prestadoras de serviços públicos de saúde.",
-      "capacitação do pessoal de saúde do Sistema Único de Saúde e atenção integral e universal em todos os níveis.",
-      "preservação e correção do meio ambiente realizadas por órgãos públicos estaduais ou municipais não integrantes do SUS.",
-      "desenvolvimento científico e tecnológico e controle de qualidade promovidos por instituições do SUS."
+      "Atenção integral e universal à saúde em todos os níveis; e ações de atenção primária custeadas integralmente com recursos vinculados ao Fundo Estadual de Combate e Erradicação da Pobreza.",
+      "Produção, aquisição e distribuição de insumos específicos do SUS (imunobiológicos, sangue e hemoderivados); e gestão do sistema público e operação de unidades públicas de saúde.",
+      "Capacitação do pessoal de saúde do SUS; e remuneração de médicos peritos efetivos da Secretaria de Saúde designados em tempo integral para avaliar concessão de aposentadorias no instituto municipal de previdência.",
+      "Investimento na rede física do SUS para reforma de Unidades Básicas de Saúde; e pavimentação asfáltica e iluminação pública exclusiva da via de acesso principal ao pronto-socorro municipal.",
+      "Vigilância em saúde (epidemiológica e sanitária); e ações de assistência social voltadas ao acolhimento institucional de idosos acamados mantidas pelo Fundo Municipal de Assistência Social."
     ],
-    "gabarito": 3,
-    "comentario": "A alternativa correta identifica a exceção (despesa VEDADA pelo art. 4º, inciso VI, da LC nº 141/2012): preservação e correção do meio ambiente realizadas pelos órgãos de meio ambiente dos entes da Federação ou por entidades não governamentais NÃO são ASPS! As quatro primeiras alternativas reproduzem despesas expressamente admitidas nos incisos II, III, IV, V e XII do art. 3º da LC nº 141/2012."
+    "gabarito": 1,
+    "comentario": "Formato clássico de pares ('ambas computáveis') onde 4 opções misturam 1 certa com 1 pegadinha vedada do art. 4º da LC nº 141/2012! Na correta: art. 3º, V e XII. Nas erradas: médico da saúde atuando em perícia previdenciária do RPPS = atividade alheia à saúde (vedado pelo art. 4º, II); pavimentação/iluminação de acesso ao pronto-socorro = obra de infraestrutura que beneficia a rede (vedado pelo art. 4º, VIII); acolhimento da assistência social = vedado pelo art. 4º, VII; e ASPS custeadas com recursos vinculados a fundos específicos distintos da saúde (como Fundo de Combate à Pobreza!) = expressamente vedado pelo art. 4º, IX!"
   },
   {
     "id": "MS-SUS-228",
     "edital": "ms403",
     "simulado": 5,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "LC nº 141/2012 — Conteúdo Obrigatório do Relatório Quadrimestral (Art. 36, I a III)",
+    "assunto": "LC nº 141/2012 — Estrutura e Rito Completo do Art. 36 (RDQA e RAG)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Conforme o art. 36, incisos I, II e III, da Lei Complementar nº 141/2012, o relatório detalhado referente ao quadrimestre anterior elaborado pelo gestor do SUS em cada ente da Federação deverá conter, no mínimo, as seguintes informações:",
+    "enunciado": "Sobre o relatório quadrimestral e o Relatório de Gestão anual disciplinados no art. 36 (caput e §§ 1º a 5º) da Lei Complementar nº 141/2012, informe se é verdadeiro (V) ou falso (F):\n\n( ) O relatório detalhado referente ao quadrimestre anterior conterá, no mínimo, montante e fonte dos recursos aplicados no período, auditorias realizadas ou em fase de execução com suas recomendações e determinações, e oferta e produção de serviços públicos na rede própria, contratada e conveniada, cotejando esses dados com os indicadores de saúde da população.\n( ) Os entes da Federação deverão encaminhar a Programação Anual de Saúde ao respectivo Conselho de Saúde, para aprovação, antes da data de encaminhamento da lei de diretrizes orçamentárias do exercício correspondente.\n( ) O modelo padronizado do relatório quadrimestral será aprovado pelo Conselho Nacional de Saúde, cabendo aos Conselhos Estaduais e Municipais aprovar variações simplificadas que suprimam o cotejo com indicadores epidemiológicos nos pequenos Municípios.\n( ) O gestor do SUS apresentará, até o final dos meses de maio, setembro e fevereiro, em audiência pública na Casa Legislativa do respectivo ente da Federação, o relatório detalhado referente ao quadrimestre anterior.\n\nA sequência correta é:",
     "alternativas": [
-      "valores gastos com aposentadorias de servidores inativos; volume de merenda escolar distribuída na rede pública; e orçamento das obras de pavimentação urbana.",
-      "montante e fonte dos recursos; auditorias realizadas e recomendações; e produção cotejada com indicadores.",
-      "demonstrativo de lucros das operadoras de planos de saúde suplementar; cadastro de consultórios particulares; e folha de pagamento da secretaria de educação.",
-      "índice de aprovação eleitoral do chefe do Executivo; receita total arrecadada com pedágios estaduais; e número de processos judiciais trabalhistas arquivados.",
-      "relação nominal de todos os pacientes atendidos na rede básica; declaração de imposto de renda dos dirigentes hospitalares; e balanço comercial das farmácias privadas."
+      "V - F - F - V.",
+      "V - F - V - V.",
+      "V - V - V - F.",
+      "V - V - F - V.",
+      "F - V - F - V."
     ],
-    "gabarito": 1,
-    "comentario": "A alternativa correta reproduz exatamente os três incisos do caput do art. 36 da LC nº 141/2012 (conteúdo mínimo obrigatório do RDQA): I - montante e fonte dos recursos aplicados no período; II - auditorias realizadas ou em fase de execução no período e suas recomendações e determinações; e III - oferta e produção de serviços públicos na rede assistencial própria, contratada e conveniada, cotejando esses dados com os indicadores de saúde da população em seu âmbito de atuação."
+    "gabarito": 3,
+    "comentario": "Olhe o 2º e o 3º itens! O 2º item reproduz literalmente o § 2º do art. 36 da LC nº 141/2012 (Programação Anual de Saúde encaminhada ao Conselho de Saúde para aprovação ANTES da data de encaminhamento da LDO do exercício correspondente — dispositivo raríssimo e muito cobrado em nível superior!). Já o 3º item é FALSO porque o § 4º do art. 36 prevê modelo padronizado aprovado pelo CNS (admitindo apenas modelo simplificado também aprovado pelo CNS para municípios < 50 mil hab., JAMAIS aprovado por CMS/CES para suprimir os incisos mínimos legais do caput!)."
   },
   {
     "id": "MS-SUS-229",
     "edital": "ms403",
     "simulado": 5,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "LC nº 141/2012 — Indicação de Medidas Corretivas pelo Conselho de Saúde (Art. 41)",
+    "assunto": "LC nº 141/2012 — Prerrogativas de Controle Social e Transparência (Arts. 31, 36, 41 e 42)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Nos termos do art. 41 da Lei Complementar nº 141/2012, os Conselhos de Saúde, no âmbito de suas atribuições, avaliarão a cada quadrimestre o relatório consolidado do resultado da execução orçamentária e financeira no âmbito da saúde e o relatório do gestor, e:",
+    "enunciado": "Considerando as atribuições fiscalizatórias dos Conselhos de Saúde e os deveres do Poder Executivo na Lei Complementar nº 141/2012 (arts. 31, 36, 41 e 42), analise as afirmativas:\n\nI. Os Conselhos de Saúde avaliarão a cada quadrimestre o relatório consolidado do resultado da execução orçamentária e financeira no âmbito da saúde e o relatório do gestor da saúde sobre a repercussão da execução da LC nº 141/2012 nas condições de saúde e na qualidade dos serviços prestados à população.\nII. A partir dessa avaliação quadrimestral, os Conselhos de Saúde encaminharão ao Chefe do Poder Executivo do respectivo ente da Federação as indicações para que sejam adotadas as medidas corretivas necessárias.\nIII. Os registros contábeis e os demonstrativos gerenciais, mensais e atualizados, relativos aos recursos repassados e recebidos à conta do Fundo de Saúde e às despesas pagas ficarão permanentemente à disposição dos Conselhos de Saúde e dos órgãos de controle interno e externo, no âmbito das respectivas competências.\nIV. Na hipótese de o Chefe do Poder Executivo não acolher as medidas corretivas indicadas no quadrimestre, o art. 41 autoriza o Conselho de Saúde a sustar diretamente a execução da Lei Orçamentária Anual na parte referente a contratos administrativos.\n\nEstão corretas:",
     "alternativas": [
-      "substituirão o Tribunal de Contas no julgamento definitivo das contas de governo do Prefeito ou Governador, aplicando multas pecuniárias pessoais.",
-      "decretarão diretamente o bloqueio judicial imediato das contas do Tesouro estadual ou municipal sem comunicação ao Poder Executivo ou ao Ministério Público.",
-      "encaminharão ao Chefe do Poder Executivo do respectivo ente da Federação as indicações para que sejam adotadas as medidas corretivas necessárias.",
-      "limitar-se-ão a arquivar o relatório quadrimestral para apreciação conjunta apenas ao final do quarto ano de vigência do Plano Plurianual.",
-      "poderão exonerar o Secretário de Saúde e nomear um interventor provisório indicado pela Comissão Intergestores Bipartite no prazo de quinze dias."
+      "I, III e IV, apenas.",
+      "I, II, III e IV.",
+      "I e II, apenas.",
+      "II, III e IV, apenas.",
+      "I, II e III, apenas."
     ],
-    "gabarito": 2,
-    "comentario": "A alternativa correta reproduz a literalidade do art. 41 da LC nº 141/2012: os Conselhos de Saúde avaliam a cada quadrimestre o relatório consolidado da execução orçamentária e financeira e o relatório do gestor da saúde sobre a repercussão da execução da lei nas condições de saúde e na qualidade dos serviços, encaminhando ao Chefe do Poder Executivo do respectivo ente as indicações para que sejam adotadas as medidas corretivas necessárias."
+    "gabarito": 4,
+    "comentario": "I e II reproduzem literalmente o art. 41 da LC nº 141/2012, e III reproduz literalmente o art. 42 da mesma Lei Complementar! O item IV extrapola os poderes constitucionais e legais do Conselho de Saúde (sustação de contrato é prerrogativa constitucional do Congresso/Legislativo no controle externo, art. 71, § 1º, CF, cabendo ao Conselho representar ao Ministério Público e ao Tribunal de Contas)."
   },
   {
     "id": "MS-SUS-230",
     "edital": "ms403",
     "simulado": 5,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "LC nº 141/2012 — Regras de Transferências Voluntárias Adicionais entre Entes (Art. 20 e Art. 21)",
+    "assunto": "LC nº 141/2012 — Transferências Estaduais Regulares e Voluntárias aos Municípios (Arts. 19 a 21)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "De acordo com os arts. 20 e 21 da Lei Complementar nº 141/2012, no que concerne às transferências dos Estados para os Municípios destinadas a financiar ações e serviços públicos de saúde, é correto afirmar que:",
+    "enunciado": "A respeito das transferências de recursos de saúde dos Estados para os Municípios disciplinadas nos arts. 19, 20 e 21 da Lei Complementar nº 141/2012, assinale a alternativa correta.",
     "alternativas": [
-      "serão feitas diretamente aos Fundos Municipais, regular e automaticamente, conforme critérios aprovados pelo CES.",
-      "dependerão obrigatoriamente de celebração de convênio individualizado para cada unidade básica de saúde, vedada a modalidade fundo a fundo na esfera estadual.",
-      "poderão ser suspensas discricionariamente pelo Governador em anos eleitorais independentemente dos critérios técnicos pactuados na CIB.",
-      "ficam condicionadas à renúncia pelo Município das parcelas recebidas do Fundo Nacional de Saúde para evitar sobreposição de fontes de financiamento.",
-      "serão depositadas na conta única do Tesouro municipal para livre aplicação em obras de infraestrutura, sem vinculação ao Fundo Municipal de Saúde."
+      "As transferências regulares para ASPS fazem-se diretamente aos Fundos Municipais, de forma regular e automática, segundo critérios pactuados na CIB e aprovados pelo CES, admitidas ainda transferências voluntárias por convênios ou outros instrumentos.",
+      "As transferências regulares e automáticas dos Estados para os Municípios independem de aprovação do Conselho Estadual de Saúde, bastando resolução da Comissão Intergestores Bipartite publicada até trinta dias antes do encaminhamento da LDO estadual.",
+      "Todas as transferências financeiras dos Estados para os Municípios na área da saúde devem ocorrer exclusivamente na modalidade fundo a fundo, tendo o art. 21 da LC nº 141/2012 revogado a possibilidade de celebração de convênios voluntários ou consórcios entre esses entes.",
+      "Para receber transferências fundo a fundo estaduais nos termos do art. 20, o Município deverá depositar contrapartida específica adicional de quinze por cento em conta vinculada administrada pela Secretaria Estadual de Saúde.",
+      "Os recursos estaduais transferidos aos Municípios na modalidade fundo a fundo deixam de compor a apuração do mínimo de 12% do Estado transferidor, passando a integrar exclusivamente a comprovação do mínimo de 15% do Município recebedor."
     ],
     "gabarito": 0,
-    "comentario": "A alternativa correta reflete o art. 20 da LC nº 141/2012: as transferências dos Estados para os Municípios destinadas a financiar ações e serviços públicos de saúde serão realizadas diretamente aos Fundos Municipais de Saúde, de forma regular e automática, em conformidade com os critérios de transferência aprovados pelo respectivo Conselho de Saúde (e pactuados na CIB, art. 19), admitindo-se ainda transferências adicionais conforme o art. 21."
+    "comentario": "Leitura completa e precisa dos arts. 19, 20, 21 e 22 da LC nº 141/2012: (1) a regra geral das transferências estaduais de rateio é fundo a fundo, regular e automática, pactuada na CIB e aprovada pelo CES (arts. 19 e 20); (2) MAS o art. 21 prevê expressamente que os Estados e os Municípios que estabelecerem consórcios ou outras formas legais de cooperativismo (como convênios/transferências voluntárias adicionais para execução conjunta) poderão remanejar entre si parcelas de recursos!; (3) o recurso estadual transferido conta no mínimo de 12% DO ESTADO (origem da receita tributária, art. 18/19), e NÃO no mínimo próprio de 15% do Município recebedor (art. 10); e (4) o art. 22 veda contrapartida adicional específica."
   },
   {
     "id": "MS-PORT-041",
@@ -7800,570 +7800,570 @@ window.BANCO_MS403 = [
     "edital": "ms403",
     "simulado": 6,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.080/1990 — Vedação de Transferência Fora do Plano de Saúde (Art. 36, § 2º)",
+    "assunto": "Lei nº 8.080/1990 — Planejamento, Orçamento e Exceção de Transferência (Arts. 36 a 38)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia / AOCP)",
-    "enunciado": "De acordo com o art. 36, § 2º, da Lei nº 8.080/1990, no âmbito do planejamento e do orçamento do Sistema Único de Saúde, é vedada a transferência de recursos para o financiamento de ações não previstas nos planos de saúde:",
+    "enunciado": "Sobre o planejamento e o orçamento do Sistema Único de Saúde disciplinados nos arts. 36, 37 e 38 da Lei nº 8.080/1990, assinale a alternativa correta.",
     "alternativas": [
-      "salvo mediante autorização prévia da maioria absoluta do Senado Federal em caráter extraordinário.",
-      "exceto em situações emergenciais ou de calamidade pública, na área de saúde.",
-      "salvo para custear obras de infraestrutura urbana vinculadas a programas estaduais de mobilidade.",
-      "exceto quando houver sobra orçamentária apurada no último bimestre do exercício financeiro municipal.",
-      "sem qualquer ressalva legal, ainda que o ente federativo decrete estado de calamidade pública na área de saúde."
+      "É vedada a transferência de recursos para o financiamento de ações não previstas nos planos de saúde, exceto mediante pactuação extraordinária na Comissão Intergestores Tripartite homologada pelo Ministério da Saúde, cabendo a esta comissão fixar as diretrizes nacionais dos planos.",
+      "É vedada a transferência para ações não previstas nos planos de saúde, exceto em emergências ou calamidade pública na área de saúde, cabendo ao CNS fixar as diretrizes dos planos.",
+      "O Conselho Nacional de Saúde estabelecerá as diretrizes gerais dos planos de saúde a cada quatro anos, ficando vedada qualquer transferência de recursos para ações não previstas nos planos, inclusive em situações emergenciais, sem prévia abertura de crédito extraordinário pelo Legislativo local.",
+      "Os planos de saúde serão a base das atividades e programações de cada nível de direção do SUS, admitindo-se a concessão de auxílios ou subvenções a entidades privadas filantrópicas e lucrativas desde que submetidos ao sistema de auditoria do Ministério da Saúde.",
+      "O processo de planejamento e orçamento do SUS será ascendente, do nível local até o federal, ouvidos os respectivos órgãos deliberativos, ficando autorizada a transferência fundo a fundo para ações fora do plano municipal sempre que houver superávit financeiro apurado no quadrimestre anterior."
     ],
     "gabarito": 1,
-    "comentario": "A alternativa correta reproduz a literalidade do art. 36, § 2º, da Lei nº 8.080/1990: é vedada a transferência de recursos para o financiamento de ações não previstas nos planos de saúde, EXCETO em situações emergenciais ou de calamidade pública, na área de saúde. É uma das exceções literais mais cobradas em provas de legislação do SUS. As demais negam a exceção legal ou inventam ressalvas inexistentes."
+    "comentario": "Combinação clássica dos arts. 36 (§ 2º), 37 e 38 da Lei nº 8.080/1990: a única exceção legal à vedação de transferência para ações não previstas nos planos de saúde são 'situações emergenciais ou de calamidade pública, na área de saúde' (não basta pactuação na CIT nem superávit quadrimestral, e a lei não exige crédito extraordinário prévio local como condição do art. 36 § 2º); quem estabelece as diretrizes para elaboração dos planos é o CNS (art. 37, não a CIT); e o art. 38 proíbe terminantemente auxílios ou subvenções a instituições privadas COM FINS LUCRATIVOS."
   },
   {
     "id": "MS-SUS-087",
     "edital": "ms403",
     "simulado": 6,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "LC nº 141/2012 — Percentuais Mínimos de Aplicação (Arts. 6º e 7º)",
+    "assunto": "LC nº 141/2012 — Bases de Cálculo de Estados, DF e Municípios (Arts. 6º a 9º)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia / AOCP)",
-    "enunciado": "De acordo com os arts. 6º e 7º da Lei Complementar nº 141/2012, os Estados e os Municípios devem aplicar anualmente em ações e serviços públicos de saúde (ASPS), no mínimo, os seguintes percentuais sobre a arrecadação dos impostos e transferências constitucionais previstos na norma:",
+    "enunciado": "A respeito dos percentuais mínimos e das bases de cálculo estabelecidos nos arts. 6º a 9º da Lei Complementar nº 141/2012 para os Estados, o Distrito Federal e os Municípios, informe se é verdadeiro (V) ou falso (F):\n\n( ) Os Estados aplicarão, anualmente, em ASPS, no mínimo 12% da arrecadação dos impostos do art. 155 e das transferências dos arts. 157 e 159 (I, 'a', e II) da CF/88, deduzidas as parcelas que forem transferidas aos respectivos Municípios.\n( ) Os Municípios aplicarão, anualmente, em ASPS, no mínimo 15% da arrecadação dos impostos do art. 156 e dos recursos de que tratam o art. 158 e a alínea 'b' do inciso I do caput e o § 3º do art. 159, todos da CF/88.\n( ) O Distrito Federal aplicará, anualmente, em ASPS, no mínimo 15% do produto da arrecadação direta dos impostos que não possam ser segregados em base estadual e em base municipal.\n( ) Está compreendida na base de cálculo dos percentuais dos Estados, do DF e dos Municípios qualquer compensação financeira proveniente de impostos e transferências constitucionais previstos no art. 198, § 2º, II e III, da CF/88, bem como a dívida ativa, a multa e os juros de mora decorrentes dos impostos.\n\nA sequência correta é:",
     "alternativas": [
-      "15% pelos Estados (deduzidas as parcelas transferidas aos Municípios) e 12% pelos Municípios.",
-      "12% pelos Estados (deduzidas as parcelas transferidas aos Municípios) e 15% pelos Municípios.",
-      "10% pelos Estados sobre a Receita Corrente Líquida e 12% pelos Municípios sobre tributos próprios.",
-      "12% pelos Estados incidentes sobre o ICMS estadual e 15% pelos Municípios incidentes sobre o IPTU.",
-      "18% pelos Estados sobre a arrecadação tributária bruta e 25% pelos Municípios sobre impostos locais."
+      "V - F - V - V.",
+      "V - V - F - V.",
+      "V - V - V - F.",
+      "F - V - F - V.",
+      "V - F - F - V."
     ],
     "gabarito": 1,
-    "comentario": "A alternativa correta reproduz os arts. 6º e 7º da LC nº 141/2012 (c/c art. 198, § 2º, II e III, da CF/88): Estados aplicam no mínimo 12% da arrecadação dos impostos do art. 155 e transferências dos arts. 157 e 159, I, 'a' e II, deduzidas as parcelas transferidas aos Municípios; e Municípios aplicam no mínimo 15% dos impostos do art. 156 e transferências constitucionais. As demais invertem percentuais, trazem índices da educação (18%/25%) ou restringem a base de cálculo a um único imposto."
+    "comentario": "A sequência correta é V - V - F - V. O 3º item traz a pegadinha clássica do art. 8º da LC nº 141/2012: sobre o produto da arrecadação direta dos impostos que NÃO possam ser segregados em base estadual e em base municipal, o Distrito Federal aplica no mínimo 12% (DOZE por cento), e não 15%! Os itens 1º, 2º e 4º reproduzem fielmente os arts. 6º, 7º e 9º."
   },
   {
     "id": "MS-SUS-088",
     "edital": "ms403",
     "simulado": 6,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "LC nº 141/2012 — Compensação por Aplicação Abaixo do Mínimo (Art. 25)",
+    "assunto": "LC nº 141/2012 — Não Atendimento do Mínimo, Compensação e Condicionamento (Arts. 25 e 26)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia / AOCP)",
-    "enunciado": "Segundo o art. 25 da Lei Complementar nº 141/2012, eventual diferença que implique o não atendimento, em determinado exercício, dos recursos mínimos previstos para ações e serviços públicos de saúde deverá ser:",
+    "enunciado": "Sobre o regime aplicável quando Estado, Distrito Federal ou Município deixa de aplicar, em determinado exercício financeiro, o montante mínimo constitucional em ações e serviços públicos de saúde (arts. 25 e 26 da LC nº 141/2012), assinale a alternativa correta.",
     "alternativas": [
-      "dispensada de reposição caso o ente federativo demonstre déficit primário decorrente de queda na arrecadação de impostos no exercício seguinte.",
-      "compensada mediante redução equivalente no percentual constitucional mínimo vinculado à manutenção e desenvolvimento do ensino público.",
-      "parcelada em até sessenta prestações mensais junto ao Fundo Nacional de Saúde, mediante acordo homologado na Comissão Intergestores Tripartite.",
-      "acrescida ao montante mínimo a ser aplicado no exercício imediatamente subsequente, sem prejuízo do percentual mínimo devido naquele exercício.",
-      "convertida em multa pecuniária recolhida à conta única do Tesouro Nacional, sem obrigatoriedade de aplicação vinculada à área da saúde."
+      "O descumprimento do percentual mínimo acarreta a retenção proporcional das transferências fundo a fundo do Fundo Nacional de Saúde destinadas à média e alta complexidade até que o ente deposite a diferença apurada em conta específica.",
+      "O valor correspondente à diferença não aplicada poderá ser abatido pelo excedente percentual eventualmente aplicado acima do piso constitucional no exercício imediatamente anterior, desde que certificado pelo Tribunal de Contas competente.",
+      "Constatada a diferença a menor no fechamento do exercício, a União deduzirá automaticamente o montante das cotas do FPE ou FPM e o recolherá ao Fundo Nacional de Saúde para execução federal direta no território inadimplente.",
+      "A diferença será acrescida ao mínimo do exercício imediatamente subsequente, sem prejuízo do piso daquele ano, sujeitando-se o ente ao condicionamento de transferências constitucionais.",
+      "Eventual diferença não aplicada poderá ser compensada ao longo dos dois exercícios financeiros subsequentes, em parcelas iguais, ficando suspensas apenas as transferências voluntárias da União caso o ente não regularize a primeira parcela."
     ],
     "gabarito": 3,
-    "comentario": "A alternativa correta reproduz a literalidade do art. 25 da LC nº 141/2012: eventual diferença que implique o não atendimento dos recursos mínimos em determinado exercício deverá ser acrescida ao montante mínimo a ser aplicado no exercício imediatamente subsequente, sem prejuízo do mínimo devido naquele exercício. As demais criam perdão, compensação vedada com educação, desvinculação da saúde ou parcelamento inexistente."
+    "comentario": "Veja a diferença de nível: todos os 4 distratores soam como regras fiscais plausíveis! Pela LC nº 141/2012 (arts. 25 e 26): (1) a compensação ocorre integralmente no exercício IMEDIATAMENTE SUBSEQUENTE (não em 2 exercícios); (2) não se podem reter transferências fundo a fundo do SUS (vedado pelo art. 22); (3) não existe compensação com superávit/excedente do ano anterior (princípio da anualidade); e (4) o condicionamento do FPE/FPM do art. 26 direciona a parcela condicionada para aplicação no PRÓPRIO Fundo de Saúde do ente inadimplente (e não para o FNS!)."
   },
   {
     "id": "MS-SUS-089",
     "edital": "ms403",
     "simulado": 6,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.080/1990 — Privacidade de Mulheres Vítimas de Violência (Art. 7º, parágrafo único)",
+    "assunto": "Lei nº 8.080/1990 — Atendimento a Mulheres Vítimas de Violência (Art. 7º, XIV e parágrafo único)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia / AOCP)",
-    "enunciado": "Nos termos do art. 7º, parágrafo único, da Lei nº 8.080/1990 (incluído pela Lei nº 14.847/2024), para os efeitos do inciso XIV do mesmo artigo, às mulheres vítimas de qualquer tipo de violência atendidas no âmbito do SUS, na rede própria ou conveniada, é assegurado:",
+    "enunciado": "Considerando o art. 7º, inciso XIV e parágrafo único, da Lei nº 8.080/1990 (com as redações dadas pelas Leis nº 13.427/2017 e nº 14.847/2024), analise as afirmativas sobre o atendimento às mulheres e vítimas de violência no âmbito do SUS:\n\nI. Constitui princípio do SUS a organização de atendimento público específico e especializado para mulheres e vítimas de violência doméstica em geral, que garanta, entre outros, atendimento, acompanhamento psicológico e cirurgias plásticas reparadoras.\nII. Para os efeitos do inciso XIV, as mulheres vítimas de qualquer tipo de violência têm o direito de serem acolhidas e atendidas nos serviços de saúde prestados no âmbito do SUS, na rede própria ou conveniada, em local e ambiente que garantam sua privacidade e a restrição do acesso de terceiros não autorizados, em especial o do agressor.\nIII. A restrição de acesso de terceiros e a realização de cirurgias plásticas reparadoras previstas no art. 7º aplicam-se especificamente aos casos de violência doméstica e familiar tipificados na Lei Maria da Penha, exigindo comunicação policial prévia para habilitação hospitalar.\n\nEstá correto o que se afirma em:",
     "alternativas": [
-      "o compartilhamento imediato do prontuário clínico com os familiares e o suposto agressor para fins de mediação extrajudicial obrigatória.",
-      "o acolhimento em local e ambiente que garantam sua privacidade e a restrição do acesso de terceiros não autorizados, em especial o do agressor.",
-      "o encaminhamento prévio a delegacias especializadas de atendimento à mulher antes da realização de triagem clínica em prontos-socorros públicos.",
-      "a garantia de privacidade ambiental condicionada à apresentação de boletim de ocorrência policial ou medida protetiva judicial vigente.",
-      "o atendimento sigiloso restrito aos hospitais de referência estadual da rede própria, excluídas as unidades privadas conveniadas ou contratadas."
+      "II e III, apenas.",
+      "I, apenas.",
+      "I e II, apenas.",
+      "II, apenas.",
+      "I, II e III."
     ],
-    "gabarito": 1,
-    "comentario": "A alternativa correta reproduz o art. 7º, parágrafo único, da Lei nº 8.080/1990 (Lei nº 14.847/2024): mulheres vítimas de qualquer tipo de violência têm direito de serem acolhidas e atendidas nos serviços do SUS, na rede própria ou conveniada, em local e ambiente que garantam sua privacidade e a restrição do acesso de terceiros não autorizados, em especial o do agressor, sem exigência de boletim de ocorrência prévio."
+    "gabarito": 2,
+    "comentario": "As afirmativas I e II reproduzem com exatidão o inciso XIV e o parágrafo único do art. 7º da Lei nº 8.080/1990. A afirmativa III falha em dois pontos sutis frente ao parágrafo único (incluído pela Lei nº 14.847/2024): o texto legal assegura expressamente o direito às mulheres vítimas de 'QUALQUER TIPO DE VIOLÊNCIA' (não apenas violência doméstica e familiar!) e não condiciona o acolhimento ou procedimentos à apresentação prévia de registro policial."
   },
   {
     "id": "MS-SUS-090",
     "edital": "ms403",
     "simulado": 6,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.142/1990 — Critérios de Transferência (Art. 3º)",
+    "assunto": "Lei nº 8.142/1990 e Lei nº 8.080/1990 — Critérios de Repasse (Art. 3º da Lei 8.142 c/c Art. 35 da Lei 8.080)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia / AOCP)",
-    "enunciado": "Segundo a redação literal do art. 3º, § 1º, da Lei nº 8.142/1990 (em remissão à regra transitória originalmente contida no § 1º do art. 35 da Lei nº 8.080/1990), enquanto não fosse regulamentada a aplicação dos critérios do art. 35 da Lei Orgânica da Saúde, seria utilizado para o repasse de recursos exclusivamente o critério:",
+    "enunciado": "Sobre as regras de distribuição e repasse de recursos previstas no art. 3º da Lei nº 8.142/1990 em articulação com o art. 35 da Lei nº 8.080/1990, assinale a alternativa correta.",
     "alternativas": [
-      "da arrecadação proporcional do Imposto sobre Produtos Industrializados (IPI) e do ICMS registrada no exercício anterior.",
-      "da extensão territorial em quilômetros quadrados combinada com a densidade demográfica da respectiva região metropolitana.",
-      "do quociente da divisão dos recursos pelo número de habitantes do ente beneficiário, independentemente de procedimento prévio.",
-      "do Produto Interno Bruto (PIB) per capita apurado anualmente pelo órgão oficial de estatística em cada unidade federativa.",
-      "do quantitativo de leitos hospitalares privados conveniados e de unidades de terapia intensiva em funcionamento no território."
+      "Enquanto o art. 3º, § 2º, da Lei nº 8.142/1990 destina pelo menos 70% dos recursos do inciso IV do art. 2º aos Estados para financiamento da média e alta complexidade regional, os 30% restantes destinam-se exclusivamente ao custeio da atenção básica municipal.",
+      "Destinam-se pelo menos 70% aos Municípios e o restante aos Estados, podendo os Municípios constituir consórcio para ações de saúde e remanejar entre si parcelas desses recursos.",
+      "Na combinação de critérios técnicos prevista no art. 35 da Lei nº 8.080/1990, metade dos recursos é vinculada obrigatoriamente ao desempenho econômico-financeiro do período anterior e a outra metade à extensão territorial ponderada pelo índice de desenvolvimento humano.",
+      "Os Municípios podem estabelecer consórcio público de saúde para gerir ações regionais, hipótese em que o percentual mínimo municipal do art. 3º, § 2º, da Lei nº 8.142/1990 passa a ser transferido diretamente ao Estado para administração centralizada do consórcio.",
+      "Os recursos referidos no inciso IV do art. 2º da Lei nº 8.142/1990 destinam-se, na proporção fixa de 75% aos Municípios e 25% aos Estados e ao Distrito Federal, vedado o remanejamento intergovernamental direto de parcelas entre Municípios consorciados sem prévia anuência do FNS."
     ],
-    "gabarito": 2,
-    "comentario": "A alternativa correta reflete a remissão literal do art. 3º, § 1º, da Lei nº 8.142/1990 ao antigo § 1º do art. 35 da Lei nº 8.080/1990 (posteriormente revogado pela LC nº 141/2012, mas ainda cobrado na literalidade da Lei nº 8.142/1990): critério populacional — quociente da divisão pelo número de habitantes, independentemente de qualquer procedimento prévio. As demais trazem critérios estranhos ao texto legal."
+    "gabarito": 1,
+    "comentario": "A alternativa correta integra literalmente os §§ 2º e 3º do art. 3º da Lei nº 8.142/1990: pelo menos 70% (e não proporção fixa de 75%, nem 70% aos Estados!) aos Municípios, afetando-se o restante aos Estados, e possibilidade expressa de os Municípios estabelecerem consórcio para execução de ações e serviços de saúde, remanejando entre si parcelas dos recursos do inciso IV do art. 2º."
   },
   {
     "id": "MS-SUS-231",
     "edital": "ms403",
     "simulado": 6,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.080/1990 — Dever do Estado, Redução de Riscos e Corresponsabilidade (Art. 2º)",
+    "assunto": "Lei nº 8.080/1990 — Direito Fundamental, Dever do Estado e Corresponsabilidade Social (Art. 2º)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Nos termos literais do art. 2º, §§ 1º e 2º, da Lei nº 8.080/1990, o dever do Estado de garantir a saúde consiste na formulação e execução de políticas econômicas e sociais que visem:",
+    "enunciado": "Compare a literalidade do art. 2º (caput e §§ 1º e 2º) da Lei nº 8.080/1990 com o art. 196 da Constituição Federal de 1988:\n\nI. Nos termos do art. 2º, caput, da Lei nº 8.080/1990, a saúde é um direito fundamental do ser humano, devendo o Estado prover as condições indispensáveis ao seu pleno exercício.\nII. Tanto o art. 196 da CF/88 quanto o art. 2º, § 1º, da Lei nº 8.080/1990 referem-se a políticas sociais e econômicas que visem à 'redução' do risco de doença e de outros agravos, e não à sua 'eliminação'.\nIII. Nos termos do art. 2º, § 2º, da Lei nº 8.080/1990, o dever do Estado não exclui o das pessoas, da família, das empresas e da sociedade.\nIV. Em razão da corresponsabilidade das empresas prevista no § 2º do art. 2º, os empregadores privados ficam obrigados por lei a custear plano suplementar de saúde antes de encaminhar seus empregados à rede pública do SUS.\n\nEstão corretas:",
     "alternativas": [
-      "à redução de riscos de doenças e de outros agravos e ao acesso universal e igualitário às ações e serviços, não excluindo o dever das pessoas, da família, das empresas e da sociedade.",
-      "à garantia de seguro privado subvencionado pelo Tesouro Nacional, transferindo às empresas privadas o dever originário e exclusivo de promoção da saúde coletiva.",
-      "à eliminação absoluta de todas as doenças infecciosas e crônicas e ao acesso seletivo por faixa etária, excluindo qualquer responsabilidade da família e das empresas.",
-      "à substituição integral da iniciativa privada na assistência médica e ao acesso gratuito restrito aos trabalhadores com vínculo formal no regime geral de previdência.",
-      "à concentração de políticas assistenciais curativas em centros hospitalares regionais, dispensada a formulação de políticas econômicas e sociais preventivas."
+      "I, III e IV, apenas.",
+      "II e III, apenas.",
+      "I, II, III e IV.",
+      "I e II, apenas.",
+      "I, II e III, apenas."
     ],
-    "gabarito": 0,
-    "comentario": "A alternativa correta reproduz os §§ 1º e 2º do art. 2º da Lei nº 8.080/1990 com duas pegadinhas clássicas de prova: a lei fala em REDUÇÃO (e não eliminação!) de riscos de doenças e outros agravos, e o dever do Estado NÃO exclui o das pessoas, da família, das empresas e da sociedade."
+    "gabarito": 4,
+    "comentario": "I, II e III são clássicos absolutos de literalidade (art. 2º, caput e §§ 1º e 2º, da Lei nº 8.080/1990 + art. 196 da CF/88). O item IV distorce o § 2º do art. 2º: a corresponsabilidade sanitária/social das pessoas, família, empresas e sociedade (ex.: cumprir normas de saúde do trabalhador, vigilância sanitária, prevenção) jamais cria condição prévia de esgotamento de plano privado nem restringe a universalidade e gratuidade do acesso ao SUS!"
   },
   {
     "id": "MS-SUS-232",
     "edital": "ms403",
     "simulado": 6,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.080/1990 — Divulgação de Informações e Proteção de Dados na Telessaúde (Art. 26-A e Art. 26-G)",
+    "assunto": "Lei nº 8.080/1990 — Princípios Expressos da Telessaúde e Proteção de Dados (Arts. 26-A a 26-G)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "De acordo com os arts. 26-A e 26-G da Lei nº 8.080/1990 (incluídos pela Lei nº 14.510/2022), a prestação de serviços de telessaúde no Brasil deve observar expressamente princípios como confidencialidade de dados, promoção da universalização do acesso e:",
+    "enunciado": "Nos termos do art. 26-A da Lei nº 8.080/1990 (incluído pela Lei nº 14.510/2022), a telessaúde obedecerá a nove princípios expressos. Assinale a alternativa em que TODOS os itens correspondem literalmente a princípios listados nos incisos I a IX do art. 26-A.",
     "alternativas": [
-      "dispensa do consentimento informado do paciente quando o atendimento remoto ocorrer em unidade pública da atenção primária.",
-      "obrigatoriedade de gravação pública em vídeo das consultas remotas com acesso aberto aos órgãos de controle social locais.",
-      "proibição de emissão de receitas digitais e atestados eletrônicos durante atendimentos prestados por meio de telessaúde.",
-      "estrita observância das atribuições legais de cada profissão e das normas da Lei Geral de Proteção de Dados Pessoais (LGPD).",
-      "restrição da responsabilidade digital do profissional ao município onde o paciente estiver fisicamente localizado no momento da chamada."
+      "Liberdade irrestrita de atuação interprofissional independentemente das atribuições legais de cada profissão; direito de recusa exclusivo do profissional de saúde; gratuidade obrigatória também nos serviços privados não conveniados; e responsabilidade civil objetiva da plataforma.",
+      "Autonomia profissional; consentimento livre e informado; direito de recusa com garantia do presencial sempre que solicitado; dignidade e valorização profissional; assistência segura e com qualidade; confidencialidade; universalização do acesso; observância das atribuições legais; e responsabilidade digital.",
+      "Prioridade de atendimento remoto para Municípios sem cobertura hospitalar; gravação audiovisual compulsória arquivada por vinte anos no Conselho Regional; consentimento livre do paciente; e dispensa das exigências da LGPD nos atendimentos de urgência.",
+      "Autonomia do profissional de saúde, exceto na primeira consulta; consentimento informado por escritura ou assinatura ICP-Brasil obrigatória do paciente; substituição progressiva das consultas ambulatoriais presenciais; e centralização federal dos prontuários.",
+      "Obrigatoriedade preferencial na triagem da atenção especializada; consentimento tácito do paciente no agendamento; autonomia plena do gestor sobre a escolha da modalidade; confidencialidade compartilhada; e territorialidade estrita da inscrição profissional."
     ],
-    "gabarito": 3,
-    "comentario": "A alternativa correta combina os princípios do art. 26-A (confidencialidade, consentimento livre e informado, estrita observância das atribuições legais de cada profissão, responsabilidade digital) com o art. 26-G (a prática da telessaúde deve observar as determinações da Lei Geral de Proteção de Dados Pessoais — LGPD) da Lei nº 8.080/1990."
+    "gabarito": 1,
+    "comentario": "A alternativa correta consolida os exatos NOVE incisos (I a IX) do art. 26-A da Lei nº 8.080/1990! (Obs.: vamos manter essa redação enxuta no polimento final para que não haja viés de tamanho — repare nos detalhes cruciais: direito de recusa COM GARANTIA DO PRESENCIAL SEMPRE QUE SOLICITADO, ESTRITA OBSERVÂNCIA DAS ATRIBUIÇÕES LEGAIS DE CADA PROFISSÃO e RESPONSABILIDADE DIGITAL)."
   },
   {
     "id": "MS-SUS-233",
     "edital": "ms403",
     "simulado": 6,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.080/1990 — Destinação de Recursos Públicos e Proibição de Subvenção Lucrativa (Art. 32 e CF Art. 199)",
+    "assunto": "Lei nº 8.080/1990 e CF/88 — Subvenções, Auxílios, Cessão de Servidores e Preferência Filantrópica",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Em conformidade com a Lei nº 8.080/1990 e o art. 199, § 2º, da Constituição Federal, acerca das relações financeiras entre o Poder Público e as instituições privadas de saúde, assinale a alternativa correta.",
+    "enunciado": "Sobre o relacionamento jurídico-financeiro do SUS com entidades privadas filantrópicas, sem fins lucrativos e com fins lucrativos (arts. 24 a 26, 38 e 45 da Lei nº 8.080/1990 e art. 199 da CF/88), informe se é verdadeiro (V) ou falso (F):\n\n( ) É vedada a destinação de recursos públicos para auxílios ou subvenções às instituições privadas com fins lucrativos.\n( ) Quando as disponibilidades do SUS forem insuficientes para garantir a cobertura assistencial à população de uma determinada área, o SUS poderá recorrer aos serviços ofertados pela iniciativa privada, tendo preferência as entidades filantrópicas e as sem fins lucrativos.\n( ) Persistindo a insuficiência de cobertura mesmo após a convocação das entidades filantrópicas e sem fins lucrativos, é juridicamente admitida a celebração de contrato administrativo de direito público com instituições privadas com fins lucrativos, remuneradas conforme os critérios e valores estabelecidos pela direção nacional e aprovados no CNS.\n( ) As entidades filantrópicas e sem fins lucrativos conveniadas ao SUS dispensam a observância das normas técnicas e administrativas do SUS, submetendo-se apenas às metas quantitativas pactuadas no convênio.\n\nA sequência correta é:",
     "alternativas": [
-      "As instituições privadas com fins lucrativos podem receber subvenções econômicas a fundo perdido do Fundo Nacional de Saúde sempre que operarem em municípios de pequeno porte.",
-      "vedam-se auxílios ou subvenções a entidades lucrativas, admitida sua contratação complementar remunerada.",
-      "A vedação de auxílios e subvenções públicas aplica-se tanto às instituições lucrativas quanto às entidades filantrópicas e sem fins lucrativos conveniadas ao SUS.",
-      "Os contratos firmados com serviços privados complementares submetem-se ao regime estrito de direito privado, afastadas as cláusulas exorbitantes do direito público.",
-      "A preferência legal na participação complementar no SUS pertence às empresas privadas de capital estrangeiro em igualdade de condições com as entidades filantrópicas."
+      "F - V - V - F.",
+      "V - V - V - V.",
+      "V - V - V - F.",
+      "V - F - V - F.",
+      "V - V - F - F."
     ],
-    "gabarito": 1,
-    "comentario": "A alternativa correta distingue com precisão duas figuras cobradíssimas: o art. 199, § 2º, da CF/88 veda auxílios ou subvenções (transferência sem contraprestação de serviço) a instituições privadas COM FINS LUCRATIVOS; contudo, elas podem participar complementarmente mediante contrato (art. 24 da Lei 8.080), observadas normas de direito público e a preferência das entidades filantrópicas e sem fins lucrativos (art. 25)."
+    "gabarito": 2,
+    "comentario": "A sequência correta é V - V - V - F. Os três primeiros itens esclarecem com perfeição a diferença entre auxílios/subvenções (proibidos a lucrativas, art. 199, § 2º, CF e art. 38 Lei 8.080) e contratação complementar remunerada por serviços prestados (permitida quando insuficientes as disponibilidades do SUS, observada a preferência das filantrópicas e sem fins lucrativos, arts. 24 a 26). O 4º item é FALSO porque TODAS as entidades contratadas ou conveniadas (inclusive filantrópicas!) submetem-se às normas técnicas e administrativas e aos princípios e diretrizes do SUS (art. 7º, caput, e art. 26, § 2º)!"
   },
   {
     "id": "MS-SUS-234",
     "edital": "ms403",
     "simulado": 6,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.080/1990 — Normas para Treinamento em Serviço e Dedicação Exclusiva (Arts. 27 e 30)",
+    "assunto": "Lei nº 8.080/1990 — Formação de Recursos Humanos, Pós-Graduação e Comissão Nacional (Arts. 27 a 30)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Nos termos dos arts. 27 e 30 da Lei nº 8.080/1990, acerca dos objetivos da política de recursos humanos na área da saúde e da regulamentação das especializações sob a forma de treinamento em serviço:",
+    "enunciado": "A respeito do Título IV (Dos Recursos Humanos — arts. 27 a 30) da Lei nº 8.080/1990, analise as afirmativas:\n\nI. A política de recursos humanos na área da saúde será formalizada e executada, articuladamente, pelas diferentes esferas de governo, em cumprimento dos objetivos de organização de um sistema de formação de recursos humanos em todos os níveis de ensino, inclusive de pós-graduação, além da elaboração de programas de permanente aperfeiçoamento de pessoal.\nII. Constitui objetivo expresso dessa política a valorização da dedicação exclusiva aos serviços do Sistema Único de Saúde.\nIII. As especializações na forma de treinamento em serviço sob supervisão serão regulamentadas por Comissão Nacional, instituída de acordo com o art. 12 da Lei nº 8.080/1990, garantida a participação das entidades profissionais correspondentes.\nIV. Nos termos do art. 29, os servidores que integrarem o SUS serão regidos obrigatoriamente por regime estatutário federal único, vedada a coexistência de regimes jurídicos estaduais, municipais ou celetistas na rede pública.\n\nEstão corretas:",
     "alternativas": [
-      "os servidores que acumulam legalmente dois cargos públicos na área da saúde ficam impedidos de atuar em mais de uma unidade integrante do SUS.",
-      "as especializações na forma de treinamento em serviço sob supervisão são regulamentadas individualmente por cada hospital privado conveniado sem coordenação nacional.",
-      "a política de recursos humanos veda a existência de programas de residência médica ou multiprofissional nos hospitais públicos municipais vinculados ao SUS.",
-      "a Lei nº 8.080/1990 proíbe a participação do sistema educacional na definição de normas de uso dos serviços públicos do SUS como campo de prática.",
-      "visa formação em todos os níveis (inclusive pós-graduação) e dedicação exclusiva, regulada por Comissão Nacional."
+      "I, II e III, apenas.",
+      "I e II, apenas.",
+      "II e III, apenas.",
+      "I, II, III e IV.",
+      "I, III e IV, apenas."
     ],
-    "gabarito": 4,
-    "comentario": "A alternativa correta combina o art. 27 (organização de sistema de formação em todos os níveis, inclusive de pós-graduação, e valorização da dedicação exclusiva aos serviços do SUS) e o art. 30 (as especializações na forma de treinamento em serviço sob supervisão serão regulamentadas por Comissão Nacional, instituída de acordo com o art. 12 da lei, garantida a participação das entidades profissionais correspondentes) da Lei nº 8.080/1990."
+    "gabarito": 0,
+    "comentario": "I (art. 27, I), II (art. 27, IV) e III (art. 30) reproduzem literalmente a Lei nº 8.080/1990! O item IV é FALSO (inclusive o art. 29 original da Lei nº 8.080/1990 foi VETADO em 1990, respeitando a autonomia constitucional de cada ente federativo — União, Estados, DF e Municípios — para instituir o regime jurídico de seus próprios servidores!)."
   },
   {
     "id": "MS-SUS-235",
     "edital": "ms403",
     "simulado": 6,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.080/1990 — Competência Estadual: Acompanhamento de Redes e Alta Complexidade (Art. 17, II e IX)",
+    "assunto": "Lei nº 8.080/1990 — Cruzamento Fino: Direção Nacional vs. Estadual vs. Municipal (Arts. 16 a 18)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "De acordo com o art. 17, incisos II e IX, da Lei nº 8.080/1990, inserem-se entre as competências específicas da direção ESTADUAL do Sistema Único de Saúde:",
+    "enunciado": "Assinale a alternativa em que TODAS as atribuições descritas pertencem exclusivamente à direção ESTADUAL do Sistema Único de Saúde nos termos do art. 17 da Lei nº 8.080/1990.",
     "alternativas": [
-      "executar diretamente a atenção primária em todos os bairros dos Municípios do Estado e gerir individualmente as equipes municipais de saúde da família.",
-      "fiscalizar as contas anuais do Fundo Nacional de Saúde e expedir resoluções nacionais sobre margens de preferência em licitações de bens manufaturados.",
-      "acompanhar e avaliar redes hierarquizadas, identificar hospitais de referência e gerir alta complexidade estadual.",
-      "estabelecer normas nacionais sobre vigilância sanitária de portos, aeroportos e fronteiras internacionais e aprovar os protocolos clínicos avaliados pela Conitec.",
-      "gerir os sistemas públicos de baixa complexidade ambulatorial, transferindo à União a gerência de todos os estabelecimentos hospitalares de referência estadual."
+      "Participar do planejamento, programação e organização da rede regionalizada e hierarquizada do SUS em articulação com o Estado; formar consórcios administrativos intermunicipais; e colaborar com a União e os Estados na execução da vigilância sanitária de portos, aeroportos e fronteiras.",
+      "Gerir e executar os serviços públicos de saúde locais; celebrar contratos e convênios com entidades prestadoras de serviços privados de saúde; e controlar e fiscalizar os procedimentos dos serviços privados de saúde.",
+      "Formular, avaliar e apoiar políticas de alimentação e nutrição; estabelecer critérios, parâmetros e métodos para o controle da qualidade sanitária de produtos, substâncias e serviços de consumo e uso humano; e promover articulação com os órgãos educacionais e de fiscalização do exercício profissional.",
+      "Promover a descentralização aos Municípios; acompanhar, controlar e avaliar as redes hierarquizadas; coordenar a rede estadual de laboratórios e hemocentros e geri-las; e identificar hospitais de referência, gerindo sistemas de alta complexidade estaduais e regionais.",
+      "Definir e coordenar os sistemas de redes integradas de assistência de alta complexidade; coordenar e participar na execução das ações de vigilância epidemiológica em âmbito nacional; e estabelecer normas para regular as relações entre o SUS e os serviços privados contratados."
     ],
-    "gabarito": 2,
-    "comentario": "A alternativa correta reproduz literalmente os incisos II e IX do art. 17 da Lei nº 8.080/1990 (acompanhar, controlar e avaliar as redes hierarquizadas do SUS; identificar estabelecimentos hospitalares de referência e gerir sistemas públicos de alta complexidade, de referência estadual e regional). As demais misturam competências municipais (art. 18) e federais (art. 16)."
+    "gabarito": 3,
+    "comentario": "Veja por que ninguém acerta essa no chute: TODAS as 5 alternativas são textos literais verdadeiros da Lei nº 8.080/1990! A correta traz apenas incisos do art. 17 (I, II, VIII e IX — direção ESTADUAL). Duas trazem incisos exclusivos do art. 16 (direção NACIONAL: III, VI, XIV e I, X, XI), e duas trazem incisos exclusivos do art. 18 (direção MUNICIPAL: I, X, XI e II, VII, IX)!"
   },
   {
     "id": "MS-SUS-236",
     "edital": "ms403",
     "simulado": 6,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.142/1990 — Estudo de Caso: Convocação Extraordinária de Conferência Municipal (Art. 1º, § 1º)",
+    "assunto": "Lei nº 8.142/1990 — Estudo de Caso: Legitimidade na Convocação e Aprovação Regimental (Art. 1º, §§ 1º e 5º)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Passados apenas dois anos da última Conferência Municipal de Saúde, o Conselho Municipal de Saúde constata grave deterioração epidemiológica local e decide convocar extraordinariamente uma nova Conferência de Saúde. À luz da literalidade do art. 1º, § 1º, da Lei nº 8.142/1990, essa convocação extraordinária pelo Conselho é:",
+    "enunciado": "No Município Gama, diante de grave emergência epidemiológica, o Conselho Municipal de Saúde deliberou convocar extraordinariamente a Conferência Municipal de Saúde dois anos após a última edição ordinária e, na mesma sessão plenária, aprovou alterações nas normas de funcionamento do regimento próprio da futura Conferência. O Prefeito questionou judicialmente ambos os atos, sustentando que tanto a convocação extraordinária quanto a aprovação do regimento da Conferência seriam privativas do Poder Executivo. À luz do art. 1º, §§ 1º e 5º, da Lei nº 8.142/1990:",
     "alternativas": [
-      "regular apenas se precedida de autorização expressa da Câmara Municipal por maioria absoluta e homologação pela Comissão Intergestores Bipartite.",
-      "regular, pois a Conferência é convocada extraordinariamente por ela própria ou pelo Conselho de Saúde.",
-      "irregular, cabendo a convocação extraordinária ao Ministério da Saúde mediante portaria após solicitação do Conselho Nacional de Saúde.",
-      "irregular, pois a convocação extraordinária de Conferência de Saúde é atribuição privativa do Prefeito Municipal ou do Governador do Estado.",
-      "irregular, visto que a Lei nº 8.142/1990 proíbe qualquer reunião de Conferência de Saúde em intervalo inferior ao prazo mínimo de quatro anos."
+      "assiste razão parcial ao Prefeito: o Conselho tem legitimidade para convocar extraordinariamente a Conferência de Saúde, mas o regimento próprio da Conferência só pode ser aprovado pela plenária da própria Conferência no ato de sua instalação.",
+      "ambos os atos têm amparo legal, pois a Conferência pode ser convocada extraordinariamente por ela ou pelo Conselho de Saúde, e os regimentos das Conferências e Conselhos são aprovados pelo respectivo Conselho.",
+      "assiste razão integral ao Prefeito, uma vez que a Lei nº 8.142/1990 atribui ao Poder Executivo a convocação ordinária e extraordinária da Conferência de Saúde, cabendo ao Conselho apenas aprovar seu próprio regimento interno.",
+      "assiste razão parcial ao Prefeito: o Conselho aprova o regimento próprio das Conferências e dos Conselhos, mas a convocação extraordinária da Conferência de Saúde em intervalo inferior a quatro anos depende de ato conjunto com o Poder Executivo.",
+      "ambos os atos dependem de ratificação prévia da Comissão Intergestores Bipartite (CIB), por envolverem alteração extraordinária do calendário quadrienal nacional das Conferências de Saúde."
     ],
     "gabarito": 1,
-    "comentario": "A alternativa correta aplica o art. 1º, § 1º, da Lei nº 8.142/1990 em formato de estudo de caso: a Conferência de Saúde reúne-se a cada 4 anos (convocada pelo Poder Executivo) ou, EXTRAORDINARIAMENTE, 'por esta' (a própria Conferência) ou pelo CONSELHO DE SAÚDE. Assim, o Conselho Municipal tem plena legitimidade legal para a convocação extraordinária!"
+    "comentario": "Caso prático matador combinando as duas maiores pegadinhas do art. 1º da Lei nº 8.142/1990! (1) § 1º: extraordinariamente, a Conferência é convocada 'por esta' (pela própria Conferência) OU PELO CONSELHO DE SAÚDE; e (2) § 5º: 'As Conferências de Saúde e os Conselhos de Saúde terão sua organização e normas de funcionamento definidas em regimento próprio, APROVADAS PELO RESPECTIVO CONSELHO'! Quase todo candidato desavisado cai na segunda alternativa!"
   },
   {
     "id": "MS-SUS-237",
     "edital": "ms403",
     "simulado": 6,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.142/1990 — Estudo de Caso: Remanejamento via Consórcio e Regra dos 70% (Art. 3º, §§ 2º e 3º)",
+    "assunto": "Lei nº 8.142/1990 e LC nº 141/2012 — Consórcios de Saúde e Cômputo Financeiro",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Quatro Municípios vizinhos de pequeno porte pretendem instituir consórcio para execução conjunta de serviços especializados de saúde, remanejando entre si parcelas dos recursos transferidos do Fundo Nacional de Saúde previstos no inciso IV do art. 2º da Lei nº 8.142/1990. Nos termos do art. 3º, §§ 2º e 3º, dessa lei:",
+    "enunciado": "Cinco Municípios limítrofes constituíram consórcio público de saúde para gerenciar conjuntamente um centro regional de especialidades médicas, remanejando entre si parcelas de recursos recebidos do FNS e aportando também recursos próprios de impostos municipais mediante contrato de rateio. Considerando a Lei nº 8.142/1990 (art. 3º, §§ 2º e 3º), a Lei nº 8.080/1990 (art. 10) e a LC nº 141/2012 (arts. 10 e 21), analise as afirmativas:\n\nI. O remanejamento, entre os Municípios consorciados, de parcelas dos recursos federais previstos no inciso IV do art. 2º da Lei nº 8.142/1990 possui autorização legal expressa, aplicando-se aos consórcios administrativos intermunicipais o princípio da direção única.\nII. Cada Município consorciado poderá computar no seu percentual mínimo próprio de 15% em ASPS apenas a parcela das despesas do consórcio efetivamente custeada com suas receitas próprias da base de impostos e transferências constitucionais, excluídas as parcelas oriundas de repasses do FNS.\nIII. Ao ingressarem em consórcio intermunicipal, os cinco Municípios deixam de estar sujeitos individualmente aos requisitos do art. 4º da Lei nº 8.142/1990, bastando que o consórcio mantenha um único conselho consultivo regional.\n\nEstá correto o que se afirma em:",
     "alternativas": [
-      "o consórcio municipal só pode remanejar recursos próprios arrecadados com IPTU, sendo proibido incluir parcelas transferidas regularmente pelo Fundo Nacional de Saúde.",
-      "a criação do consórcio depende de autorização prévia do Congresso Nacional mediante decreto legislativo e submissão direta à gestão do Ministério da Saúde.",
-      "o consórcio e o remanejamento entre os Municípios consorciados são expressamente autorizados por lei, mantendo-se a destinação mínima de 70% desses recursos aos Municípios.",
-      "o remanejamento de parcelas do inciso IV do art. 2º entre Municípios consorciados é vedado, devendo cada Município aplicar seus recursos de forma estritamente isolada.",
-      "a constituição de consórcio intermunicipal reduz automaticamente a participação mínima dos Municípios de 70% para 50%, transferindo o restante ao governo estadual."
+      "I e II, apenas.",
+      "I, apenas.",
+      "I, II e III.",
+      "II e III, apenas.",
+      "I e III, apenas."
     ],
-    "gabarito": 2,
-    "comentario": "A alternativa correta combina o art. 3º, § 2º (pelo menos 70% dos recursos do inciso IV do art. 2º destinam-se aos Municípios, afetando-se o restante aos Estados) com o art. 3º, § 3º (os Municípios poderão estabelecer consórcio para execução de ações e serviços de saúde, remanejando, entre si, parcelas de recursos previstos no inciso IV do art. 2º) da Lei nº 8.142/1990."
+    "gabarito": 0,
+    "comentario": "Questão interdisciplinar de altíssimo nível para Analista 403! I combina o art. 3º, § 3º, da Lei nº 8.142/1990 com o art. 10, § 1º, da Lei nº 8.080/1990. II aplica o art. 10 c/c art. 21 da LC nº 141/2012 (vedação de dupla contagem: no piso próprio de 15% só entra o rateio custeado com impostos/transferências constitucionais do próprio Município, excluídos os recursos oriundos do FNS!). III é falsa porque o consórcio jamais extingue a exigência de Fundo, Conselho paritário, Plano e Relatório de Gestão de cada Município (art. 4º da Lei 8.142)."
   },
   {
     "id": "MS-SUS-238",
     "edital": "ms403",
     "simulado": 6,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.080/1990 — Colaboração Municipal em Portos, Aeroportos e Fronteiras (Art. 18, IX)",
+    "assunto": "Lei nº 8.080/1990 — Vigilância Sanitária de Portos, Aeroportos e Fronteiras nas Três Esferas (Arts. 16 e 18)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Embora o estabelecimento de normas e a execução precípua da vigilância sanitária de portos, aeroportos e fronteiras caibam à direção nacional do SUS, nos termos do art. 18, inciso IX, da Lei nº 8.080/1990, compete à direção MUNICIPAL do SUS:",
+    "enunciado": "Sobre a repartição de competências relativas à vigilância sanitária de portos, aeroportos e fronteiras prevista no art. 16, inciso VII, e no art. 18, inciso IX, da Lei nº 8.080/1990, assinale a alternativa correta.",
     "alternativas": [
-      "excluir-se de qualquer atividade sanitária em áreas portuárias ou aeroportuárias por se tratar de competência federal indelegável.",
-      "assumir em caráter privativo a normatização internacional de fronteiras terrestres localizadas dentro de seu território municipal.",
-      "colaborar com a União e os Estados na execução da vigilância sanitária de portos, aeroportos e fronteiras.",
-      "substituir a Agência Nacional de Vigilância Sanitária na inspeção aduaneira de cargas marítimas de exportação agropecuária.",
-      "cobrar taxas federais de fiscalização aeroportuária e remetê-las diretamente ao orçamento da secretaria estadual de fazenda."
+      "Compete à direção nacional apenas editar normas gerais sobre portos, aeroportos e fronteiras, cabendo a execução ordinária e originária exclusivamente às direções estaduais das unidades federadas costeiras ou fronteiriças.",
+      "A execução complementar pelos Estados e Municípios em portos, aeroportos e fronteiras transfere a esses entes a competência para editar normas sanitárias aduaneiras próprias divergentes das expedidas pela direção nacional.",
+      "Compete à direção nacional normatizar e executar a vigilância sanitária de portos, aeroportos e fronteiras, podendo Estados, DF e Municípios complementar a execução e cabendo ao Município colaborar com União e Estados.",
+      "Compete à direção municipal assumir isoladamente a vigilância sanitária dos aeroportos domésticos situados em seu território, restringindo-se a competência da direção nacional aos portos e aeroportos habilitados ao tráfego internacional.",
+      "Trata-se de competência material exclusiva e indelegável da direção nacional do SUS, vedada pela Lei nº 8.080/1990 qualquer atuação complementar ou colaborativa de órgãos estaduais, distritais ou municipais em recintos portuários e aeroportuários."
     ],
     "gabarito": 2,
-    "comentario": "A alternativa correta reproduz literalmente o art. 18, inciso IX, da Lei nº 8.080/1990 (c/c art. 16, VII): embora caiba à direção nacional estabelecer normas e executar a vigilância sanitária de portos, aeroportos e fronteiras, esta pode ser executada complementarmente pelos Estados, DF e Municípios, competindo expressamente à direção municipal COLABORAR com a União e os Estados na execução dessa vigilância."
+    "comentario": "Pegadinha clássica de prova sobre os arts. 16, VII, e 18, IX, da Lei nº 8.080/1990: a direção nacional estabelece as normas E EXECUTA a vigilância sanitária de portos, aeroportos e fronteiras (sem distinção entre doméstico e internacional na letra do inciso VII), 'PODENDO A EXECUÇÃO SER COMPLEMENTADA pelos Estados, Distrito Federal e Municípios' — e o art. 18, IX reafirma que compete à direção municipal 'colaborar com a União e os Estados na execução da vigilância sanitária de portos, aeroportos e fronteiras'!"
   },
   {
     "id": "MS-SUS-239",
     "edital": "ms403",
     "simulado": 6,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.080/1990 — Produtos de Interesse para a Saúde na Assistência Terapêutica (Art. 19-N, I)",
+    "assunto": "Lei nº 8.080/1990 — Definições Legais da Assistência Terapêutica Integral (Arts. 19-M e 19-N)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "De acordo com o art. 19-N, inciso I, da Lei nº 8.080/1990, para efeito do disposto no art. 19-M (assistência terapêutica integral), são expressamente conceituados como 'produtos de interesse para a saúde':",
+    "enunciado": "Nos termos estritos dos arts. 19-M e 19-N da Lei nº 8.080/1990, informe se é verdadeiro (V) ou falso (F):\n\n( ) A assistência terapêutica integral a que se refere a alínea 'd' do inciso I do art. 6º consiste na dispensação de medicamentos e produtos de interesse para a saúde, cuja prescrição esteja em conformidade com as diretrizes terapêuticas definidas em protocolo clínico para a doença ou o agravo à saúde a ser tratado (ou na forma do art. 19-P), e na oferta de procedimentos terapêuticos, em regime domiciliar, ambulatorial e hospitalar, constantes de tabelas elaboradas pelo gestor federal do SUS.\n( ) São definidos legalmente como produtos de interesse para a saúde: órteses, próteses, bolsas coletoras e equipamentos médicos.\n( ) A oferta de procedimentos terapêuticos prevista no inciso II do art. 19-M realiza-se nos setores público e privado contratados ou conveniados, conforme tabelas elaboradas autonomamente por cada gestor municipal do SUS sem vinculação federal.\n( ) O protocolo clínico e diretriz terapêutica estabelece critérios para o diagnóstico, o tratamento preconizado, as posologias recomendadas, os mecanismos de controle clínico e o acompanhamento e a verificação dos resultados terapêuticos.\n\nA sequência correta é:",
     "alternativas": [
-      "mobiliário hospitalar administrativo, veículos de frota e geradores.",
-      "saneantes domissanitários, cosméticos e perfumes de uso comercial.",
-      "equipamentos de proteção individual industrial e uniformes escolares.",
-      "suplementos alimentares esportivos, vitaminas e bebidas energéticas.",
-      "órteses, próteses, bolsas coletoras e equipamentos médicos."
+      "V - V - V - F.",
+      "F - V - F - V.",
+      "V - F - F - V.",
+      "V - V - F - V.",
+      "V - F - V - V."
     ],
-    "gabarito": 4,
-    "comentario": "A alternativa correta reproduz a literalidade exata do art. 19-N, inciso I, da Lei nº 8.080/1990 — questão de altíssima precisão normativa! Consideram-se produtos de interesse para a saúde: órteses, próteses, bolsas coletoras e equipamentos médicos. As demais citam bens sujeitos à vigilância sanitária geral ou patrimônio administrativo que não correspondem ao conceito do art. 19-N, I."
+    "gabarito": 3,
+    "comentario": "A sequência correta é V - V - F - V. O 3º item troca apenas o ente elaborador das tabelas na parte final do art. 19-M, inciso II, da Lei nº 8.080/1990: 'constantes de tabelas elaboradas pelo GESTOR FEDERAL do Sistema Único de Saúde - SUS, realizados no território nacional por serviço próprio, conveniado ou contratado' (e não tabelas elaboradas autonomamente por cada gestor municipal sem vinculação federal!)."
   },
   {
     "id": "MS-SUS-240",
     "edital": "ms403",
     "simulado": 6,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.080/1990 — Financiamento Institucional do CONASS e do CONASEMS (Art. 14-B, § 2º)",
+    "assunto": "Lei nº 8.080/1990 — Regime Jurídico e Financiamento de CONASS, CONASEMS e COSEMS (Art. 14-B)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Nos termos do art. 14-B, § 2º, da Lei nº 8.080/1990, para fazer frente às despesas institucionais decorrentes de sua atuação na representação dos entes estaduais e municipais no SUS, o CONASS e o CONASEMS:",
+    "enunciado": "Sobre o reconhecimento institucional e o financiamento do CONASS, do CONASEMS e dos COSEMS previstos no art. 14-B (caput e §§ 1º e 2º) da Lei nº 8.080/1990, assinale a alternativa correta.",
     "alternativas": [
-      "recebem repasses automáticos deduzidos diretamente dos percentuais mínimos constitucionais de 12% e 15% dos Estados e Municípios.",
-      "estão proibidos de receber qualquer recurso do orçamento geral da União, devendo ser mantidos apenas por mensalidades pessoais dos secretários.",
-      "têm suas despesas institucionais custeadas pelo orçamento do Poder Legislativo federal por meio de emendas parlamentares individuais.",
-      "receberão recursos do orçamento geral da União por meio do Fundo Nacional de Saúde, para auxiliar no custeio de suas despesas institucionais.",
-      "são financiados por contribuições privadas pagas por operadoras de planos de saúde e indústrias farmacêuticas."
+      "O auxílio financeiro do orçamento geral da União por meio do FNS ao CONASS e ao CONASEMS impede juridicamente essas entidades de celebrar convênios específicos adicionais com a União para projetos de cooperação técnica.",
+      "O CONASS e o CONASEMS exercem representação exclusiva nas Comissões Intergestores Bipartite e Tripartite, não dispondo de assento assegurado por lei federal na composição do Conselho Nacional de Saúde.",
+      "Os Conselhos de Secretarias Municipais de Saúde (COSEMS) são reconhecidos como entidades que representam os entes municipais no âmbito estadual, desde que vinculados institucionalmente à respectiva Secretaria Estadual de Saúde e homologados pela CIB.",
+      "O CONASS, o CONASEMS e os COSEMS integram a estrutura da Administração federal indireta na condição de autarquias especiais vinculadas ao Ministério da Saúde, sendo integralmente mantidos por dotações próprias do Fundo Nacional de Saúde.",
+      "CONASS e CONASEMS são reconhecidos como entidades representativas estaduais e municipais em saúde, declarados de utilidade pública e relevante função social, recebendo recursos da União via FNS para custeio institucional e podendo celebrar convênios com a União."
     ],
-    "gabarito": 3,
-    "comentario": "A alternativa correta reproduz literalmente o art. 14-B, § 2º, da Lei nº 8.080/1990: o CONASS e o CONASEMS receberão recursos do orçamento geral da União por meio do Fundo Nacional de Saúde, para auxiliar no custeio de suas despesas institucionais, podendo ainda celebrar convênios com a União. Excelente cobrança normativa para Analista 403!"
+    "gabarito": 4,
+    "comentario": "Todos os detalhes finos do art. 14-B da Lei nº 8.080/1990 (c/c art. 1º, § 3º, da Lei nº 8.142/1990) testados sem piedade: (1) CONASS e CONASEMS são associações representativas declaradas de utilidade pública e relevante função social (não são autarquias federais!); (2) recebem recursos do OGU via FNS para auxiliar no custeio institucional E PODEM AINDA CELEBRAR CONVÊNIOS COM A UNIÃO (§ 2º); (3) os COSEMS devem ser vinculados institucionalmente ao CONASEMS (§ 1º, não à SES!); e (4) CONASS e CONASEMS têm representação expressa no CNS (art. 1º, § 3º, Lei 8.142)."
   },
   {
     "id": "MS-SUS-241",
     "edital": "ms403",
     "simulado": 6,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Decreto nº 7.508/2011 — Regiões de Saúde em Áreas de Fronteira Internacional (Art. 4º, § 2º)",
+    "assunto": "Decreto nº 7.508/2011 — Regiões de Saúde Interestaduais e em Fronteira Internacional (Arts. 4º e 32)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Conforme o art. 4º, § 2º, do Decreto nº 7.508/2011, a instituição de Regiões de Saúde situadas em áreas de fronteira com outros países deverá respeitar:",
+    "enunciado": "A respeito da instituição e da pactuação de Regiões de Saúde interestaduais e de Regiões de Saúde situadas em áreas de fronteira com outros países no Decreto nº 7.508/2011 (art. 4º, §§ 1º e 2º, e art. 32, III), analise as afirmativas:\n\nI. Poderão ser instituídas Regiões de Saúde interestaduais, compostas por Municípios limítrofes, por ato conjunto dos respectivos Estados em articulação com os Municípios.\nII. A instituição de Regiões de Saúde situadas em áreas de fronteira com outros países deverá respeitar as normas que regem as relações internacionais.\nIII. Compete exclusivamente à Comissão Intergestores Tripartite (CIT) pactuar as diretrizes nacionais, do financiamento e das questões operacionais das Regiões de Saúde situadas em fronteiras com outros países.\nIV. Tanto as Regiões de Saúde interestaduais quanto as situadas em áreas de fronteira internacional são instituídas diretamente por decreto do Presidente da República, ouvida a CIT.\n\nEstão corretas:",
     "alternativas": [
-      "as normas que regem as relações internacionais, além das diretrizes nacionais pactuadas na Comissão Intergestores Tripartite.",
-      "a aprovação prévia das câmaras municipais dos países vizinhos mediante convênio direto firmado pelo Conselho Municipal de Saúde.",
-      "a proibição absoluta de atendimento a estrangeiros em serviços de urgência e emergência nas cidades gêmeas de fronteira.",
-      "a deliberação exclusiva da Comissão Intergestores Regional, vedada qualquer participação do Ministério da Saúde ou do Itamaraty.",
-      "apenas a legislação sanitária do Município brasileiro fronteiriço, independentemente de tratados ou diretrizes federais."
+      "I, III e IV, apenas.",
+      "II, III e IV, apenas.",
+      "I e II, apenas.",
+      "I, II e III, apenas.",
+      "I, II, III e IV."
     ],
-    "gabarito": 0,
-    "comentario": "A alternativa correta combina o art. 4º, § 2º (a instituição de Regiões de Saúde situadas em áreas de fronteira com outros países deverá respeitar as normas que regem as relações internacionais) com o art. 32, III (diretrizes nacionais, do financiamento e das questões operacionais das Regiões de Saúde situadas em fronteiras com outros países são pactuadas exclusivamente na CIT) do Decreto nº 7.508/2011."
+    "gabarito": 3,
+    "comentario": "I (art. 4º, § 1º), II (art. 4º, § 2º) e III (art. 32, III) são literais! O item IV é FALSO porque quem institui as Regiões de Saúde é SEMPRE o Estado (ou ato conjunto dos respectivos Estados, nas interestaduais), em articulação com os Municípios (art. 4º, caput e § 1º), respeitadas as diretrizes pactuadas na CIT e, nas fronteiriças, as normas de relações internacionais — não é por decreto presidencial!"
   },
   {
     "id": "MS-SUS-242",
     "edital": "ms403",
     "simulado": 6,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Decreto nº 7.508/2011 — Requisitos Cumulativos para Acesso à Assistência Farmacêutica (Art. 28)",
+    "assunto": "Decreto nº 7.508/2011 — Estudo de Caso: Os Quatro Pressupostos Cumulativos do Art. 28",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Um usuário atendido em consultório particular apresenta em uma farmácia pública do SUS receita assinada por médico sem vínculo com o SUS, solicitando medicamento fora da RENAME e sem relação complementar local. À luz dos quatro incisos cumulativos do art. 28 do Decreto nº 7.508/2011, o fornecimento administrativo direto nesse caso:",
+    "enunciado": "Analise os quatro requisitos previstos nos incisos I a IV do art. 28 do Decreto nº 7.508/2011 para o acesso universal e igualitário à assistência farmacêutica no âmbito do SUS:\n\nI. Estar o usuário assistido por ações e serviços de saúde do SUS.\nII. Ter o medicamento sido prescrito por profissional de saúde, no exercício regular de suas funções no SUS.\nIII. Estar a prescrição em conformidade com a RENAME e os Protocolos Clínicos e Diretrizes Terapêuticas ou com a relação específica complementar estadual, distrital ou municipal de medicamentos.\nIV. Ter a dispensação ocorrido em unidades indicadas pela direção do SUS.\n\nDe acordo com o caput e os §§ 1º e 2º do art. 28 do Decreto nº 7.508/2011, assinale a alternativa correta.",
     "alternativas": [
-      "é obrigatório em razão do princípio da universalidade, pois o art. 28 do Decreto nº 7.508/2011 dispensa que o paciente seja assistido por ações e serviços de saúde do SUS.",
-      "não cumpre o art. 28, que exige assistência e prescrição no SUS, conformidade com RENAME/PCDT e unidade indicada.",
-      "preenche integralmente o art. 28 se o médico particular possuir registro ativo no Conselho Regional de Medicina, independentemente de o fármaco constar na RENAME ou em relação complementar.",
-      "deve ser atendido mediante reembolso posterior da farmácia privada escolhida livremente pelo paciente, conforme prevê o inciso IV do art. 28 do decreto.",
-      "somente pode ser negado se o medicamento não tiver registro comercial no exterior, não sendo relevante a prescrição por profissional em exercício regular no SUS."
+      "Apenas os requisitos II, III e IV são cumulativos, dispensando-se o requisito I quando o usuário for encaminhado por entidade privada suplementar mediante convênio de cooperação.",
+      "Os requisitos I e II são alternativos, bastando que a prescrição observe a RENAME e os PCDT (III) e que a dispensação ocorra em farmácia pública indicada pela direção do SUS (IV).",
+      "Os quatro requisitos são cumulativos, cabendo exclusivamente às Comissões Intergestores Regionais (CIR) estabelecer regras diferenciadas de acesso a medicamentos de caráter especializado.",
+      "Os quatro requisitos são cumulativos e absolutos, vedando expressamente o § 1º do art. 28 que Estados ou Municípios ampliem o acesso à assistência farmacêutica mesmo diante de justificativa de saúde pública.",
+      "Os quatro requisitos são cumulativos, podendo os entes ampliar o acesso por questões de saúde pública e cabendo ao Ministério da Saúde fixar regras diferenciadas para medicamentos especializados."
     ],
-    "gabarito": 1,
-    "comentario": "A alternativa correta aplica o caso concreto aos quatro incisos CUMULATIVOS do art. 28 do Decreto nº 7.508/2011: o acesso universal e igualitário à assistência farmacêutica pressupõe, cumulativamente: I - estar o usuário assistido por ações e serviços de saúde do SUS; II - ter o medicamento sido prescrito por profissional de saúde, no exercício regular de suas funções no SUS; III - estar a prescrição em conformidade com a RENAME e os PCDT ou com a relação específica complementar estadual, distrital ou municipal; e IV - ter a dispensação ocorrido em unidades indicadas pela direção do SUS."
+    "gabarito": 4,
+    "comentario": "A alternativa correta reflete com exatidão o caput e os §§ 1º e 2º do art. 28 do Decreto nº 7.508/2011: os quatro incisos (I a IV) são CUMULATIVOS; pelo § 1º, os entes federativos PODERÃO ampliar o acesso do usuário à assistência farmacêutica, desde que questões de saúde pública o justifiquem; e pelo § 2º, o MINISTÉRIO DA SAÚDE poderá estabelecer regras diferenciadas de acesso a medicamentos de caráter especializado."
   },
   {
     "id": "MS-SUS-243",
     "edital": "ms403",
     "simulado": 6,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Decreto nº 7.508/2011 — Plano de Saúde e Programação Anual como Base do Planejamento (Art. 15, §§ 2º e 3º)",
+    "assunto": "Decreto nº 7.508/2011 e LC nº 141/2012 — Compatibilização dos Instrumentos de Planejamento",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Nos termos do art. 15, §§ 2º e 3º, do Decreto nº 7.508/2011, relativamente à compatibilização dos instrumentos de planejamento da saúde e à atuação do Conselho Nacional de Saúde:",
+    "enunciado": "Integrando as disposições sobre planejamento da saúde do Decreto nº 7.508/2011 (arts. 15 a 19) e da Lei Complementar nº 141/2012 (arts. 30 e 36, § 2º), informe se é verdadeiro (V) ou falso (F):\n\n( ) A compatibilização entre as necessidades das políticas de saúde e a disponibilidade de recursos financeiros será efetuada no âmbito dos planos de saúde, os quais serão resultado do planejamento integrado dos entes federativos e deverão conter metas explícitas.\n( ) Os entes da Federação deverão encaminhar a Programação Anual de Saúde ao respectivo Conselho de Saúde, para aprovação, antes da data de encaminhamento da lei de diretrizes orçamentárias do exercício correspondente.\n( ) O Conselho Nacional de Saúde estabelecerá as diretrizes a serem observadas na elaboração dos planos de saúde, de acordo com as características epidemiológicas e a organização de serviços nos entes federativos e nas Regiões de Saúde.\n( ) Os planos estaduais de saúde constituem o ponto de partida originário do planejamento do SUS, devendo os planos municipais reproduzir de modo descendente as metas regionais fixadas pela Secretaria Estadual de Saúde.\n\nA sequência correta é:",
     "alternativas": [
-      "a compatibilização entre necessidades assistenciais e recursos financeiros aplica-se à União, não se estendendo aos planos de saúde dos Estados e dos Municípios.",
-      "o planejamento da saúde municipal independe da disponibilidade financeira prevista no orçamento, cabendo ao Tribunal de Contas definir as metas epidemiológicas anuais.",
-      "as diretrizes gerais para a elaboração dos planos de saúde estaduais e municipais são estabelecidas pela Agência Nacional de Vigilância Sanitária sem participação do CNS.",
-      "os planos de saúde têm validade anual e substituem a Lei de Diretrizes Orçamentárias, sendo aprovados diretamente pelo chefe do Executivo sem oitiva dos Conselhos.",
-      "compatibilizará necessidades e recursos, cabendo ao CNS fixar diretrizes para os planos segundo a epidemiologia."
+      "V - F - F - V.",
+      "F - V - V - F.",
+      "V - V - V - F.",
+      "V - V - F - V.",
+      "V - F - V - F."
     ],
-    "gabarito": 4,
-    "comentario": "A alternativa correta reproduz o art. 15, §§ 2º e 3º, do Decreto nº 7.508/2011 (em consonância com os arts. 36 e 37 da Lei nº 8.080/1990): a compatibilização entre necessidades das políticas e disponibilidade de recursos ocorrerá nos instrumentos de planejamento, e o Conselho Nacional de Saúde estabelecerá as diretrizes a serem observadas na elaboração dos planos de saúde."
+    "gabarito": 2,
+    "comentario": "A sequência correta é V - V - V - F. 1º (V): art. 15, § 2º, Dec. 7.508 c/c art. 2º, II, LC 141. 2º (V): art. 36, § 2º, LC 141. 3º (V): art. 15, § 3º, Dec. 7.508 c/c art. 37 Lei 8.080. 4º (F): o planejamento é ASCENDENTE, do nível local até o federal, e o art. 18 do Decreto nº 7.508/2011 reafirma que o planejamento estadual deve ser realizado de maneira regionalizada A PARTIR DAS NECESSIDADES DOS MUNICÍPIOS (e o art. 30, § 2º, da LC 141 confirma que as pactuações intermunicipais são a base dos planos estaduais!)."
   },
   {
     "id": "MS-SUS-244",
     "edital": "ms403",
     "simulado": 6,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Decreto nº 7.508/2011 — Estudo de Caso: Referenciamento Hospitalar a partir das Portas de Entrada (Art. 10)",
+    "assunto": "Decreto nº 7.508/2011 — Estudo de Caso: Regulação e Acesso Hospitalar vs. Urgência (Arts. 9º a 11)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Determinada secretaria estadual de saúde decide transformar todos os seus hospitais gerais eletivos de alta complexidade e ambulatórios especializados em Portas de Entrada irrestritas para demanda espontânea, sem referenciamento prévio. À luz do art. 10 do Decreto nº 7.508/2011, essa medida contraria a regra segundo a qual:",
+    "enunciado": "Um gestor regional elaborou protocolo de fluxos assistenciais para uma Região de Saúde contendo três regras: (1) consultas em ambulatórios de especialidades médicas e internações cirúrgicas eletivas exigirão referenciamento pelas Portas de Entrada; (2) atendimentos em unidades de atenção psicossocial (CAPS) e em serviços de urgência e emergência acolherão diretamente o usuário como Portas de Entrada, sem exigir encaminhamento prévio da Unidade Básica de Saúde; e (3) a ordenação geral do acesso universal e igualitário na rede caberá à atenção primária, combinando avaliação da gravidade do risco individual e coletivo, critério cronológico e especificidades de pessoas com proteção especial. À luz dos arts. 9º, 10 e 11 do Decreto nº 7.508/2011:",
     "alternativas": [
-      "os serviços ambulatoriais especializados só podem atender pacientes encaminhados por clínicas privadas conveniadas, vedado o referenciamento pelas unidades básicas.",
-      "a ordenação do acesso na Rede de Atenção à Saúde compete aos hospitais terciários, cabendo às Unidades Básicas de Saúde atuar como retaguarda de alta densidade.",
-      "apenas os serviços de urgência e emergência exigem referenciamento prévio da atenção primária, sendo de acesso livre todos os procedimentos cirúrgicos eletivos.",
-      "a atenção hospitalar e ambulatorial especializada e demais de maior complexidade são referenciadas pelas Portas de Entrada.",
-      "a atenção hospitalar de alta complexidade integra o rol originário de Portas de Entrada do art. 9º, dispensando qualquer fluxo de referência pela atenção primária."
+      "apenas as regras (1) e (3) estão corretas, pois a atenção psicossocial constitui serviço especializado referenciado pela atenção primária.",
+      "as regras (1), (2) e (3) estão integralmente corretas e em estrita conformidade com o Decreto nº 7.508/2011.",
+      "apenas as regras (1) e (2) estão corretas, pois a ordenação do acesso cabe à central estadual de regulação, vedado o uso de critério cronológico.",
+      "apenas as regras (2) e (3) estão corretas, pois os ambulatórios especializados integram as Portas de Entrada nas Regiões com mais de cem mil habitantes.",
+      "apenas a regra (3) está correta, pois somente a atenção primária e os serviços de urgência e emergência constituem Portas de Entrada originárias no SUS."
     ],
-    "gabarito": 3,
-    "comentario": "A alternativa correta aplica a literalidade do art. 10 do Decreto nº 7.508/2011: os serviços de atenção hospitalar e os ambulatoriais especializados, entre outros de maior complexidade e densidade tecnológica, serão REFERENCIADOS pelas Portas de Entrada (definidas no art. 9º: atenção primária, urgência e emergência, atenção psicossocial e especiais de acesso aberto)."
+    "gabarito": 1,
+    "comentario": "Estudo de caso prático que testa se o candidato realmente entende como funcionam os arts. 9º, 10 e 11 do Decreto nº 7.508/2011 na vida real: (1) hospitalar eletivo e ambulatorial especializado = REFERENCIADOS pelas Portas de Entrada (art. 10); (2) CAPS (atenção psicossocial) e urgência/emergência (assim como atenção primária e especiais de acesso aberto) = PORTAS DE ENTRADA originárias (art. 9º, I a IV); e (3) ordenação geral do acesso = ATENÇÃO PRIMÁRIA, por risco + critério cronológico + proteção especial (art. 11 e parágrafo único)!"
   },
   {
     "id": "MS-SUS-245",
     "edital": "ms403",
     "simulado": 6,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Decreto nº 7.508/2011 — Vinculação Administrativa e Operacional da CIR (Art. 30, III)",
+    "assunto": "Decreto nº 7.508/2011 — Estrutura Completa da CIT, CIB e CIR (Arts. 30 a 32)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Embora a Comissão Intergestores Regional (CIR) seja a instância de pactuação consensual entre gestores no âmbito regional, o art. 30, inciso III, do Decreto nº 7.508/2011 estabelece expressamente que, para efeitos administrativos e operacionais, a CIR vincula-se:",
+    "enunciado": "Sobre a vinculação institucional, a representação e a hierarquia normativa das Comissões Intergestores (CIT, CIB e CIR) no Decreto nº 7.508/2011 (arts. 30 a 32), assinale a alternativa correta.",
     "alternativas": [
-      "ao Conselho Estadual de Saúde, integrando a estrutura de controle social com participação paritária de usuários.",
-      "ao consórcio público intermunicipal de direito privado instituído pelos prefeitos da respectiva Região de Saúde.",
-      "à Secretaria Estadual de Saúde, devendo observar as diretrizes da Comissão Intergestores Bipartite (CIB).",
-      "ao Ministério da Saúde, devendo subordinar-se diretamente às resoluções da Comissão Intergestores Tripartite (CIT).",
-      "à Secretaria Municipal de Saúde do município polo da região, sem vinculação administrativa ao Estado."
+      "A CIT vincula-se ao Ministério da Saúde; a CIB, à Secretaria Estadual de Saúde; e a CIR vincula-se à Secretaria Estadual de Saúde para fins administrativos e operacionais, observadas as diretrizes da CIB.",
+      "A vinculação administrativa e operacional da CIR à Secretaria Estadual de Saúde confere ao Governador poder hierárquico para reformar unilateralmente as pactuações consensuais celebradas pelos gestores na CIR.",
+      "Nas Comissões Intergestores, os gestores estaduais são representados pelo CONASEMS e os gestores municipais são representados pelo CONASS e pelos respectivos Conselhos Municipais de Saúde.",
+      "A CIR possui autonomia normativa plena frente à CIB para instituir novas Regiões de Saúde interestaduais e aprovar critérios próprios de financiamento em áreas de fronteira internacional.",
+      "A CIT é vinculada ao Conselho Nacional de Saúde; a CIB é vinculada à Secretaria Estadual de Saúde; e a CIR é vinculada à Secretaria Municipal de Saúde do Município sede da Região de Saúde para efeitos administrativos e operacionais."
     ],
-    "gabarito": 2,
-    "comentario": "A alternativa correta reproduz a pegadinha clássica do art. 30, inciso III, do Decreto nº 7.508/2011: a CIR, no âmbito regional, é vinculada à SECRETARIA ESTADUAL DE SAÚDE para efeitos administrativos e operacionais, devendo observar as diretrizes da CIB! Muitos candidatos erram marcando 'município polo' ou 'Ministério da Saúde'."
+    "gabarito": 0,
+    "comentario": "Leitura precisa do art. 30, incisos I, II e III, c/c art. 2º, VII, do Decreto nº 7.508/2011: CIT -> vinculada ao MS; CIB -> vinculada à SES; CIR -> vinculada à SES PARA EFEITOS ADMINISTRATIVOS E OPERACIONAIS, devendo observar as diretrizes da CIB! Note a sutileza da 5ª alternativa: a vinculação da CIR à SES é apenas para suporte administrativo e operacional — ela continua sendo instância de PACTUAÇÃO CONSENSUAL entre entes federativos autônomos (art. 2º, VII), sem subordinação hierárquica unilateral!"
   },
   {
     "id": "MS-SUS-246",
     "edital": "ms403",
     "simulado": 6,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Decreto nº 1.232/1994 — Estudo de Caso: Concorrência de Controle sobre Recursos do FNS (Art. 3º)",
+    "assunto": "Decreto nº 1.232/1994 e LC nº 141/2012 — Concorrência de Jurisdições de Controle no Fundo a Fundo",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "O prefeito de um Município alegou que, por já terem sido fiscalizados e aprovados pelo Conselho Municipal de Saúde, os recursos transferidos fundo a fundo pelo Fundo Nacional de Saúde não poderiam sofrer auditoria do Tribunal de Contas da União nem do Controle Interno federal. À luz do art. 3º do Decreto nº 1.232/1994, essa tese é:",
+    "enunciado": "Em sede de auditoria sobre despesas custeadas com recursos transferidos de forma regular e automática pelo Fundo Nacional de Saúde a um Fundo Municipal de Saúde, a procuradoria municipal sustentou que, após o crédito na conta do fundo local e a emissão de parecer favorável pelo Conselho Municipal de Saúde, os recursos teriam se incorporado ao patrimônio municipal, cabendo a fiscalização exclusivamente ao Tribunal de Contas dos Municípios. À luz do art. 3º do Decreto nº 1.232/1994, do art. 33, § 4º, da Lei nº 8.080/1990 e do art. 27 da LC nº 141/2012, essa tese é:",
     "alternativas": [
-      "procedente, pois a aprovação das contas pelo Conselho Municipal de Saúde afasta a jurisdição do Tribunal de Contas da União.",
-      "procedente para Municípios com população inferior a cinquenta mil habitantes, dispensados da atuação concomitante do TCU.",
-      "procedente em relação ao Controle Interno federal, subsistindo apenas a competência fiscalizatória do Tribunal de Contas Estadual.",
-      "improcedente apenas quando houver convênio formalizado, não se aplicando o controle do TCU às transferências fundo a fundo.",
-      "improcedente, pois a fiscalização pelo Conselho de Saúde ocorre sem prejuízo do Controle Interno do Poder Executivo e do TCU."
+      "parcialmente procedente, pois subsiste a auditoria técnica do Ministério da Saúde, mas o julgamento externo das contas relativas aos recursos transferidos pelo art. 1º do Decreto nº 1.232/1994 transfere-se ao Tribunal de Contas local.",
+      "improcedente, pois a movimentação submete-se ao Conselho de Saúde, sem prejuízo do Controle Interno do Executivo, da auditoria do MS e do Tribunal de Contas da União, dada a origem federal.",
+      "procedente quanto ao controle externo, uma vez que a modalidade fundo a fundo transfere a titularidade originária da receita ao Município, restringindo a jurisdição do Tribunal de Contas da União aos convênios voluntários.",
+      "improcedente apenas quando o parecer do Conselho Municipal de Saúde for contrário à aprovação do Relatório de Gestão, hipótese que habilita a avocação recursal pelo Tribunal de Contas da União.",
+      "procedente caso o Município já tenha atingido o piso próprio de 15% com receitas municipais, situação em que eventuais glosas federais limitam-se à retenção administrativa nos repasses mensais seguintes do FNS."
     ],
-    "gabarito": 4,
-    "comentario": "A alternativa correta aplica o art. 3º do Decreto nº 1.232/1994 a uma situação típica de auditoria/controle: os recursos transferidos pelo FNS são movimentados sob a fiscalização do respectivo Conselho de Saúde, SEM PREJUÍZO da fiscalização exercida pelos órgãos do sistema de Controle Interno do Poder Executivo e do Tribunal de Contas da União."
+    "gabarito": 1,
+    "comentario": "Tese clássica de controle externo do SUS positivada literalmente no art. 3º do Decreto nº 1.232/1994 (e jurisprudência pacífica do TCU + art. 27 da LC nº 141/2012): mesmo transferidos na modalidade regular e automática (fundo a fundo, sem convênio), os recursos oriundos do FNS mantêm sua origem federal, sujeitando-se concomitantemente à fiscalização do respectivo Conselho de Saúde, do Controle Interno do Poder Executivo, do SNA/MS e do TRIBUNAL DE CONTAS DA UNIÃO!"
   },
   {
     "id": "MS-SUS-247",
     "edital": "ms403",
     "simulado": 6,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.080/1990 — Direito à Informação e Sigilo no Atendimento (Art. 7º, V e VI)",
+    "assunto": "Lei nº 8.080/1990 — Princípios do Art. 7º: Informação ao Assistido, Divulgação e Epidemiologia",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Nos termos do art. 7º, incisos V e VI, da Lei nº 8.080/1990, dois princípios complementares asseguram transparência ao cidadão no âmbito do SUS: o direito à informação às pessoas assistidas sobre sua saúde e:",
+    "enunciado": "Sobre os princípios relativos à informação, à transparência assistencial e à orientação programática previstos nos incisos V, VI e VII do art. 7º da Lei nº 8.080/1990, informe se é verdadeiro (V) ou falso (F):\n\n( ) Constitui princípio do SUS o direito à informação, às pessoas assistidas, sobre sua saúde.\n( ) Constitui princípio do SUS a divulgação de informações quanto ao potencial dos serviços de saúde e a sua utilização pelo usuário.\n( ) Constitui princípio do SUS a utilização da epidemiologia para o estabelecimento de prioridades, a alocação de recursos e a orientação programática.\n( ) Nos serviços privados contratados ou conveniados que integram complementarmente o SUS, a divulgação de informações sobre o potencial instalado é facultativa, aplicando-se os princípios do art. 7º apenas à rede pública própria.\n\nA sequência correta é:",
     "alternativas": [
-      "a comunicação prévia às operadoras de planos privados sobre o histórico clínico dos usuários atendidos.",
-      "a divulgação reservada dos indicadores epidemiológicos apenas aos gestores federais e estaduais.",
-      "a publicação nominal dos prontuários médicos de pacientes internados no diário oficial do município.",
-      "a divulgação de informações quanto ao potencial dos serviços de saúde e a sua utilização pelo usuário.",
-      "a restrição do acesso aos horários de atendimento das unidades básicas aos conselheiros municipais."
+      "V - V - F - V.",
+      "V - F - V - F.",
+      "V - V - V - V.",
+      "V - V - V - F.",
+      "F - V - V - F."
     ],
     "gabarito": 3,
-    "comentario": "A alternativa correta reproduz a literalidade do inciso VI do art. 7º da Lei nº 8.080/1990: divulgação de informações quanto ao potencial dos serviços de saúde e a sua utilização pelo usuário (complementando o inciso V, direito à informação às pessoas assistidas sobre sua saúde). As demais violam o sigilo do prontuário ou restringem a transparência pública."
+    "comentario": "A sequência correta é V - V - V - F. Olhe a importância do caput do art. 7º da Lei nº 8.080/1990 (e do art. 37, III, do Decreto nº 7.508/2011), que derruba o 4º item: 'As ações e serviços públicos de saúde E OS SERVIÇOS PRIVADOS CONTRATADOS OU CONVENIADOS QUE INTEGRAM O SISTEMA ÚNICO DE SAÚDE (SUS) são desenvolvidos de acordo com as diretrizes previstas no art. 198 da CF, obedecendo ainda aos seguintes princípios...'. Todos os princípios do art. 7º obrigam tanto a rede pública quanto a rede privada contratada ou conveniada!"
   },
   {
     "id": "MS-SUS-248",
     "edital": "ms403",
     "simulado": 6,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.080/1990 — Igualdade da Assistência sem Preconceitos ou Privilégios (Art. 7º, IV)",
+    "assunto": "Lei nº 8.080/1990 e Decreto nº 7.508/2011 — Igualdade sem Privilégios vs. Equidade e Proteção Especial",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Um hospital conveniado ao SUS criou uma fila diferenciada para agilizar exames eletivos de servidores municipais em detrimento de outros cidadãos em igual condição clínica e ordem cronológica. À luz do art. 7º, inciso IV, da Lei nº 8.080/1990, essa prática viola diretamente o princípio da:",
+    "enunciado": "Ao cotejar o princípio da igualdade da assistência no art. 7º, inciso IV, da Lei nº 8.080/1990 com as regras de ordenação do acesso no art. 11 e parágrafo único do Decreto nº 7.508/2011, conclui-se corretamente que:",
     "alternativas": [
-      "igualdade da assistência à saúde, sem preconceitos ou privilégios de qualquer espécie.",
-      "descentralização político-administrativa com direção única em cada esfera de governo.",
-      "conjugação dos recursos financeiros, tecnológicos, materiais e humanos dos entes federativos.",
-      "participação da comunidade na formulação de estratégias e no controle da política de saúde.",
-      "organização dos serviços públicos de modo a evitar duplicidade de meios para fins idênticos."
+      "as especificidades previstas para pessoas com proteção especial prevalecem sobre a avaliação da gravidade do risco clínico iminente de morte nos serviços de urgência e emergência do SUS.",
+      "nos estabelecimentos privados filantrópicos conveniados ao SUS, admite-se a reserva de fluxo prioritário e acomodação diferenciada para usuários do SUS que efetuem complementação voluntária da tabela nacional.",
+      "a vedação a preconceitos ou privilégios harmoniza-se com a ordenação do acesso pela gravidade do risco individual e coletivo e pelo critério cronológico, observadas as especificidades de pessoas com proteção especial.",
+      "os servidores públicos contribuintes de regime próprio do ente mantenedor do hospital público detêm prioridade legal de agendamento em consultas eletivas sobre usuários não contribuintes em igual classificação de risco.",
+      "o princípio da igualdade sem privilégios impõe a adoção estrita e exclusiva da ordem cronológica de chegada em todos os serviços ambulatoriais e hospitalares do SUS, vedada a priorização clínica ou etária."
     ],
-    "gabarito": 0,
-    "comentario": "A alternativa correta identifica exatamente o princípio do art. 7º, inciso IV, da Lei nº 8.080/1990: igualdade da assistência à saúde, sem preconceitos ou privilégios de qualquer espécie (aplicável tanto aos serviços públicos quanto aos privados contratados ou conveniados que integram o SUS, art. 7º, caput)."
+    "gabarito": 2,
+    "comentario": "Questão conceitual-normativa refinada: o art. 7º, IV, da Lei nº 8.080/1990 consagra a igualdade da assistência à saúde, sem preconceitos ou privilégios de qualquer espécie (proibindo filas privilegiadas para servidores ou cobrança de 'diferença de classe' na rede conveniada!), enquanto o art. 11 e parágrafo único do Decreto nº 7.508/2011 concretizam a equidade clínica ordenando o acesso pela avaliação da gravidade do risco individual e coletivo e pelo critério cronológico, observadas as especificidades para pessoas com proteção especial (sem que prioridade legal etária se sobreponha a risco iminente de morte na emergência)."
   },
   {
     "id": "MS-SUS-249",
     "edital": "ms403",
     "simulado": 6,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.080/1990 — Subsistema de Saúde Indígena: Financiamento Complementar (Art. 19-E)",
+    "assunto": "Lei nº 8.080/1990 e LC nº 141/2012 — Saúde Indígena e Saneamento Indígena/Quilombola",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Conforme o art. 19-E da Lei nº 8.080/1990, embora caiba à União financiar o Subsistema de Atenção à Saúde Indígena com seus recursos próprios, podem atuar complementarmente no custeio e na execução das ações:",
+    "enunciado": "Articulando as normas do Subsistema de Atenção à Saúde Indígena na Lei nº 8.080/1990 (arts. 19-A a 19-H) com as regras de cômputo de despesas em ASPS na Lei Complementar nº 141/2012 (art. 3º, VII), analise as afirmativas:\n\nI. Caberá à União, com seus recursos próprios, financiar o Subsistema de Atenção à Saúde Indígena, podendo os Estados, Municípios, outras instituições governamentais e não-governamentais atuar complementarmente no custeio e execução das ações.\nII. São consideradas despesas computáveis como ASPS, para fins da LC nº 141/2012, as referentes ao saneamento básico dos distritos sanitários especiais indígenas e de comunidades remanescentes de quilombos.\nIII. O Subsistema de Atenção à Saúde Indígena deverá ser descentralizado, hierarquizado e regionalizado, tendo como base os Distritos Sanitários Especiais Indígenas, cabendo ao SUS servir-lhe de retaguarda e referência, devendo ocorrer, para essa finalidade, adaptações na estrutura e organização do SUS nas regiões onde residem as populações indígenas.\n\nAssinale a alternativa correta.",
     "alternativas": [
-      "as operadoras de planos privados de saúde mediante ressarcimento compulsório pela Funai.",
-      "os Estados, os Municípios e outras instituições governamentais e não-governamentais.",
-      "as forças armadas federais, vedada a atuação de instituições não-governamentais nas terras indígenas.",
-      "as entidades filantrópicas privadas, vedada a participação complementar de Estados e Municípios.",
-      "os Estados limítrofes com fronteiras internacionais, excluída a atuação dos Municípios locais."
+      "Apenas I está correta.",
+      "Apenas I e III estão corretas.",
+      "Apenas II e III estão corretas.",
+      "Apenas I e II estão corretas.",
+      "I, II e III estão corretas."
     ],
-    "gabarito": 1,
-    "comentario": "A alternativa correta reproduz literalmente o art. 19-E da Lei nº 8.080/1990: os Estados, Municípios, outras instituições governamentais e não-governamentais poderão atuar complementarmente no custeio e execução das ações do Subsistema de Atenção à Saúde Indígena (sem afastar a responsabilidade financiadora primária da União prevista no art. 19-C)."
+    "gabarito": 4,
+    "comentario": "Todas as três afirmativas são 100% literais! I = arts. 19-C e 19-E da Lei nº 8.080/1990; II = art. 3º, inciso VII, da LC nº 141/2012; e III = art. 19-G, caput e § 1º, da Lei nº 8.080/1990 (inclusive a parte final sobre 'adaptações na estrutura e organização do SUS nas regiões onde residem as populações indígenas para propiciar essa integração e o atendimento necessário em todos os níveis, sem discriminações'!)."
   },
   {
     "id": "MS-SUS-250",
     "edital": "ms403",
     "simulado": 6,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.080/1990 — Vedação de Comercialização de Sangue e Hemoderivados (CF Art. 199, § 4º e Lei 8.080)",
+    "assunto": "CF/88 Art. 199, § 4º e Lei nº 8.080/1990 — Sangue, Hemoderivados, Hemocentros e Insumos",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "De acordo com o art. 199, § 4º, da Constituição Federal combinado com o art. 6º, inciso VI, da Lei nº 8.080/1990, relativamente à coleta, processamento e transfusão de sangue e seus derivados e à remoção de órgãos e tecidos humanos:",
+    "enunciado": "Sobre o regime constitucional e legal aplicável ao sangue, aos hemoderivados e aos hemocentros na Constituição Federal (art. 199, § 4º), na Lei nº 8.080/1990 (arts. 4º, 6º, 17 e 18) e na LC nº 141/2012 (art. 3º, V), assinale a afirmativa INCORRETA.",
     "alternativas": [
-      "a remoção de órgãos para fins de pesquisa científica dispensa regulamentação legal quando realizada em hospitais universitários.",
-      "é autorizada a remuneração financeira direta aos doadores voluntários de sangue em situações de baixa nos estoques estaduais.",
-      "a lei disporá sobre as condições e requisitos para remoção, coleta e transfusão, sendo vedado todo tipo de comercialização.",
-      "a fiscalização da qualidade de sangue e hemoderivados não integra o campo de atuação do SUS, cabendo à iniciativa privada.",
-      "é permitida a comercialização de plasma e hemoderivados excedentes por hemocentros privados conveniados ao SUS."
+      "A coordenação da rede de hemocentros e a gerência de todas as unidades hemoterápicas públicas constituem competência privativa da direção nacional do SUS, vedada a transferência de gestão de hemocentros aos Estados ou Municípios.",
+      "Incluem-se no SUS as instituições públicas federais, estaduais e municipais de controle de qualidade, pesquisa e produção de insumos e medicamentos, inclusive de sangue e hemoderivados.",
+      "A lei disporá sobre as condições e os requisitos que facilitem a remoção de órgãos, tecidos e substâncias humanas para fins de transplante, pesquisa e tratamento, bem como a coleta, processamento e transfusão de sangue e seus derivados, sendo vedado todo tipo de comercialização.",
+      "Constituem despesas computáveis como ASPS na LC nº 141/2012 aquelas referentes à produção, aquisição e distribuição de insumos específicos dos serviços públicos de saúde, tais como imunobiológicos, sangue e hemoderivados.",
+      "Compete à direção estadual coordenar a rede estadual de laboratórios de saúde pública e hemocentros e gerir essas unidades enquanto não transferidas a outros gestores, competindo à direção municipal gerir laboratórios públicos de saúde e hemocentros no seu âmbito."
     ],
-    "gabarito": 2,
-    "comentario": "A alternativa correta reproduz o art. 199, § 4º, da CF/88 em articulação com o art. 6º, VI, da Lei nº 8.080/1990: a lei disporá sobre as condições e os requisitos que facilitem a remoção de órgãos, tecidos e substâncias humanas para fins de transplante, pesquisa e tratamento, bem como a coleta, processamento e transfusão de sangue e seus derivados, sendo VEDADO todo tipo de comercialização."
+    "gabarito": 0,
+    "comentario": "A alternativa INCORRETA é desmentida diretamente pelo art. 17, inciso VIII ('coordenar a rede estadual de laboratórios de saúde pública e hemocentros, e gerir essas unidades ENQUANTO NÃO TRANSFERIDAS a outros gestores') e pelo art. 18, inciso VIII ('gerir laboratórios públicos de saúde e hemocentros') da Lei nº 8.080/1990! Todas as demais reproduzem fielmente a CF/88 (art. 199, § 4º), a Lei nº 8.080/1990 (art. 4º, § 1º) e a LC nº 141/2012 (art. 3º, V)."
   },
   {
     "id": "MS-SUS-251",
     "edital": "ms403",
     "simulado": 6,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "LC nº 141/2012 — Regra de Aplicação da União: EC nº 86/2015 vs. Art. 5º Original da LC nº 141",
+    "assunto": "LC nº 141/2012 vs. CF/88 (EC nº 86/2015) — Evolução da Regra de Aplicação Mínima da União",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Ao analisar a evolução normativa do financiamento federal do SUS para o cargo de Analista, observa-se uma importante diferença entre a redação original do art. 5º da LC nº 141/2012 e a regra constitucional hoje vigente no art. 198, § 2º, I, da CF/88 (EC nº 86/2015). Essa diferença consiste no fato de que:",
+    "enunciado": "Sobre o piso mínimo anual de aplicação da União em ações e serviços públicos de saúde, considerando o confronto entre a redação literal do art. 5º da Lei Complementar nº 141/2012 e o art. 198, § 2º, inciso I, da Constituição Federal (com a redação dada pela EC nº 86/2015), informe se é verdadeiro (V) ou falso (F):\n\n( ) Em sua redação original de 2012, o art. 5º da LC nº 141/2012 previa que a União aplicaria, anualmente, o montante correspondente ao valor empenhado no exercício financeiro anterior acrescido de, no mínimo, o percentual correspondente à variação nominal do Produto Interno Bruto (PIB) ocorrida no ano anterior ao da lei orçamentária anual.\n( ) Na redação constitucional vigente introduzida pela EC nº 86/2015 no art. 198, § 2º, I, da CF/88, o piso anual da União em ASPS não será inferior a 15% da Receita Corrente Líquida (RCL) do respectivo exercício financeiro.\n( ) Diferentemente de Estados e Municípios, cuja base incide sobre impostos e transferências constitucionais específicas, o piso constitucional vigente da União toma por base a Receita Corrente Líquida federal do respectivo exercício.\n( ) Caso ocorra variação negativa da Receita Corrente Líquida federal entre dois exercícios, a Constituição autoriza a União a computar despesas com aposentadorias e pensões dos servidores ativos do Ministério da Saúde até o limite de dois pontos percentuais do piso.\n\nA sequência correta é:",
     "alternativas": [
-      "ambas as normas adotam o percentual de 15% da arrecadação do Imposto de Renda e do IPI, sem qualquer referência à variação do PIB ou à Receita Corrente Líquida.",
-      "a EC nº 86/2015 manteve o critério da variação nominal do PIB previsto na LC nº 141/2012, substituindo apenas o percentual dos Estados de 12% para 15%.",
-      "a LC nº 141/2012 dispensava a União de qualquer aplicação mínima anual, tendo a EC nº 86/2015 criado o piso federal vinculado ao salário mínimo nacional.",
-      "o art. 5º da LC nº 141 fixava 12% dos impostos federais, enquanto a EC nº 86/2015 reduziu o piso federal para 10% da Receita Corrente Bruta da União.",
-      "a LC 141 previa valor anterior mais variação nominal do PIB, enquanto a CF vigente fixa 15% da RCL."
+      "V - V - F - F.",
+      "V - V - V - V.",
+      "F - V - V - F.",
+      "V - V - V - F.",
+      "V - F - V - F."
     ],
-    "gabarito": 4,
-    "comentario": "A alternativa correta esclarece a principal fonte de confusão em provas econômicas/financeiras do SUS: o texto original do art. 5º da LC nº 141/2012 vinculava o mínimo da União ao valor empenhado no exercício anterior acrescido da variação nominal do PIB; posteriormente, a EC nº 86/2015 alterou o art. 198, § 2º, I, da CF/88 para fixar o piso federal em 15% da Receita Corrente Líquida (RCL) do respectivo exercício financeiro."
+    "gabarito": 3,
+    "comentario": "A sequência correta é V - V - V - F. Os três primeiros itens dominam com perfeição a relação entre a LC nº 141/2012 (art. 5º) e a EC nº 86/2015 (art. 198, § 2º, I, CF/88). O 4º item é FALSO porque a vedação ao cômputo de aposentadorias e pensões como ASPS (art. 4º, inciso I, da LC nº 141/2012) é absoluta para TODAS as esferas (União, Estados, DF e Municípios), sem qualquer exceção em caso de queda da RCL!"
   },
   {
     "id": "MS-SUS-252",
     "edital": "ms403",
     "simulado": 6,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "LC nº 141/2012 — Operação de Unidades e Gestão Pública como ASPS (Art. 3º, XII)",
+    "assunto": "LC nº 141/2012 — Fronteira Fina entre os Arts. 2º, 3º e 4º na Gestão Operacional",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Nos termos do art. 3º, inciso XII, da Lei Complementar nº 141/2012, observadas as diretrizes de acesso universal, igualitário e gratuito e conformidade com os Planos de Saúde, constitui despesa regularmente computável como ASPS:",
+    "enunciado": "Uma auditoria do Ministério da Saúde avalia quatro rubricas lançadas como ASPS pelo Fundo Estadual de Saúde:\n\nI. Custeio de contratos de manutenção predial, limpeza hospitalar, vigilância patrimonial e tecnologia da informação de unidades prestadoras de serviços públicos de saúde e da sede da Secretaria Estadual de Saúde, imprescindíveis à operação e gestão do SUS.\nII. Pagamento de indenização de transporte e diárias a equipes estaduais de vigilância epidemiológica e sanitária em missão oficial de inspeção no interior do Estado.\nIII. Subvenção financeira repassada ao instituto de assistência à saúde dos servidores públicos estaduais para cobertura de déficit atuarial da carteira de atendimento ambulatorial exclusivo do funcionalismo.\nIV. Execução de obras de ampliação e reforma do laboratório central de saúde pública (Lacen) e do hemocentro coordenador estadual.\n\nÀ luz dos arts. 2º, 3º e 4º da LC nº 141/2012, são computáveis no piso estadual de 12% apenas:",
     "alternativas": [
-      "a gestão do sistema público de saúde e a operação de unidades prestadoras de serviços públicos de saúde.",
-      "o custeio de previdência complementar fechada para os diretores das fundações hospitalares estaduais.",
-      "a pavimentação de estradas vicinais rurais para facilitar o escoamento agrícola próximo a postos de saúde.",
-      "o pagamento de benefícios eventuais de auxílio-funeral e auxílio-natalidade da política de assistência social.",
-      "a concessão de subsídio tributário para operadoras privadas de planos de saúde coletivos empresariais."
+      "I, II e IV.",
+      "II e IV.",
+      "I, II, III e IV.",
+      "I e IV.",
+      "I, II e III."
     ],
     "gabarito": 0,
-    "comentario": "A alternativa correta reproduz a literalidade do art. 3º, inciso XII, da LC nº 141/2012 (gestão do sistema público de saúde e operação de unidades prestadoras de serviços públicos de saúde). Todas as demais listam despesas estranhas ao setor saúde ou vedadas pelo art. 4º."
+    "comentario": "Olhe como o item I derruba quem não leu os incisos XI e XII do art. 3º da LC nº 141/2012: ações de apoio administrativo realizadas pelas instituições públicas do SUS e imprescindíveis à execução das ASPS (XI), bem como gestão do sistema público de saúde e operação de unidades prestadoras de serviços públicos de saúde (XII) SÃO COMPUTÁVEIS! II (art. 3º, I e X) e IV (art. 3º, IV, V e IX) também são computáveis. Apenas o item III é expressamente VEDADO pelo art. 4º, inciso X (assistência à saúde que não atenda ao princípio de acesso universal)!"
   },
   {
     "id": "MS-SUS-253",
     "edital": "ms403",
     "simulado": 6,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "LC nº 141/2012 — Estudo de Caso: Déficit no Mínimo Municipal e Compensação no Ano Seguinte (Art. 25)",
+    "assunto": "LC nº 141/2012 — Estudo de Caso Numérico: Apuração do Mínimo, RAP sem Caixa e Compensação (Arts. 24 e 25)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Um Município arrecadou R$ 100 milhões na base constitucional do art. 7º da LC nº 141/2012 em 2025, mas aplicou apenas R$ 13 milhões em ASPS (abaixo dos 15% obrigatórios). Conforme o art. 25 da LC nº 141/2012, no exercício de 2026 esse Município deverá:",
+    "enunciado": "No exercício de 2025, um Município teve receita total da base do art. 7º da LC nº 141/2012 igual a R$ 200 milhões (piso mínimo de 15% = R$ 30 milhões). Ao encerrar o exercício, constatou-se que o Fundo Municipal de Saúde teve despesas com ASPS liquidadas e pagas de R$ 27 milhões, além de R$ 4 milhões em despesas de ASPS empenhadas e não liquidadas inscritas em Restos a Pagar; contudo, as disponibilidades de caixa ao final do exercício consolidadas no Fundo de Saúde somavam apenas R$ 1 milhão. Nos termos dos arts. 24 e 25 da LC nº 141/2012, o valor efetivamente computável em 2025 e a obrigação para 2026 são, respectivamente:",
     "alternativas": [
-      "recolher os R$ 2 milhões diretamente ao Tesouro Nacional como multa administrativa desvinculada da área de saúde.",
-      "aplicar o mínimo de 15% referente a 2026 acrescido da diferença de R$ 2 milhões não aplicada em 2025, sem prejuízo das demais sanções cabíveis.",
-      "aplicar apenas os 15% ordinários de 2026, ficando dispensado de compensar os R$ 2 milhões se o Conselho de Saúde aprovar justificativa fiscal.",
-      "abater os R$ 2 milhões da vinculação constitucional da área de educação de 2026 para equilibrar o orçamento municipal.",
-      "parcelar os R$ 2 milhões em até cinco exercícios financeiros consecutivos mediante acordo assinado na Comissão Intergestores Bipartite."
+      "R$ 27 milhões computáveis em 2025, pois despesas empenhadas e não liquidadas jamais entram no cálculo do piso, gerando recomposição de R$ 3 milhões em 2026.",
+      "R$ 30 milhões computáveis em 2025, desde que exista disponibilidade de caixa livre de R$ 3 milhões na conta única geral do Tesouro Municipal fora do Fundo de Saúde.",
+      "R$ 28 milhões computáveis em 2025, podendo a diferença de R$ 2 milhões ser compensada em duas parcelas anuais de R$ 1 milhão nos exercícios de 2026 e 2027.",
+      "R$ 31 milhões computáveis em 2025, tendo o Município cumprido integralmente o piso de 15% com superávit de R$ 1 milhão para o exercício de 2026.",
+      "R$ 28 milhões computáveis em 2025, devendo a diferença de R$ 2 milhões ser acrescida ao montante mínimo constitucional de 15% devido em 2026."
     ],
-    "gabarito": 1,
-    "comentario": "A alternativa correta aplica numericamente o art. 25 da LC nº 141/2012 (formato clássico para Analista Econômico-Financeiro 403!): o mínimo de 2025 era 15% de R$ 100 milhões = R$ 15 milhões; aplicando R$ 13 milhões, restou diferença de R$ 2 milhões, que deverá ser acrescida ao montante mínimo a ser aplicado no exercício imediatamente subsequente (2026), SEM PREJUÍZO do mínimo devido naquele exercício!"
+    "gabarito": 4,
+    "comentario": "QUE QUESTÃO SENSACIONAL PARA ANALISTA ECONÔMICO-FINANCEIRO 403!! Cálculo direto sobre o art. 24 (I e II) e o art. 25 da LC nº 141/2012: computam-se R$ 27 milhões (liquidadas e pagas, art. 24, I) + os Restos a Pagar empenhados e não liquidados ATÉ O LIMITE DAS DISPONIBILIDADES DE CAIXA CONSOLIDADAS NO FUNDO DE SAÚDE (R$ 1 milhão, e não os R$ 4 milhões inscritos nem caixa geral fora do Fundo, art. 24, II!) = R$ 28 milhões! Como o mínimo de 15% sobre R$ 200 milhões era R$ 30 milhões, faltaram R$ 2 milhões, que deverão ser acrescidos integralmente ao mínimo do exercício imediatamente subsequente (2026, art. 25)!"
   },
   {
     "id": "MS-SUS-254",
     "edital": "ms403",
     "simulado": 6,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "LC nº 141/2012 — Apreciação do Relatório Quadrimestral na Casa Legislativa e no Conselho (Art. 36, §§ 4º e 5º)",
+    "assunto": "LC nº 141/2012 — Modelo Simplificado do RDQA, Audiência Pública e Parecer do RAG (Art. 36)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Nos termos do art. 36, §§ 4º e 5º, da Lei Complementar nº 141/2012, acerca do rito de apresentação do relatório detalhado do quadrimestre anterior elaborado pelo gestor do SUS em cada ente da Federação:",
+    "enunciado": "Sobre as regras específicas dos §§ 1º a 5º do art. 36 da Lei Complementar nº 141/2012 relativas aos relatórios de prestação de contas e ao planejamento anual, assinale a alternativa correta.",
     "alternativas": [
-      "o modelo padronizado do relatório quadrimestral é aprovado pela Agência Nacional de Saúde Suplementar e encaminhado ao Poder Judiciário.",
-      "a audiência pública quadrimestral na Casa Legislativa é obrigatória para a União e os Estados, sendo facultativa para os Municípios.",
-      "o relatório seguirá modelo padronizado pelo CNS e será apresentado em audiência pública na Casa Legislativa até o fim de maio, setembro e fevereiro.",
-      "o relatório seguirá modelo definido livremente por cada prefeito e será encaminhado por ofício reservado ao Legislativo sem audiência pública.",
-      "a apresentação em audiência pública ocorre uma única vez por ano até o final de março, dispensando prestação de contas quadrimestral."
+      "O Relatório de Gestão anual deve ser encaminhado ao Conselho de Saúde até 30 de abril do exercício subsequente, cabendo à Comissão Intergestores Bipartite homologar o parecer conclusivo emitido pelo colegiado local.",
+      "O modelo simplificado do relatório quadrimestral aplica-se aos Municípios com população inferior a 100 mil habitantes, os quais ficam dispensados das audiências públicas de maio e setembro, apresentando apenas o consolidado anual em fevereiro.",
+      "O relatório quadrimestral segue modelo aprovado pelo CNS, admitido modelo simplificado para Municípios com menos de 50 mil habitantes, e é apresentado até o fim de maio, setembro e fevereiro em audiência no Legislativo.",
+      "A Programação Anual de Saúde deve ser encaminhada para ciência do Conselho de Saúde em até trinta dias após a sanção da Lei Orçamentária Anual, dispensada deliberação aprovativa prévia à LDO.",
+      "A apresentação do relatório quadrimestral em audiência pública ocorre perante o plenário do Conselho de Saúde até o final de abril, agosto e dezembro, remetendo-se cópia impressa à Casa Legislativa em até trinta dias."
     ],
     "gabarito": 2,
-    "comentario": "A alternativa correta reproduz os §§ 4º e 5º do art. 36 da LC nº 141/2012: o relatório detalhado do quadrimestre anterior seguirá modelo padronizado aprovado pelo Conselho Nacional de Saúde (CNS) e será apresentado pelo gestor do SUS, em audiência pública na Casa Legislativa do respectivo ente da Federação (União, Estados, DF e Municípios), até o final dos meses de maio, setembro e fevereiro."
+    "comentario": "Detalhe finíssimo do art. 36, §§ 4º e 5º, da LC nº 141/2012 que cai direto em provas da banca: o modelo padronizado é aprovado pelo CNS, admitindo-se modelo simplificado para Municípios com população INFERIOR A 50 MIL HABITANTES (§ 4º — sem jamais dispensar as 3 audiências públicas quadrimestrais na Casa Legislativa até o final de maio, setembro e fevereiro, § 5º!). Nas demais: o RAG vai até 30 de março (§ 1º) e a PAS vai para aprovação do Conselho ANTES da data de encaminhamento da LDO (§ 2º)."
   },
   {
     "id": "MS-SUS-255",
     "edital": "ms403",
     "simulado": 6,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "LC nº 141/2012 — Padronização dos Demonstrativos e Sistema Eletrônico Centralizado (Art. 39, §§ 1º e 2º)",
+    "assunto": "LC nº 141/2012 — Operacionalização do SIOPS, Fé Pública e Prazo de Comunicação (Art. 39)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "De acordo com o art. 39, §§ 1º e 2º, da Lei Complementar nº 141/2012, o sistema eletrônico centralizado de registro das informações sobre orçamentos públicos em saúde (SIOPS) mantido pelo Ministério da Saúde tem por características:",
+    "enunciado": "Nos termos do art. 39 e seus parágrafos da Lei Complementar nº 141/2012, informe se é verdadeiro (V) ou falso (F) o que se afirma sobre o Sistema de Informações sobre Orçamentos Públicos em Saúde (SIOPS):\n\n( ) A União, os Estados, o Distrito Federal e os Municípios manterão registro contábil relativo às despesas efetuadas com ASPS e declararão os dados em sistema eletrônico centralizado mantido pelo Ministério da Saúde, com acesso público e gratuito.\n( ) Os dados declarados no sistema eletrônico centralizado têm fé pública e são de responsabilidade do gestor de saúde de cada ente da Federação.\n( ) O Ministério da Saúde dará ciência aos Tribunais de Contas, ao Ministério Público e aos Conselhos de Saúde sempre que verificada a ausência de alimentação ou o descumprimento dos percentuais mínimos apurados a partir do sistema.\n( ) A transmissão tempestiva e homologada dos dados no SIOPS produz quitação plena das contas anuais do gestor do SUS, vinculando a emissão de parecer prévio favorável pelo Tribunal de Contas competente.\n\nA sequência correta é:",
     "alternativas": [
-      "a adesão facultativa dos entes municipais que já publiquem seus balanços anuais em jornais impressos de circulação regional.",
-      "a dispensa automática de auditorias do Tribunal de Contas sempre que o gestor transmitir os dados bimestrais dentro do prazo regulamentar.",
-      "a substituição integral da Lei Orçamentária Anual e do Plano Plurianual dos Municípios no âmbito da gestão financeira da saúde.",
-      "armazenamento obrigatório de dados com acesso público e disponibilização aos órgãos de controle do mínimo.",
-      "o sigilo bancário sobre as despesas declaradas pelos Estados e Municípios, impedindo o acesso direto de cidadãos e conselheiros de saúde."
+      "F - V - V - F.",
+      "V - V - V - F.",
+      "V - V - F - F.",
+      "V - F - V - F.",
+      "V - V - V - V."
     ],
-    "gabarito": 3,
-    "comentario": "A alternativa correta reflete o art. 39, §§ 1º a 4º, da LC nº 141/2012: o Ministério da Saúde manterá sistema centralizado (SIOPS) com registro obrigatório e atualizado das informações declaradas pelos entes, de amplo acesso público e disponibilizado aos órgãos de controle interno e externo (TCU/TCEs/TCMs) e ao Ministério Público para acompanhamento do cumprimento dos mínimos constitucionais."
+    "gabarito": 1,
+    "comentario": "A sequência correta é V - V - V - F. Os três primeiros itens espelham o art. 39 da LC nº 141/2012. O 4º item é FALSO porque os dados no SIOPS são DECLARATÓRIOS (ainda que dotados de fé pública para fins de monitoramento e travas automáticas, ficam inteiramente sujeitos à auditoria e verificação da veracidade pelo Tribunal de Contas, pelo SNA e pelo Conselho de Saúde, art. 38, V, jamais gerando quitação vinculante!)."
   },
   {
     "id": "MS-PORT-051",
@@ -9301,589 +9301,589 @@ window.BANCO_MS403 = [
     "edital": "ms403",
     "simulado": 7,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.080/1990 — Atualizações (2023–2025)",
+    "assunto": "Lei nº 8.080/1990 — Atualizações Legislativas Recentes (2023 a 2025)",
     "origem": "ia",
     "banca": "Inédita (Padrão FGV / EBSERH)",
-    "enunciado": "Considerando as alterações legislativas recentes promovidas na Lei nº 8.080/1990 entre 2023 e 2025, especialmente quanto aos arts. 6º, 6º-A e 7º, assinale a alternativa correta.",
+    "enunciado": "Entre 2023 e 2025, a Lei nº 8.080/1990 recebeu importantes atualizações legislativas. Informe se é verdadeiro (V) ou falso (F) o que se afirma a seguir:\n\n( ) A Lei nº 14.679/2023 incluiu no art. 7º o princípio da proteção integral dos direitos humanos de todos os usuários e especial atenção à identificação de maus-tratos, de negligência e de violência sexual praticados contra crianças e adolescentes.\n( ) A Lei nº 15.126/2025 incluiu expressamente a 'atenção humanizada' como princípio no inciso XVI do art. 7º da Lei Orgânica da Saúde.\n( ) A Lei nº 15.120/2025 alterou o art. 19-Q, § 1º, assegurando na composição da Conitec a participação, com direito a voto, de representante de organização da sociedade civil constituída há mais de dois anos e atuante na área da respectiva especialidade ou patologia.\n( ) A Lei nº 14.654/2023 incluiu o art. 6º-A, determinando a divulgação mensal, nos portais das Secretarias Estaduais de Saúde, dos estoques de medicamentos do componente especializado sob gestão municipal e estadual.\n\nA sequência correta é:",
     "alternativas": [
-      "A atenção humanizada permanece prevista em portarias da Política Nacional de Humanização, sem ter sido incorporada expressamente ao rol de princípios do art. 7º da Lei Orgânica da Saúde.",
-      "Constitui princípio do SUS a proteção integral dos direitos humanos e atenção especial à identificação de maus-tratos, negligência e violência sexual contra crianças e adolescentes.",
-      "A garantia de ambiente com privacidade e restrição de acesso ao agressor para mulheres vítimas de violência aplica-se aos hospitais públicos próprios, não alcançando a rede conveniada.",
-      "As instâncias gestoras do SUS devem divulgar na internet os estoques de medicamentos das farmácias públicas com atualização mensal e acesso restrito a servidores cadastrados.",
-      "A assistência toxicológica e a política de saúde bucal passaram a integrar o SUS mediante decretos regulamentares, sem inclusão expressa no art. 6º da Lei nº 8.080/1990."
+      "V - V - F - V.",
+      "V - V - F - F.",
+      "V - F - V - F.",
+      "V - V - V - F.",
+      "F - V - V - V."
     ],
-    "gabarito": 1,
-    "comentario": "A alternativa correta reproduz o art. 7º, inciso XV, da Lei nº 8.080/1990 (incluído pela Lei nº 14.679/2023). As demais contêm erros pontuais: o art. 6º-A (Lei 14.654/2023) prevê atualização quinzenal acessível ao cidadão comum; a Lei 15.126/2025 incluiu expressamente a atenção humanizada no art. 7º, XVI; o art. 7º, parágrafo único (Lei 14.847/2024) abrange rede própria e conveniada; e saúde bucal (Lei 14.572/2023) e assistência toxicológica (Lei 14.715/2023) estão expressamente no art. 6º."
+    "gabarito": 3,
+    "comentario": "Excelente questão integradora das atualizações 2023–2025 para o PSS MS 2026: os três primeiros itens são VERDADEIROS (art. 7º, XV; art. 7º, XVI; e art. 19-Q, § 1º). O 4º item é FALSO em três detalhes sutis frente ao art. 6º-A: a obrigação recai sobre TODAS as diferentes instâncias gestoras (não só SES), abrange os estoques das farmácias públicas sob sua gestão (não só componente especializado) e exige atualização QUINZENAL (não mensal!)."
   },
   {
     "id": "MS-SUS-101",
     "edital": "ms403",
     "simulado": 7,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "LC nº 141/2012 — Relatório Anual de Gestão e Parecer do Conselho de Saúde (Art. 36, §§ 1º e 2º)",
+    "assunto": "LC nº 141/2012 — Rito e Prazos do Relatório Anual de Gestão e do RDQA (Art. 36)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia / AOCP)",
-    "enunciado": "Nos termos do art. 36, §§ 1º e 2º, da Lei Complementar nº 141/2012, o gestor do SUS encaminhará o Relatório de Gestão ao respectivo Conselho de Saúde, que emitirá parecer conclusivo, observando-se como prazo limite para o envio anual pelo gestor o dia:",
+    "enunciado": "Acerca dos instrumentos de comprovação, prestação de contas e transparência previstos no art. 36 da Lei Complementar nº 141/2012, assinale a alternativa correta.",
     "alternativas": [
-      "31 de maio do ano seguinte ao da execução financeira, coincidindo com a primeira audiência pública quadrimestral realizada na Casa Legislativa.",
-      "30 de abril do ano seguinte ao da execução financeira, com encaminhamento simultâneo à Comissão Intergestores Tripartite para aprovação final.",
-      "28 de fevereiro do ano seguinte ao da execução financeira, cabendo ao Tribunal de Contas emitir o parecer conclusivo em lugar do Conselho.",
-      "30 de março do ano seguinte ao da execução financeira, cabendo ao respectivo Conselho de Saúde emitir parecer conclusivo sobre o cumprimento da lei.",
-      "31 de janeiro do ano seguinte ao da execução financeira, dispensado o parecer conclusivo quando o SIOPS estiver homologado."
+      "Os entes da Federação deverão encaminhar a programação anual de saúde ao respectivo Conselho de Saúde até 30 de março do exercício em curso, ficando dispensados da apresentação do relatório do terceiro quadrimestre na Casa Legislativa em razão da consolidação anual.",
+      "O Relatório de Gestão anual vai ao Conselho de Saúde até 30 de março do ano seguinte para parecer conclusivo, e o relatório quadrimestral é apresentado em audiência pública no Legislativo até o fim de maio, setembro e fevereiro.",
+      "O Relatório de Gestão anual será enviado ao respectivo Conselho de Saúde até o dia 30 de abril do ano seguinte ao da execução financeira para aprovação deliberativa, enquanto o relatório quadrimestral será apresentado em audiência pública na Casa Legislativa até o final de abril, agosto e dezembro.",
+      "O Relatório de Gestão anual seguirá modelo padronizado aprovado pela Comissão Intergestores Tripartite e deverá ser encaminhado ao Tribunal de Contas até 30 de março, após homologação prévia do parecer conclusivo pelo chefe do Poder Executivo.",
+      "O relatório detalhado referente ao quadrimestre anterior seguirá modelo padronizado pelo Ministério da Fazenda e da Saúde em ato conjunto, devendo ser apresentado ao Conselho de Saúde e à Casa Legislativa até trinta dias após o encerramento de cada bimestre."
     ],
-    "gabarito": 3,
-    "comentario": "A alternativa correta reproduz a literalidade do art. 36, § 1º, da LC nº 141/2012: a comprovação do cumprimento da lei pelo gestor se dará por meio do Relatório de Gestão anual, que será enviado ao respectivo Conselho de Saúde até o dia 30 de março do ano seguinte ao da execução financeira, cabendo ao Conselho emitir parecer conclusivo. As demais erram a data legal (30 de março) ou deslocam a competência do parecer conclusivo."
+    "gabarito": 1,
+    "comentario": "Zero contradição com o enunciado e cinco alternativas com datas e fluxos verossímeis! Pelo art. 36 da LC nº 141/2012: (§ 1º) RAG anual enviado ao Conselho de Saúde até 30 DE MARÇO do ano seguinte, cabendo ao Conselho emitir parecer conclusivo; (§ 4º) o relatório segue modelo padronizado aprovado pelo CONSELHO NACIONAL DE SAÚDE (não pela CIT nem Fazenda); e (§ 5º) o relatório quadrimestral é apresentado em audiência pública na Casa Legislativa até o final dos meses de MAIO, SETEMBRO e FEVEREIRO (todos os 3 quadrimestres!)."
   },
   {
     "id": "MS-SUS-102",
     "edital": "ms403",
     "simulado": 7,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "LC nº 141/2012 — Despesas Consideradas ASPS (Art. 3º)",
+    "assunto": "LC nº 141/2012 — Julgamento de Itens sobre Despesas Computáveis e Vedadas (Arts. 3º e 4º)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia / AOCP)",
-    "enunciado": "Nos termos do art. 3º da Lei Complementar nº 141/2012, observadas as diretrizes de acesso universal, igualitário e gratuito, serão consideradas despesas com ações e serviços públicos de saúde (ASPS) aquelas destinadas a:",
+    "enunciado": "Considere as seguintes despesas realizadas por uma Secretaria Estadual de Saúde ao longo do exercício financeiro:\n\nI. Ações de apoio administrativo realizadas pelas instituições públicas do SUS e imprescindíveis à execução das ações e serviços públicos de saúde.\nII. Desenvolvimento científico e tecnológico e controle de qualidade promovidos por instituições do SUS.\nIII. Obras de infraestrutura viária e de drenagem urbana executadas no entorno imediato de um novo hospital regional público, essenciais para viabilizar o acesso de ambulâncias à unidade.\nIV. Manejo ambiental vinculado diretamente ao controle de vetores de doenças.\n\nNos termos dos arts. 3º e 4º da Lei Complementar nº 141/2012, podem ser computadas para fins de apuração do percentual mínimo de 12% em ASPS apenas as despesas indicadas em:",
     "alternativas": [
-      "pagamento de aposentadorias e pensões dos servidores públicos inativos da área da saúde e de seus dependentes.",
-      "vigilância em saúde, incluindo a epidemiológica e a sanitária, bem como capacitação do pessoal de saúde do SUS.",
-      "construção de vias expressas de infraestrutura urbana destinadas a facilitar o tráfego próximo a hospitais privados.",
-      "assistência médico-hospitalar restrita aos servidores estatutários estaduais e familiares em plano de saúde fechado.",
-      "limpeza urbana, remoção de resíduos sólidos domiciliares e obras gerais de pavimentação de vias públicas urbanas."
+      "I, II, III e IV.",
+      "I, III e IV.",
+      "II e IV.",
+      "I, II e IV.",
+      "I e II."
     ],
-    "gabarito": 1,
-    "comentario": "A alternativa correta reproduz os incisos I e III do art. 3º da LC nº 141/2012 (vigilância em saúde, incluindo a epidemiológica e a sanitária; e capacitação do pessoal de saúde do SUS). As demais listam hipóteses expressamente vedadas pelo art. 4º da LC nº 141/2012 (incisos I, IV, VIII e X)."
+    "gabarito": 3,
+    "comentario": "Olhe a malícia típica da banca nos itens I e III: muitos candidatos têm medo de marcar 'ações de apoio administrativo' (item I), mas elas são EXPRESSAMENTE computáveis pelo art. 3º, inciso XI, da LC nº 141/2012! Em contrapartida, muitos marcam o item III ('obras de infraestrutura essenciais para acesso de ambulâncias ao hospital'), que é EXPRESSAMENTE VEDADO pelo art. 4º, inciso VIII ('obras de infraestrutura, ainda que realizadas para beneficiar direta ou indiretamente a rede de saúde')! II (art. 3º, IV) e IV (art. 3º, VII) também são computáveis."
   },
   {
     "id": "MS-SUS-103",
     "edital": "ms403",
     "simulado": 7,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "LC nº 141/2012 — Fundo de Saúde e Controle (Art. 14 e Art. 31)",
+    "assunto": "LC nº 141/2012 — Unidade Orçamentária e Gestora e Exceção Federal (Arts. 12 e 14)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia / AOCP)",
-    "enunciado": "De acordo com a Lei Complementar nº 141/2012 (arts. 14 e 36), os recursos públicos destinados a ações e serviços públicos de saúde devem ser geridos por meio do Fundo de Saúde, sendo correto afirmar que:",
+    "enunciado": "Nos termos dos arts. 12 e 14 da Lei Complementar nº 141/2012, o Fundo de Saúde, instituído por lei e mantido em funcionamento pela administração direta da União, dos Estados, do Distrito Federal e dos Municípios, sob fiscalização dos respectivos Conselhos de Saúde, constituirá a unidade orçamentária e gestora dos recursos destinados a ASPS, RESSALVADOS:",
     "alternativas": [
-      "a União passou a executar a totalidade das ações federais de saúde por intermédio do orçamento fiscal ordinário, extinguindo o Fundo Nacional de Saúde como unidade gestora.",
-      "os recursos destinados à saúde podem ser mantidos em conta única não identificada do Tesouro estadual ou municipal, integrados às receitas gerais de infraestrutura.",
-      "o Conselho de Saúde atua na aprovação prévia do Plano de Saúde, mas não participa da apreciação da prestação de contas nem emite parecer sobre o Relatório de Gestão.",
-      "o Fundo de Saúde constitui a unidade orçamentária e gestora dos recursos destinados a ASPS, ressalvados os repassados diretamente às unidades vinculadas ao Ministério da Saúde.",
-      "o Relatório Anual de Gestão deve ser submetido diretamente ao Tribunal de Contas competente, dispensado o encaminhamento ao Conselho de Saúde quando aprovado pelo Legislativo."
+      "os recursos destinados ao pagamento da folha de pessoal ativo da atenção primária nos Municípios com menos de cinquenta mil habitantes.",
+      "os recursos repassados diretamente às unidades vinculadas ao Ministério da Saúde.",
+      "os recursos aplicados diretamente pelos hospitais universitários estaduais e pelas fundações municipais de direito privado.",
+      "os recursos executados por consórcios públicos intermunicipais de saúde constituídos sob a forma de associação pública.",
+      "os recursos provenientes de operações de crédito externo contratadas pelos Estados para construção de hospitais regionais."
     ],
-    "gabarito": 3,
-    "comentario": "A alternativa correta reproduz o art. 14 da LC nº 141/2012: o Fundo de Saúde, instituído por lei e mantido em funcionamento sob a fiscalização dos Conselhos de Saúde, será a unidade orçamentária e gestora dos recursos destinados a ASPS, ressalvados os recursos repassados diretamente às unidades vinculadas ao Ministério da Saúde. As demais violam os arts. 13, 14 e 36 da LC nº 141/2012."
+    "gabarito": 1,
+    "comentario": "Exceção literal cirúrgica da parte final do art. 14 (e art. 12) da LC nº 141/2012: o Fundo de Saúde será a unidade orçamentária e gestora dos recursos destinados a ASPS, 'ressalvados os recursos repassados diretamente às unidades vinculadas ao Ministério da Saúde' (como autarquias e fundações federais vinculadas ao MS — ex.: Fiocruz, Anvisa, Funasa). Não há essa ressalva no art. 14 para fundações municipais, Estados ou folha de pequenos municípios!"
   },
   {
     "id": "MS-SUS-104",
     "edital": "ms403",
     "simulado": 7,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.080/1990 — Atenção Humanizada (Art. 7º, XVI, Lei nº 15.126/2025)",
+    "assunto": "Lei nº 8.080/1990 — Novo Princípio Incluído pela Lei nº 15.126/2025 (Art. 7º, XVI)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia / AOCP)",
-    "enunciado": "Considerando as atualizações mais recentes da Lei Orgânica da Saúde (Lei nº 8.080/1990), a Lei nº 15.126/2025 acrescentou expressamente ao rol de princípios do art. 7º do SUS (inciso XVI):",
+    "enunciado": "A Lei nº 15.126, sancionada em abril de 2025, promoveu alteração pontual na Lei Orgânica da Saúde (Lei nº 8.080/1990) para acrescentar o inciso XVI ao caput do seu art. 7º, positivando expressamente no rol de princípios e diretrizes legais do SUS:",
     "alternativas": [
-      "a atenção terciária prioritária.",
-      "a gestão centralizada regional.",
+      "a integralidade intersetorial permanente.",
+      "a governança digital e transparência ativa.",
       "a atenção humanizada.",
-      "a coparticipação solidária.",
-      "a universalidade contributiva."
+      "a equidade territorial e sanitária.",
+      "o cuidado centrado na atenção primária."
     ],
     "gabarito": 2,
-    "comentario": "A alternativa correta reproduz o inciso XVI do art. 7º da Lei nº 8.080/1990, incluído pela Lei nº 15.126, de 28 de abril de 2025, que positivou expressamente a 'atenção humanizada' como princípio legal do SUS. As demais alternativas apresentam expressões estranhas ou contrárias ao art. 7º da Lei nº 8.080/1990."
+    "comentario": "Agora sim no padrão Avalia: as cinco alternativas apresentam expressões positivas e tecnicamente plausíveis na saúde coletiva, exigindo conhecimento efetivo da Lei nº 15.126/2025! O texto exato acrescentado ao art. 7º, inciso XVI, da Lei nº 8.080/1990 é 'atenção humanizada' (elevando a histórica diretriz infralegal da Política Nacional de Humanização ao status de princípio legal expresso)."
   },
   {
     "id": "MS-SUS-105",
     "edital": "ms403",
     "simulado": 7,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "CF/88 Art. 199 — Participação da Iniciativa Privada e Vedações",
+    "assunto": "CF/88 Arts. 197 a 199 — Relação Público-Privada e Vedações Constitucionais na Saúde",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia / AOCP)",
-    "enunciado": "De acordo com o art. 199 da Constituição Federal de 1988, acerca da participação da iniciativa privada na assistência à saúde e das vedações constitucionais correlatas, é INCORRETO afirmar que:",
+    "enunciado": "À luz dos arts. 197 a 199 da Constituição Federal de 1988, analise as proposições abaixo sobre a natureza das ações de saúde e a atuação da iniciativa privada:\n\nI. São de relevância pública as ações e serviços de saúde, cabendo ao Poder Público dispor, nos termos da lei, sobre sua regulamentação, fiscalização e controle, devendo sua execução ser feita diretamente ou através de terceiros e, também, por pessoa física ou jurídica de direito privado.\nII. As instituições privadas poderão participar de forma complementar do Sistema Único de Saúde, segundo diretrizes deste, mediante contrato de direito público ou convênio, tendo preferência as entidades filantrópicas e as sem fins lucrativos.\nIII. É vedada a destinação de recursos públicos para auxílios, subvenções ou remuneração contratual por serviços prestados às instituições privadas com fins lucrativos.\nIV. É vedada a participação direta ou indireta de empresas ou capitais estrangeiros na assistência à saúde no País, salvo nos casos previstos em lei.\n\nEstão corretas:",
     "alternativas": [
-      "é permitida de forma irrestrita a participação direta ou indireta de empresas ou capitais estrangeiros na assistência à saúde no País, independentemente de previsão legal.",
-      "a assistência à saúde é livre à iniciativa privada, sujeita à regulamentação, fiscalização e controle pelo Poder Público.",
-      "é vedada a destinação de recursos públicos para auxílios ou subvenções às instituições privadas com fins lucrativos no território nacional.",
-      "as instituições privadas podem participar de forma complementar do SUS mediante contrato de direito público ou convênio, com preferência às filantrópicas e sem fins lucrativos.",
-      "é vedado todo tipo de comercialização na remoção de órgãos, tecidos e substâncias humanas para transplante, bem como na coleta de sangue e derivados."
+      "I, II e IV, apenas.",
+      "II e IV, apenas.",
+      "I, II, III e IV.",
+      "I, III e IV, apenas.",
+      "I, II e III, apenas."
     ],
     "gabarito": 0,
-    "comentario": "A alternativa correta identifica a assertiva INCORRETA: o art. 199, § 3º, da CF/88 determina que é VEDADA a participação direta ou indireta de empresas ou capitais estrangeiros na assistência à saúde no País, SALVO nos casos previstos em lei (como os previstos no art. 23 da Lei nº 8.080/1990). Todas as demais reproduzem o caput e os §§ 1º, 2º e 4º do art. 199 da CF/88."
+    "comentario": "Olhe a sutileza venenosa da proposição III frente ao art. 199, §§ 1º e 2º, da CF/88: a Constituição veda a destinação de recursos públicos para 'AUXÍLIOS OU SUBVENÇÕES' às instituições privadas com fins lucrativos (§ 2º), MAS NÃO VEDA a remuneração contratual por serviços efetivamente prestados quando contratadas em caráter complementar mediante contrato de direito público (quando insuficientes as disponibilidades do SUS e observada a preferência das filantrópicas/sem fins lucrativos, § 1º c/c art. 24 da Lei 8.080)! I (art. 197), II (art. 199, § 1º) e IV (art. 199, § 3º) são literais."
   },
   {
     "id": "MS-SUS-256",
     "edital": "ms403",
     "simulado": 7,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.080/1990 — Direção Única do SUS nas Três Esferas (Art. 9º)",
+    "assunto": "Lei nº 8.080/1990 — Direção Única, Descentralização e Organização Regionalizada (Arts. 7º a 10)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Conforme a redação literal do art. 9º da Lei nº 8.080/1990, a direção do Sistema Único de Saúde (SUS) é única, de acordo com o inciso I do art. 198 da Constituição Federal, sendo exercida em cada esfera de governo pelos seguintes órgãos:",
+    "enunciado": "Sobre a estrutura de direção e organização territorial do Sistema Único de Saúde nos arts. 7º (inciso IX), 8º, 9º e 10 da Lei nº 8.080/1990, assinale a alternativa correta.",
     "alternativas": [
-      "no âmbito da União, pelo Ministério da Fazenda; no dos Estados, pela Secretaria de Planejamento; e no dos Municípios, pelo Consórcio Intermunicipal de Saúde.",
-      "no âmbito da União, pelo Conselho Nacional de Saúde; no dos Estados, pela Comissão Intergestores Bipartite; e no dos Municípios, pela Câmara Municipal.",
-      "no âmbito da União, pelo Ministério da Saúde; no dos Estados e dos Municípios, por colegiado paritário composto por gestores e representantes de hospitais privados.",
-      "pelo Ministério da Saúde na União e pela respectiva Secretaria de Saúde ou órgão equivalente nos Estados, DF e Municípios.",
-      "no âmbito da União, pela Agência Nacional de Vigilância Sanitária; no dos Estados, pelo Tribunal de Contas; e no dos Municípios, pela Secretaria de Saúde."
+      "No âmbito do Distrito Federal, a direção do SUS é desmembrada entre uma secretaria estadual de alta complexidade e secretarias regionais autônomas equiparadas a direções municipais independentes.",
+      "As ações do SUS organizam-se de forma regionalizada e hierarquizada em complexidade crescente, com direção única pelo Ministério da Saúde na União e pela Secretaria de Saúde ou equivalente nos Estados, DF e Municípios.",
+      "Em razão da regionalização obrigatória, a direção executiva única das ações de saúde nos Municípios agrupados em Região de Saúde transfere-se da Secretaria Municipal de Saúde para o colegiado da Comissão Intergestores Regional.",
+      "A direção do SUS na esfera federal é exercida de forma compartilhada pelo Ministério da Saúde e pela Comissão Intergestores Tripartite, cabendo às Secretarias de Saúde exercer direção única apenas nas esferas estadual e municipal.",
+      "Quando dois ou mais Municípios constituem consórcio administrativo intermunicipal para desenvolver ações de saúde, afasta-se o princípio da direção única em favor de diretoria rotativa bipartite com o Estado."
     ],
-    "gabarito": 3,
-    "comentario": "A alternativa correta reproduz literalmente os incisos I, II e III do art. 9º da Lei nº 8.080/1990 (princípio da direção única em cada esfera de governo: Ministério da Saúde na União; respectiva Secretaria de Saúde ou órgão equivalente nos Estados, DF e Municípios). Não confundir direção executiva do SUS com instâncias de controle social (Conselhos) ou de pactuação (CIT/CIB/CIR)."
+    "gabarito": 1,
+    "comentario": "Combinação literal dos arts. 8º e 9º (incisos I, II e III) da Lei nº 8.080/1990! Repare nas armadilhas das erradas: CIT e CIR são foros de PACTUAÇÃO entre gestores (não substituem a direção única executiva do MS na União nem das SMS nos Municípios!); no DF há direção única pela respectiva Secretaria de Saúde ou órgão equivalente (art. 9º, II); e aos consórcios administrativos intermunicipais APLICA-SE expressamente o princípio da direção única (art. 10, § 1º)!"
   },
   {
     "id": "MS-SUS-257",
     "edital": "ms403",
     "simulado": 7,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.080/1990 — Vigilância Epidemiológica: Finalidade Legal (Art. 6º, § 2º)",
+    "assunto": "Lei nº 8.080/1990 — Confronto Literal: Vigilância Epidemiológica, Sanitária e Nutricional (Art. 6º)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Nos termos literais do art. 6º, § 2º, da Lei nº 8.080/1990, entende-se por vigilância epidemiológica um conjunto de ações que proporcionam o conhecimento, a detecção ou prevenção de qualquer mudança nos fatores determinantes e condicionantes de saúde individual ou coletiva, com a finalidade de:",
+    "enunciado": "Analise os três enunciados conceituais abaixo à luz do art. 6º e seus parágrafos da Lei nº 8.080/1990:\n\nI. Conjunto de ações que proporcionam o conhecimento, a detecção ou prevenção de qualquer mudança nos fatores determinantes e condicionantes de saúde individual ou coletiva, com a finalidade de recomendar e adotar as medidas de prevenção e controle das doenças ou agravos.\nII. Conjunto de ações capaz de eliminar, diminuir ou prevenir riscos à saúde e de intervir nos problemas sanitários decorrentes do meio ambiente, da produção e circulação de bens e da prestação de serviços de interesse da saúde.\nIII. Conjunto de atividades que se destina, através das ações de vigilância epidemiológica e vigilância sanitária, à promoção e proteção da saúde dos trabalhadores, assim como visa à recuperação e reabilitação da saúde dos trabalhadores submetidos aos riscos e agravos advindos das condições de trabalho.\n\nOs conceitos I, II e III correspondem, correta e respectivamente, a:",
     "alternativas": [
-      "inspecionar o ambiente laboral das indústrias químicas e mineradoras.",
-      "recomendar e adotar as medidas de prevenção e controle das doenças ou agravos.",
-      "controlar todas as etapas de produção e circulação de bens de consumo industrializados.",
-      "elaborar protocolos clínicos de incorporação tecnológica em substituição à Conitec.",
-      "fixar os percentuais mínimos de aplicação tributária de Estados, Distrito Federal e Municípios."
+      "vigilância sanitária; vigilância epidemiológica; e saúde do trabalhador.",
+      "vigilância epidemiológica; saúde ambiental; e assistência toxicológica.",
+      "vigilância em saúde coletiva; controle farmacossanitário; e medicina previdenciária.",
+      "vigilância epidemiológica; vigilância sanitária; e saúde do trabalhador.",
+      "atenção primária em saúde; vigilância sanitária; e vigilância ocupacional."
     ],
-    "gabarito": 1,
-    "comentario": "A alternativa correta reproduz a cláusula final literal do art. 6º, § 2º, da Lei nº 8.080/1990: finalidade de recomendar e adotar as medidas de prevenção e controle das doenças ou agravos. A segunda descreve vigilância sanitária (§ 1º) e a quinta distorce saúde do trabalhador (§ 3º)."
+    "gabarito": 3,
+    "comentario": "Formato clássico da banca Instituto Avalia/AOCP para testar a troca entre o § 1º e o § 2º do art. 6º da Lei nº 8.080/1990: I = vigilância EPIDEMIOLÓGICA (§ 2º: 'conhecimento, detecção ou prevenção de qualquer mudança nos fatores determinantes e condicionantes...'); II = vigilância SANITÁRIA (§ 1º: 'eliminar, diminuir ou prevenir riscos... meio ambiente, produção e circulação de bens e prestação de serviços'); e III = SAÚDE DO TRABALHADOR (§ 3º, caput)."
   },
   {
     "id": "MS-SUS-259",
     "edital": "ms403",
     "simulado": 7,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.080/1990 — Divulgação de Estoques de Medicamentos: Abrangência e Acesso (Art. 6º-A)",
+    "assunto": "Lei nº 8.080/1990 — Estudo de Caso: Transparência Quinzenal de Estoques (Art. 6º-A)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Uma prefeitura alegou que estaria dispensada de publicar os estoques de medicamentos de suas farmácias públicas na internet por disponibilizar a lista apenas em quadro impresso afixado na sede da secretaria. À luz do art. 6º-A da Lei nº 8.080/1990 (incluído pela Lei nº 14.654/2023), essa alegação é:",
+    "enunciado": "Em inspeção do controle interno sobre o cumprimento do art. 6º-A da Lei nº 8.080/1990 (incluído pela Lei nº 14.654/2023), verificou-se que determinada Secretaria Municipal de Saúde divulgava em sua página eletrônica na internet apenas os estoques de medicamentos psicotrópicos sujeitos a controle especial, com atualização mensal e acesso mediante login restrito a médicos e farmacêuticos da rede pública. Diante da literalidade do art. 6º-A, o procedimento municipal apresenta desconformidade porque a lei exige:",
     "alternativas": [
-      "correta, desde que o quadro impresso seja atualizado mensalmente e encaminhado em cópia autenticada ao Conselho Municipal de Saúde.",
-      "correta para Municípios com menos de vinte mil habitantes, aos quais a Lei Orgânica da Saúde faculta o uso exclusivo de murais físicos.",
-      "incorreta, pois todas as instâncias devem publicar os estoques na internet com atualização quinzenal ao cidadão.",
-      "incorreta apenas quanto às farmácias de alto custo, não se aplicando o art. 6º-A às farmácias básicas municipais sob gestão local.",
-      "correta, visto que a Lei nº 14.654/2023 obriga apenas o Ministério da Saúde e as Secretarias Estaduais, dispensando os Municípios da divulgação pela internet."
+      "disponibilização dos estoques das farmácias públicas e privadas conveniadas ao programa Farmácia Popular, mediante acesso por certificado digital do usuário e atualização semanal.",
+      "disponibilização dos estoques de medicamentos das farmácias públicas sob gestão da instância gestora, acessível ao cidadão comum e com atualização quinzenal.",
+      "transmissão diária dos estoques das farmácias públicas exclusivamente para a Base Nacional de Dados da Assistência Farmacêutica do Ministério da Saúde, dispensado portal local.",
+      "atualização quinzenal restrita aos medicamentos de alto custo do componente especializado, admitindo-se atualização bimestral e acesso interno para o elenco da atenção primária.",
+      "publicação mensal de todos os medicamentos constantes na RENAME na página eletrônica do Conselho Municipal de Saúde, acessível a qualquer cidadão independentemente de cadastro."
     ],
-    "gabarito": 2,
-    "comentario": "A alternativa correta aplica o art. 6º-A da Lei nº 8.080/1990 (Lei nº 14.654/2023) a um caso prático: TODAS as diferentes instâncias gestoras do SUS ficam obrigadas a disponibilizar nas respectivas páginas eletrônicas na internet os estoques de medicamentos das farmácias públicas sob sua gestão, com atualização quinzenal, de forma acessível ao cidadão comum — sem exceção por porte populacional!"
+    "gabarito": 1,
+    "comentario": "Três erros simultâneos do caso prático corrigidos pela literalidade exata do art. 6º-A da Lei nº 8.080/1990: (1) abrange os estoques de medicamentos das farmácias públicas sob sua gestão (não apenas psicotrópicos nem só alto custo); (2) nas respectivas páginas eletrônicas na internet DE FORMA ACESSÍVEL AO CIDADÃO COMUM (vedado restringir por login apenas a profissionais!); e (3) com atualização QUINZENAL (não mensal, semanal, diária ou bimestral)."
   },
   {
     "id": "MS-SUS-260",
     "edital": "ms403",
     "simulado": 7,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.080/1990 — Assistência Domiciliar: Níveis de Medicina Envolvidos (Art. 19-I, § 2º)",
+    "assunto": "Lei nº 8.080/1990 — Comparação entre os Subsistemas dos Capítulos V, VI e VII (Arts. 19-A a 19-J)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Segundo o art. 19-I, § 2º, da Lei nº 8.080/1990, o atendimento e a internação domiciliares serão realizados por equipes multidisciplinares que atuarão nos seguintes níveis da medicina:",
+    "enunciado": "A Lei nº 8.080/1990 contém três subsistemas/regimes especiais nos arts. 19-A a 19-J: Atenção à Saúde Indígena, Atendimento e Internação Domiciliar, e Acompanhamento à Mulher nos Serviços de Saúde. Sobre eles, informe se é verdadeiro (V) ou falso (F):\n\n( ) No atendimento e internação domiciliares, as equipes multidisciplinares atuarão nos níveis da medicina preventiva, terapêutica e reabilitadora, dependendo sua realização de indicação médica com expressa concordância do paciente e de sua família.\n( ) O Subsistema de Atenção à Saúde Indígena tem financiamento primário a cargo da União com seus recursos próprios e base territorial nos Distritos Sanitários Especiais Indígenas, servindo o SUS de retaguarda e referência.\n( ) O direito a acompanhante maior de idade previsto no art. 19-J (Lei nº 14.737/2023) abrange consultas, exames e procedimentos em unidades de saúde públicas ou privadas, obrigando-se as unidades em todo o País a manter aviso visível sobre esse direito.\n( ) Enquanto o Subsistema de Atenção à Saúde Indígena assegura participação indígena no Conselho Nacional de Saúde, veda-se sua representação nos Conselhos Municipais de Saúde para evitar conflito federativo com a União.\n\nA sequência correta é:",
     "alternativas": [
-      "curativa, cirúrgica eletiva e pericial.",
-      "ambulatorial, farmacêutica e de vigilância sanitária.",
-      "emergencial, obstétrica e de terapia intensiva.",
-      "preventiva, terapêutica e reabilitadora.",
-      "terciária, paliativa exclusiva e laboratorial."
+      "V - V - V - V.",
+      "V - V - F - F.",
+      "V - V - V - F.",
+      "V - F - V - F.",
+      "F - V - V - F."
     ],
-    "gabarito": 3,
-    "comentario": "A alternativa correta reproduz a literalidade exata do art. 19-I, § 2º, da Lei nº 8.080/1990: o atendimento e a internação domiciliares serão realizados por equipes multidisciplinares que atuarão nos níveis da medicina PREVENTIVA, TERAPÊUTICA e REABILITADORA. Pegadinha cirúrgica de literalidade!"
+    "gabarito": 2,
+    "comentario": "A sequência correta é V - V - V - F. Os três primeiros itens sintetizam com exatidão os arts. 19-I (§§ 2º e 3º), 19-C/19-G e 19-J (caput e § 3º/4º sobre aviso visível nas unidades de todo o País). O 4º item é FALSO porque o art. 19-H da Lei nº 8.080/1990 garante expressamente às populações indígenas o direito de participar no CNS E NOS CONSELHOS ESTADUAIS E MUNICIPAIS DE SAÚDE, quando for o caso!"
   },
   {
     "id": "MS-SUS-261",
     "edital": "ms403",
     "simulado": 7,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.080/1990 — Competência Comum: Sistema de Informação e Normas Técnicas (Art. 15, IV e V)",
+    "assunto": "Lei nº 8.080/1990 — Atribuições Comuns da União, Estados, DF e Municípios (Art. 15)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Nos termos do art. 15 da Lei nº 8.080/1990, constituem atribuições COMUNS à União, aos Estados, ao Distrito Federal e aos Municípios, em seus respectivos âmbitos administrativos:",
+    "enunciado": "Analise as atribuições administrativas listadas abaixo à luz do art. 15 da Lei nº 8.080/1990:\n\nI. Definição das instâncias e mecanismos de controle, avaliação e de fiscalização das ações e serviços de saúde, bem como acompanhamento, avaliação e divulgação do nível de saúde da população e das condições ambientais.\nII. Organização e coordenação do sistema de informação de saúde e elaboração de normas técnicas e estabelecimento de padrões de qualidade e parâmetros de custos que caracterizam a assistência à saúde.\nIII. Elaboração de normas técnico-científicas de promoção, proteção e recuperação da saúde e participação de formulação da política e da execução das ações de saneamento básico e colaboração na proteção e recuperação do meio ambiente.\nIV. Realização de pesquisas e estudos na área de saúde e definição das normas para gerenciamento do Sistema Nacional de Sangue, Componentes e Derivados em caráter privativo.\n\nConstituem atribuições COMUNS às quatro esferas no art. 15 apenas:",
     "alternativas": [
-      "organização e coordenação do sistema de informação de saúde e elaboração de normas técnicas e estabelecimento de padrões de qualidade e parâmetros de custos.",
-      "execução privativa da vigilância sanitária de portos e aeroportos internacionais e aprovação final de protocolos clínicos da Conitec.",
-      "edição de resoluções nacionais sobre margens de preferência em licitações públicas de bens manufaturados para o desenvolvimento sustentável.",
-      "julgamento administrativo de contas de governo e aplicação de sanções penais aos gestores por descumprimento de percentuais mínimos.",
-      "gerência direta de todos os hemocentros estaduais e coordenação da rede de laboratórios de referência estadual em caráter exclusivo."
+      "I, II e III.",
+      "II, III e IV.",
+      "I, II e IV.",
+      "I, II, III e IV.",
+      "I e II."
     ],
     "gabarito": 0,
-    "comentario": "A alternativa correta reproduz literalmente os incisos IV (organização e coordenação do sistema de informação de saúde) e V (elaboração de normas técnicas e estabelecimento de padrões de qualidade e parâmetros de custos que caracterizam a assistência à saúde) do art. 15 da Lei nº 8.080/1990 (atribuições comuns às três esferas)."
+    "comentario": "I (incisos I e III), II (incisos IV e V) e III (incisos VI e VII) reproduzem literalmente o art. 15 da Lei nº 8.080/1990! O item IV começa verdadeiro ('realizar pesquisas e estudos na área de saúde', art. 15, XIX), mas enxerta na segunda metade uma competência específica da DIREÇÃO NACIONAL ('normatizar e coordenar nacionalmente o Sistema Nacional de Sangue, Componentes e Derivados', art. 16, XVI — jamais comum em caráter privativo!)."
   },
   {
     "id": "MS-SUS-262",
     "edital": "ms403",
     "simulado": 7,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.080/1990 — Distritos Sanitários e Consórcios Intermunicipais (Art. 10, §§ 1º e 2º)",
+    "assunto": "Lei nº 8.080/1990 — Consórcios Intermunicipais, Distritos Sanitários e Direção Única (Arts. 9º e 10)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "De acordo com o art. 10, §§ 1º e 2º, da Lei nº 8.080/1990, acerca da organização administrativa dos serviços de saúde nos Municípios e no âmbito dos consórcios intermunicipais, é correto afirmar que:",
+    "enunciado": "Nos termos do art. 10, caput e §§ 1º e 2º, da Lei nº 8.080/1990, a respeito da constituição de consórcios intermunicipais e da organização distrital no nível municipal, assinale a alternativa correta.",
     "alternativas": [
-      "é vedado ao SUS, no nível municipal, organizar-se em distritos sanitários destinados a articular recursos e práticas voltados à cobertura total das ações.",
-      "aos consórcios administrativos intermunicipais aplica-se o princípio da direção única, podendo no nível municipal o SUS organizar-se em distritos integrados.",
-      "os consórcios administrativos intermunicipais dispensam o princípio da direção única, sendo geridos rotativamente por representantes da rede privada.",
-      "os distritos sanitários municipais substituem integralmente os Conselhos Municipais de Saúde na aprovação dos relatórios anuais de gestão.",
-      "os Municípios só podem constituir consórcios de saúde mediante autorização prévia do Congresso Nacional e vinculação direta ao Ministério da Saúde."
+      "A organização do SUS em distritos sanitários no nível municipal depende de lei complementar estadual que delimite as áreas distritais, transferindo-se ao administrador distrital a competência do Conselho Municipal de Saúde para aprovar o relatório de gestão.",
+      "Aplica-se aos consórcios administrativos intermunicipais o princípio da direção colegiada paritária entre prefeitos e prestadores privados contratados, vedada a subdivisão interna do Município em distritos sanitários.",
+      "Os consórcios administrativos intermunicipais destinam-se exclusivamente à aquisição compartilhada de medicamentos da atenção básica, sendo vedada pelo art. 10 sua utilização para gerenciamento conjunto de serviços ambulatoriais especializados ou hospitalares.",
+      "Os Municípios podem constituir consórcios para ações e serviços de saúde que lhes caibam, sob o princípio da direção única, podendo o SUS municipal organizar-se em distritos para integrar recursos, técnicas e práticas.",
+      "Os Estados e os Municípios deverão constituir consórcios verticais obrigatórios em cada Região de Saúde, excepcionando-se nesses consórcios o princípio da direção única, e devendo os distritos sanitários municipais possuir personalidade jurídica autárquica e Fundo de Saúde próprio."
     ],
-    "gabarito": 1,
-    "comentario": "A alternativa correta reproduz os §§ 1º e 2º do art. 10 da Lei nº 8.080/1990: aplica-se aos consórcios administrativos intermunicipais o princípio da direção única (§ 1º), e no nível municipal o SUS poderá organizar-se em distritos de forma a integrar e articular recursos, técnicas e práticas voltados para a cobertura total das ações de saúde (§ 2º)."
+    "gabarito": 3,
+    "comentario": "Reprodução fiel e completa do art. 10 (caput, § 1º e § 2º) da Lei nº 8.080/1990: consórcios intermunicipais são facultativos ('poderão'), abrangem quaisquer ações e serviços de saúde que correspondam aos Municípios, submetem-se ao princípio da DIREÇÃO ÚNICA (§ 1º), e no nível municipal o SUS poderá organizar-se em distritos sanitários (unidades técnico-operacionais de integração de recursos, técnicas e práticas para cobertura total, sem fragmentar o Fundo de Saúde único nem o Conselho Municipal!)."
   },
   {
     "id": "MS-SUS-263",
     "edital": "ms403",
     "simulado": 7,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.142/1990 — Estudo de Caso: Municípios sem Plano de Saúde e Administração Estadual (Art. 4º)",
+    "assunto": "Lei nº 8.142/1990 — Estudo de Caso: Auditoria dos Seis Requisitos do Art. 4º",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Em auditoria conjunta, verificou-se que um Município possui Fundo de Saúde e Conselho paritário, mas deixou de elaborar Plano de Saúde e relatórios de gestão previstos nos incisos III e IV do art. 4º da Lei nº 8.142/1990. Consoante o parágrafo único do art. 4º dessa lei, os recursos concernentes a esse Município:",
+    "enunciado": "O Município Delta pleiteia a manutenção de seus repasses regulares e automáticos do Fundo Nacional de Saúde comprovando possuir: (1) Fundo de Saúde; (2) Conselho de Saúde com composição paritária; (3) Plano de Saúde; (4) relatórios de gestão que permitem o controle do § 4º do art. 33 da Lei nº 8.080/1990; e (5) contrapartida de recursos para a saúde no orçamento municipal. Contudo, a auditoria verificou que o Município extinguiu sua Comissão de elaboração do Plano de Carreira, Cargos e Salários (PCCS) sem jamais ter implantado o plano, já decorridos quatro anos. Nos termos literais do art. 4º, inciso VI e parágrafo único, da Lei nº 8.142/1990:",
     "alternativas": [
-      "serão transferidos integralmente para o Fundo Municipal de Educação do próprio ente inadimplente.",
-      "serão depositados em conta judicial bloqueada até a eleição do próximo Prefeito Municipal.",
-      "serão repassados diretamente aos hospitais privados lucrativos localizados na sede do Município.",
-      "serão administrados pelo respectivo Estado (ou pela União, caso o ente inadimplente seja Estado ou DF).",
-      "serão extintos do orçamento da seguridade social e devolvidos à receita tributária geral da União."
+      "o Município atende integralmente ao art. 4º, pois os requisitos dos incisos I a VI são alternativos, bastando o cumprimento cumulativo do Fundo de Saúde, do Conselho paritário e da contrapartida orçamentária.",
+      "o Município permanece regular porque o prazo legal previsto no inciso VI do art. 4º da Lei nº 8.142/1990 para a implantação do PCCS após a criação da comissão é de cinco anos, prorrogável por igual período pela CIB.",
+      "o Município descumpre o inciso VI do art. 4º — Comissão do PCCS com prazo de dois anos para implantação —, implicando pelo parágrafo único a administração dos recursos pelo Estado (ou União).",
+      "o descumprimento do inciso VI implica que os recursos concernentes passem a ser administrados diretamente pelo Conselho Municipal de Saúde até que a Câmara Municipal aprove a lei do PCCS.",
+      "o Município descumpre o inciso VI do art. 4º, cuja consequência legal expressa no parágrafo único é o cancelamento definitivo da cota municipal no FNS e sua redistribuição aos demais Municípios adimplentes do Estado."
     ],
-    "gabarito": 3,
-    "comentario": "A alternativa correta aplica o art. 4º, caput (requisitos cumulativos I a VI) e parágrafo único da Lei nº 8.142/1990: faltando quaisquer dos requisitos legais (como plano de saúde e relatórios de gestão) por parte do Município, os recursos concernentes serão administrados pelo Estado (e, em caso de inadimplência de Estado ou DF, pela União), evitando desassistência à população."
+    "gabarito": 2,
+    "comentario": "Estudo de caso redondo sobre a literalidade do art. 4º, inciso VI e parágrafo único, da Lei nº 8.142/1990: todos os 6 incisos são cumulativos ('deverão contar com'); o inciso VI exige Comissão de elaboração do PCCS, previsto o prazo de DOIS ANOS (não 5 anos) para sua implantação; e a consequência literal do não atendimento no parágrafo único é que os recursos concernentes sejam administrados, respectivamente, pelos Estados ou pela União (sem cancelamento/redistribuição a vizinhos e sem gestão executiva pelo Conselho)."
   },
   {
     "id": "MS-SUS-264",
     "edital": "ms403",
     "simulado": 7,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.080/1990 — Comissões Intersetoriais do Conselho Nacional de Saúde: Áreas de Atuação (Art. 13)",
+    "assunto": "Lei nº 8.080/1990 — As Seis Áreas Expressas das Comissões Intersetoriais do CNS (Arts. 12 e 13)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Nos termos do art. 13 da Lei nº 8.080/1990, a articulação das políticas e programas a cargo das comissões intersetoriais subordinadas ao Conselho Nacional de Saúde abrangerá, em especial, determinadas atividades. NÃO consta no rol expresso dos incisos do art. 13:",
+    "enunciado": "Nos termos dos arts. 12 e 13 da Lei nº 8.080/1990, as comissões intersetoriais de âmbito nacional, subordinadas ao Conselho Nacional de Saúde, articulam políticas e programas de interesse para a saúde cuja execução envolva áreas não compreendidas no âmbito do SUS, abrangendo em especial seis atividades expressamente listadas nos incisos I a VI do art. 13. Assinale a alternativa que apresenta uma atividade NÃO incluída nesse rol taxativo do art. 13.",
     "alternativas": [
-      "política monetária cambial; e regulação do mercado de capitais.",
-      "alimentação e nutrição; e saneamento e meio ambiente.",
-      "ciência e tecnologia; e saúde do trabalhador.",
-      "vigilância sanitária e farmacoepidemiologia; e recursos humanos.",
-      "integração intersetorial de ações com interesse para a saúde fora do âmbito estrito do SUS."
+      "previdência complementar e regulação de saúde suplementar.",
+      "recursos humanos, bem como ciência e tecnologia.",
+      "saúde do trabalhador.",
+      "alimentação e nutrição, bem como saneamento e meio ambiente.",
+      "vigilância sanitária e farmacoepidemiologia."
     ],
     "gabarito": 0,
-    "comentario": "A alternativa correta identifica o item absurdo e estranho ao art. 13 da Lei nº 8.080/1990: política monetária cambial e mercado de capitais não pertencem às comissões intersetoriais do CNS. Os seis incisos literais do art. 13 são: I - alimentação e nutrição; II - saneamento e meio ambiente; III - vigilância sanitária e farmacoepidemiologia; IV - recursos humanos; V - ciência e tecnologia; e VI - saúde do trabalhador (articulando políticas fora do âmbito estrito do SUS, art. 12)."
+    "comentario": "Repare na evolução em relação à versão anterior: agora o distrator ('previdência social complementar e regulação de planos privados de assistência suplementar à saúde') é 100% plausível na área de políticas sociais/saúde, exigindo memorização real dos 6 incisos do art. 13 da Lei nº 8.080/1990: I - alimentação e nutrição; II - saneamento e meio ambiente; III - vigilância sanitária e farmacoepidemiologia; IV - recursos humanos; V - ciência e tecnologia; e VI - saúde do trabalhador!"
   },
   {
     "id": "MS-SUS-265",
     "edital": "ms403",
     "simulado": 7,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.080/1990 — Financiamento de Ações Supletivas de Saneamento pelo SFH (Art. 32, § 1º)",
+    "assunto": "Lei nº 8.080/1990 — Financiamento Supletivo de Saneamento e Fontes do Art. 32",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Conforme o art. 32, § 1º, da Lei nº 8.080/1990, as ações de saneamento que venham a ser executadas supletivamente pelo Sistema Único de Saúde (SUS) serão financiadas por recursos tarifários específicos e outros da União, Estados, Distrito Federal, Municípios e, em particular, do:",
+    "enunciado": "O art. 32 da Lei nº 8.080/1990 disciplina os recursos provenientes de outras fontes no financiamento do SUS e o custeio de ações supletivas específicas. Analise as afirmativas:\n\nI. São considerados de outras fontes os recursos provenientes de serviços que possam ser prestados sem prejuízo da assistência à saúde, ajudas, contribuições, doações e donativos, alienações patrimoniais e rendimentos de capital, taxas, multas, emolumentos e preços públicos arrecadados no âmbito do SUS, e rendas eventuais, inclusive comerciais e industriais.\nII. As ações de saneamento que venham a ser executadas supletivamente pelo SUS serão financiadas por recursos tarifários específicos e outros da União, Estados, Distrito Federal, Municípios e, em particular, do Sistema Financeiro da Habitação (SFH).\nIII. Os recursos provenientes de alienações patrimoniais e rendimentos de capital das entidades públicas vinculadas ao SUS devem ser recolhidos ao Tesouro Nacional para abatimento da dívida mobiliária, não integrando as contas especiais da saúde.\n\nEstá correto o que se afirma em:",
     "alternativas": [
-      "Regime Geral de Previdência Social (RGPS).",
-      "Fundo de Amparo ao Trabalhador (FAT).",
-      "Sistema Financeiro da Habitação (SFH).",
-      "Conselho Nacional de Saúde Suplementar (Consu).",
-      "Fundo de Manutenção da Educação (Fundeb)."
+      "I, II e III.",
+      "I e II, apenas.",
+      "I, apenas.",
+      "I e III, apenas.",
+      "II e III, apenas."
     ],
-    "gabarito": 2,
-    "comentario": "A alternativa correta reproduz a literalidade exata do art. 32, § 1º, da Lei nº 8.080/1990: 'As ações de saneamento que venham a ser executadas supletivamente pelo Sistema Único de Saúde (SUS), serão financiadas por recursos tarifários específicos e outros da União, Estados, Distrito Federal, Municípios e, em particular, do Sistema Financeiro da Habitação (SFH).' Detalhe literal raríssimo e excelente para provas de alto nível!"
+    "gabarito": 1,
+    "comentario": "I (art. 32, incisos I a VI) e II (art. 32, § 1º — Sistema Financeiro da Habitação, SFH) são literais! O item III contradiz diretamente o inciso III do caput e o § 2º do art. 32 da Lei nº 8.080/1990: alienações patrimoniais e rendimentos de capital integram expressamente os recursos do SUS e são creditados diretamente em contas especiais movimentadas pela sua direção na esfera onde forem arrecadados!"
   },
   {
     "id": "MS-SUS-266",
     "edital": "ms403",
     "simulado": 7,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Decreto nº 7.508/2011 — Normas Básicas para Planos Operativos no COAP (Art. 36)",
+    "assunto": "Decreto nº 7.508/2011 — Objeto, Cláusulas Essenciais e Planos Operativos do COAP (Arts. 33 a 36)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Nos termos do art. 36 do Decreto nº 7.508/2011, o Contrato Organizativo da Ação Pública da Saúde (COAP) conterá normas básicas para a elaboração dos planos operativos, devendo o acordo de colaboração definir com clareza:",
+    "enunciado": "Sobre a natureza, a finalidade e o conteúdo obrigatório do Contrato Organizativo da Ação Pública da Saúde (COAP) nos arts. 33 a 36 do Decreto nº 7.508/2011, informe se é verdadeiro (V) ou falso (F):\n\n( ) O acordo de colaboração entre os entes federativos para a organização da rede interfederativa de atenção à saúde será firmado por meio de Contrato Organizativo da Ação Pública da Saúde, tendo por objeto organizar e integrar ações e serviços sob responsabilidade dos entes em uma Região de Saúde para garantir a integralidade da assistência.\n( ) O COAP definirá as responsabilidades individuais e solidárias dos entes federativos com relação às ações e serviços de saúde, aos indicadores e metas de saúde, ao cronograma de investimento e aos demais elementos necessários.\n( ) O COAP conterá as normas básicas para elaboração dos planos operativos e deverá explicitar os recursos financeiros que serão disponibilizados por cada um dos partícipes para sua execução, bem como os investimentos na rede de serviços.\n( ) A celebração do COAP transfere à União a responsabilidade solidária automática pelo pagamento da folha salarial ordinária dos servidores efetivos de todos os Municípios signatários da Região de Saúde.\n\nA sequência correta é:",
     "alternativas": [
-      "a subordinação hierárquica do Prefeito Municipal ao Governador do Estado na nomeação dos servidores efetivos das unidades básicas.",
-      "as responsabilidades individuais e solidárias de cada ente federativo signatário na organização e integração das ações e serviços na Região de Saúde.",
-      "a transferência definitiva da titularidade dos hospitais municipais para o governo federal mediante desapropriação administrativa sem indenização.",
-      "a dispensa do controle exercido pelos Conselhos de Saúde durante o prazo de vigência dos planos operativos pactuados entre os gestores.",
-      "a substituição dos critérios técnicos de rateio da LC nº 141/2012 por repasses aleatórios definidos mensalmente em portaria estadual."
+      "V - V - V - V.",
+      "V - V - F - V.",
+      "F - V - V - F.",
+      "V - V - V - F.",
+      "V - F - V - F."
     ],
-    "gabarito": 1,
-    "comentario": "A alternativa correta reflete os arts. 33 a 36 do Decreto nº 7.508/2011: o COAP é acordo de colaboração firmado entre entes federativos que define claramente as responsabilidades individuais e solidárias de cada ente (preservando a autonomia federativa, o controle social e os critérios legais de financiamento) na organização e integração das ações e serviços na Região de Saúde."
+    "gabarito": 3,
+    "comentario": "A sequência correta é V - V - V - F. Os três primeiros itens reproduzem fielmente os arts. 33, 35 (VIII e IX) e 36 do Decreto nº 7.508/2011. O 4º item é FALSO porque as responsabilidades individuais e solidárias no COAP são estritamente aquelas PACTUADAS E DEFINIDAS NO CONTRATO quanto à oferta regionalizada de ações, metas e cofinanciamento pactuado (arts. 33 e 35, III e IX), jamais implicando assunção federal automática da folha estatutária ordinária municipal!"
   },
   {
     "id": "MS-SUS-267",
     "edital": "ms403",
     "simulado": 7,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Decreto nº 7.508/2011 — Regras de Regiões de Saúde: Mínimo de Ações e Oferta Regional (Arts. 5º e 6º)",
+    "assunto": "Decreto nº 7.508/2011 — Estudo de Caso: Instituição de Região de Saúde e Limites Geográficos (Arts. 4º a 7º)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Considere que um grupo de seis Municípios limítrofes dispõe de atenção primária, urgência e emergência, atenção psicossocial e vigilância em saúde, mas ainda não conta com atenção ambulatorial especializada e hospitalar. À luz do art. 5º do Decreto nº 7.508/2011, essa configuração:",
+    "enunciado": "Sete Municípios não limítrofes entre si — separados territorialmente por outros quatro Municípios que recusaram participar do arranjo — solicitaram à Secretaria Estadual de Saúde sua instituição como uma única Região de Saúde, contando com atenção primária, urgência e emergência, atenção psicossocial e vigilância em saúde, e comprometendo-se a implantar atenção ambulatorial especializada e hospitalar no prazo de três anos. À luz dos arts. 2º (inciso I) e 5º do Decreto nº 7.508/2011, o pleito:",
     "alternativas": [
-      "atende integralmente ao art. 5º do decreto, visto que a atenção ambulatorial especializada e hospitalar é componente facultativo.",
-      "dispensa a oferta de atenção psicossocial e de vigilância em saúde caso os seis Municípios possuam hospital geral privado conveniado.",
-      "permite instituir a Região de Saúde provisoriamente mediante autorização da Câmara Municipal de cada um dos seis Municípios.",
-      "não atende ao requisito mínimo legal para instituição da Região de Saúde, pois falta a atenção ambulatorial especializada e hospitalar.",
-      "atende ao art. 5º desde que exista ao menos uma farmácia de alto custo e um centro estadual de transplantes no território vizinho."
+      "atende ao requisito territorial, mas esbarra apenas na falta de assistência farmacêutica especializada e de saúde bucal, que integram o rol mínimo de sete áreas exigidas pelo art. 5º para instituir uma Região de Saúde.",
+      "não pode ser deferido pelo Estado porque a competência para instituir Regiões de Saúde intrarregionais pertence exclusivamente ao Ministério da Saúde mediante portaria após parecer da CIT.",
+      "não atende aos requisitos, pois a Região de Saúde exige espaço contínuo de Municípios limítrofes e deve conter, no mínimo, na instituição, atenção ambulatorial especializada e hospitalar.",
+      "atende aos requisitos do art. 5º, uma vez que a atenção ambulatorial especializada e hospitalar pode ser suprida posteriormente via COAP, bastando na instituição a oferta de atenção primária e vigilância em saúde.",
+      "pode ser deferido provisoriamente pela CIB pelo prazo de três anos, pois o Decreto nº 7.508/2011 admite descontinuidade geográfica entre Municípios desde que compartilhem a mesma rede rodoviária estadual."
     ],
-    "gabarito": 3,
-    "comentario": "A alternativa correta aplica o art. 5º do Decreto nº 7.508/2011 a um estudo de caso: para ser instituída, a Região de Saúde deve conter, NO MÍNIMO, ações e serviços de todas as 5 áreas cumulativas: I - atenção primária; II - urgência e emergência; III - atenção psicossocial; IV - atenção ambulatorial especializada e hospitalar; e V - vigilância em saúde. Faltando o inciso IV, não preenche o mínimo legal!"
+    "gabarito": 2,
+    "comentario": "Caso prático com dupla verificação literal impecável do Decreto nº 7.508/2011: (1) art. 2º, inciso I -> Região de Saúde é 'ESPAÇO GEOGRÁFICO CONTÍNUO constituído por agrupamentos de MUNICÍPIOS LIMÍTROFES' (logo, Municípios não limítrofes/descontínuos não formam Região de Saúde!); e (2) art. 5º -> PARA SER INSTITUÍDA, a Região de Saúde deve conter, NO MÍNIMO, as 5 áreas cumulativas (incluindo o inciso IV: atenção ambulatorial especializada e hospitalar!)."
   },
   {
     "id": "MS-SUS-268",
     "edital": "ms403",
     "simulado": 7,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Decreto nº 7.508/2011 — Publicidade e Garantia de Acesso aos Direitos do Usuário no COAP (Art. 37)",
+    "assunto": "Decreto nº 7.508/2011 — Diretrizes de Gestão Participativa e Humanização no COAP (Arts. 37 e 38)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Conforme o art. 37 do Decreto nº 7.508/2011, o Contrato Organizativo da Ação Pública da Saúde (COAP) observará diretrizes básicas para fins de garantia da gestão participativa, dentre as quais se destaca:",
+    "enunciado": "Nos termos literais dos arts. 37 e 38 do Decreto nº 7.508/2011, o Contrato Organizativo da Ação Pública da Saúde (COAP) observará diretrizes básicas para fins de garantia da gestão participativa e estabelecimento de metas. Analise os itens abaixo:\n\nI. Estabelecimento de estratégias que incorporem a avaliação do usuário das ações e dos serviços, como ferramenta de sua melhoria.\nII. Apuração permanente das necessidades e interesses do usuário.\nIII. Publicidade dos direitos e deveres do usuário na saúde em todas as unidades de saúde do SUS, inclusive nas unidades privadas que dele participem de forma complementar.\nIV. Adoção da humanização do atendimento do usuário como fator determinante para o estabelecimento das metas de saúde previstas no COAP.\n\nEstão corretos:",
     "alternativas": [
-      "subordinação da avaliação dos serviços à certificação obrigatória por agências privadas internacionais de acreditação hospitalar.",
-      "realização de assembleias fechadas compostas por gestores fazendários, vedada a consulta de satisfação aos usuários da rede pública regional.",
-      "centralização do atendimento de ouvidoria em Brasília, extinguindo os canais locais de apuração permanente das necessidades dos usuários.",
-      "proibição de divulgação das metas de desempenho pactuadas no COAP antes do encerramento definitivo do exercício orçamentário.",
-      "estratégias que incorporem avaliação do usuário para melhoria e publicidade de direitos e deveres do usuário."
+      "I e III, apenas.",
+      "I, II e IV, apenas.",
+      "II, III e IV, apenas.",
+      "I, II, III e IV.",
+      "I, II e III, apenas."
     ],
-    "gabarito": 4,
-    "comentario": "A alternativa correta reproduz os incisos I e III do art. 37 do Decreto nº 7.508/2011 (diretrizes de gestão participativa no COAP: I - estratégias que incorporem a avaliação do usuário como ferramenta de melhoria; II - apuração permanente das necessidades e interesses do usuário; e III - publicidade dos direitos e deveres do usuário na saúde em todas as unidades do SUS, inclusive nas conveniadas)."
+    "gabarito": 3,
+    "comentario": "Todos os quatro itens reproduzem literalmente o art. 37 (incisos I, II e III) e o art. 38 do Decreto nº 7.508/2011! Repare especialmente no item III ('inclusive nas unidades privadas que dele participem de forma complementar') e no item IV ('fator determinante para o estabelecimento das metas de saúde previstas no COAP')."
   },
   {
     "id": "MS-SUS-269",
     "edital": "ms403",
     "simulado": 7,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Decreto nº 7.508/2011 — Humanização do Atendimento no COAP (Art. 38)",
+    "assunto": "Decreto nº 7.508/2011 e Lei nº 8.080/1990 — A Humanização nos Dois Diplomas Normativos",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "De acordo com o art. 38 do Decreto nº 7.508/2011, a humanização do atendimento do usuário será fator determinante para o estabelecimento das metas de saúde previstas no:",
+    "enunciado": "Com a promulgação da Lei nº 15.126/2025, o tema da humanização passou a ter previsão expressa tanto na Lei nº 8.080/1990 quanto no Decreto nº 7.508/2011. Assinale a alternativa que descreve CORRETAMENTE o tratamento normativo dado por ambos os diplomas.",
     "alternativas": [
-      "Relatório Resumido da Execução Orçamentária (RREO).",
-      "Contrato Organizativo da Ação Pública da Saúde (COAP).",
-      "Sistema de Informações sobre Orçamentos Públicos (SIOPS).",
-      "Plano Quinquenal de Investimentos Privados (PQIP).",
-      "Demonstrativo Contábil de Restos a Pagar (DCRP)."
+      "A Lei nº 15.126/2025 revogou o art. 38 do Decreto nº 7.508/2011 ao desvincular a humanização do atendimento das metas pactuadas nos contratos organizativos regionais.",
+      "Ambos os diplomas tratam a atenção humanizada como recomendação programática aplicável apenas aos estabelecimentos públicos próprios, dispensando sua observância pelas entidades privadas contratadas ou conveniadas.",
+      "A Lei nº 8.080/1990 restringe a atenção humanizada ao subsistema de acompanhamento ao parto (art. 19-J), cabendo exclusivamente ao Decreto nº 7.508/2011 prevê-la como diretriz geral aplicável à atenção primária.",
+      "No Decreto nº 7.508/2011, a humanização do atendimento constitui um dos cinco requisitos mínimos do art. 5º para instituição da Região de Saúde, enquanto a Lei nº 15.126/2025 a incluiu no campo de atuação do art. 6º.",
+      "Na Lei nº 8.080/1990 (art. 7º, XVI), a 'atenção humanizada' integra os princípios do SUS, e no Decreto nº 7.508/2011 (art. 38) a 'humanização do atendimento' é fator determinante para as metas do COAP."
     ],
-    "gabarito": 1,
-    "comentario": "A alternativa correta reproduz a literalidade exata do art. 38 do Decreto nº 7.508/2011: 'A humanização do atendimento do usuário será fator determinante para o estabelecimento das metas de saúde previstas no Contrato Organizativo de Ação Pública de Saúde.' (Diálogo direto com a Lei nº 15.126/2025, que elevou a atenção humanizada a princípio expresso do art. 7º da Lei nº 8.080/1990!)"
+    "gabarito": 4,
+    "comentario": "Conexão normativa de ouro entre atualização de 2025 e regulamento de 2011: a Lei nº 15.126/2025 inseriu o inciso XVI ('atenção humanizada') no art. 7º da Lei nº 8.080/1990 (aplicável a toda a rede pública e privada contratada/conveniada!), somando-se harmoniosamente ao art. 38 do Decreto nº 7.508/2011 (humanização do atendimento como fator determinante para as metas do COAP)."
   },
   {
     "id": "MS-SUS-270",
     "edital": "ms403",
     "simulado": 7,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Decreto nº 7.508/2011 — Financiamento Compartilhado e Acompanhamento no COAP (Arts. 35 e 39)",
+    "assunto": "Decreto nº 7.508/2011 — Mapa Geral de Competências entre MS, CIT, CIB, SES e CNS",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Nos termos do art. 39 do Decreto nº 7.508/2011, além do controle exercido pelos Conselhos de Saúde e pelos órgãos de controle interno e externo, as normas de elaboração e fluxos do Contrato Organizativo da Ação Pública da Saúde (COAP) serão pactuadas pela:",
+    "enunciado": "O Decreto nº 7.508/2011 distribui atribuições precisas entre diferentes órgãos e instâncias do SUS. Assinale a alternativa em que TODAS as competências estão atribuídas ao órgão correto nos termos literais do decreto.",
     "alternativas": [
-      "Conferência Nacional de Saúde, cabendo ao Conselho Federal de Medicina fiscalizar o cumprimento das metas.",
-      "Câmara dos Deputados, cabendo ao Tribunal de Contas da União coordenar diretamente sua execução nos Municípios.",
-      "Comissão Intergestores Tripartite (CIT), cabendo à Secretaria de Saúde estadual coordenar a sua implementação.",
-      "Comissão Intergestores Regional (CIR), dispensada qualquer pactuação nacional ou coordenação estadual.",
-      "Agência Nacional de Saúde Suplementar (ANS), cabendo aos hospitais filantrópicos coordenar sua implementação."
+      "Estabelecer diretrizes para elaboração dos planos de saúde: CIT; pactuar etapas e prazos do planejamento municipal: CNS; e instituir Regiões de Saúde interestaduais: Ministério da Saúde por portaria.",
+      "Normas e fluxos do COAP: CIT; coordenar implementação do COAP: Secretaria Estadual de Saúde; atualizar bienalmente RENASES e RENAME: Ministério da Saúde; e diretrizes dos planos de saúde: CNS.",
+      "Pactuar normas de elaboração e fluxos do COAP: CIB; coordenar a implementação do COAP: CIR; consolidar e publicar atualizações bienais da RENAME: Anvisa; e estabelecer diretrizes para elaboração dos planos de saúde: Ministério da Saúde.",
+      "Pactuar diretrizes de Regiões de Saúde em fronteiras internacionais: CIB do Estado fronteiriço; atualizar o Formulário Terapêutico Nacional a cada dois anos: Conitec; e coordenar a implementação do COAP: Ministério da Saúde.",
+      "Instituir Regiões de Saúde: CIT; pactuar etapas e prazos do planejamento municipal: CIR; controlar e fiscalizar o COAP: Conselhos Municipais de Saúde com exclusividade; e aprovar regras diferenciadas para medicamentos especializados: CIB."
     ],
-    "gabarito": 2,
-    "comentario": "A alternativa correta reproduz o art. 39, caput, do Decreto nº 7.508/2011: as normas de elaboração e fluxos do COAP serão pactuadas pela Comissão Intergestores Tripartite (CIT), cabendo à Secretaria de Saúde estadual coordenar a sua implementação. Pegadinha excelente de competência interfederativa!"
+    "gabarito": 1,
+    "comentario": "Revisão definitiva de competências do Decreto nº 7.508/2011! Art. 39: CIT pactua normas de elaboração e fluxos do COAP, e a SECRETARIA DE SAÚDE ESTADUAL coordena sua implementação; arts. 22 e 26: MINISTÉRIO DA SAÚDE consolida e publica atualizações bienais da RENASES, RENAME, FTN e PCDT; art. 15, § 3º: CNS estabelece diretrizes para elaboração dos planos de saúde; art. 4º: ESTADO (com Municípios) institui Regiões de Saúde; art. 19: CIB pactua etapas e prazos do planejamento municipal; e art. 32, III: CIT pactua fronteiras internacionais!"
   },
   {
     "id": "MS-SUS-271",
     "edital": "ms403",
     "simulado": 7,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Decreto nº 1.232/1994 — Estudo de Caso: Critério Transitório na Ausência de Normas Operacionais (Art. 2º, § 2º)",
+    "assunto": "Decreto nº 1.232/1994 — Visão Integral dos Artigos 1º, 2º, 3º e 3º-A",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Em parecer jurídico sobre a transferência fundo a fundo do FNS aos Municípios disciplinada pelo Decreto nº 1.232/1994, questionou-se qual parâmetro prevalece caso ainda não tenham sido estabelecidas as normas operacionais do SUS baseadas no art. 35 da Lei nº 8.080/1990. Nos termos do art. 2º, § 2º, do decreto, prevalecerão:",
+    "enunciado": "Considerando a totalidade das disposições vigentes do Decreto nº 1.232/1994 (arts. 1º, 2º, 3º e 3º-A), informe se é verdadeiro (V) ou falso (F):\n\n( ) A transferência regular e automática dos recursos do FNS destinados à cobertura de ações e serviços a serem implementados por Estados, DF e Municípios obedece à programação financeira do Tesouro Nacional e independe de convênio ou instrumento congênere.\n( ) Enquanto não estabelecidas, com base nas características epidemiológicas e de organização dos serviços previstas no art. 35 da Lei nº 8.080/1990, as normas operacionais referidas no § 1º do art. 2º, prevalecerão os critérios estabelecidos pelo Ministério da Saúde.\n( ) A fiscalização da movimentação dos recursos pelo respectivo Conselho de Saúde ocorre sem prejuízo da fiscalização exercida pelos órgãos do sistema de Controle Interno do Poder Executivo e do Tribunal de Contas da União.\n( ) A previsão de aplicação das margens de preferência da CICS (art. 3º-A) restringe-se à aquisição de bens manufaturados nacionais, não alcançando contratos de prestação de serviços custeados com recursos do art. 1º.\n\nA sequência correta é:",
     "alternativas": [
-      "os critérios estabelecidos pelo Ministério da Saúde.",
-      "a suspensão automática de todos os repasses federais até edição de lei.",
-      "os critérios fixados unilateralmente pela Secretaria Estadual de Fazenda.",
-      "os parâmetros definidos por resolução do Tribunal de Contas do Estado.",
-      "as metas contratuais negociadas com a iniciativa privada local."
+      "V - V - V - F.",
+      "V - F - V - F.",
+      "F - V - V - F.",
+      "V - V - F - V.",
+      "V - V - V - V."
     ],
     "gabarito": 0,
-    "comentario": "A alternativa correta aplica o art. 2º, § 2º, do Decreto nº 1.232/1994: enquanto não forem estabelecidas, com base nas características epidemiológicas e de organização dos serviços assistenciais previstas no art. 35 da Lei nº 8.080/1990, as normas operacionais do SUS de que trata o § 1º, prevalecerão os critérios estabelecidos pelo Ministério da Saúde."
+    "comentario": "A sequência correta é V - V - V - F. Os três primeiros itens cobrem literalmente os arts. 1º, 2º (§ 2º) e 3º do Decreto nº 1.232/1994. O 4º item é FALSO porque o art. 3º-A (incluído pelo Decreto nº 12.218/2024) abrange expressamente 'Os editais de licitação e os contratos para a aquisição de BENS MANUFATURADOS E SERVIÇOS que utilizem recursos de que trata o art. 1º'!"
   },
   {
     "id": "MS-SUS-272",
     "edital": "ms403",
     "simulado": 7,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.080/1990 — Competência Estadual: Apoio à Normatização e Fiscalização Sanitária (Art. 17, VI e XI)",
+    "assunto": "Lei nº 8.080/1990 — Competência Normativa Suplementar Estadual vs. Complementar Municipal (Arts. 17 e 18)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Conforme o art. 17 da Lei nº 8.080/1990, no âmbito das competências da direção ESTADUAL do SUS quanto à normatização e à relação com os serviços privados e com a rede municipal, compete-lhe:",
+    "enunciado": "A Lei nº 8.080/1990 diferencia com precisão terminológica o poder normativo da direção estadual (art. 17, XI e XII) e o da direção municipal (art. 18, XII), além da relação com laboratórios e hemocentros (art. 17, VIII vs. art. 18, VIII). Assinale a alternativa que reproduz CORRETAMENTE essa distinção literal.",
     "alternativas": [
-      "proibir que os Municípios normatizem complementarmente as ações e serviços de saúde em seus respectivos territórios locais.",
-      "assumir permanentemente a gerência das Unidades Básicas de Saúde municipais independentemente da capacidade de gestão local.",
-      "executar em caráter privativo todos os contratos administrativos com clínicas privadas ambulatoriais no interior do Estado.",
-      "estabelecer normas suplementares de controle e avaliação e padrões estaduais de procedimentos de saúde.",
-      "definir, em substituição à União, o Sistema Nacional de Auditoria e as regras de vigilância sanitária de fronteiras internacionais."
+      "Compete à direção estadual normatizar privativamente todas as ações de vigilância sanitária no território do Estado, sendo vedado à direção municipal editar atos normativos complementares sobre serviços públicos locais de saúde.",
+      "Compete ao Estado estabelecer normas suplementares de controle, avaliação e padrões de qualidade de produtos, enquanto compete ao Município normatizar complementarmente as ações e serviços públicos no seu âmbito.",
+      "Compete à direção municipal estabelecer normas, em caráter suplementar à União, sobre padrões nacionais de controle de qualidade de medicamentos, cabendo ao Estado apenas compilar os regulamentos municipais.",
+      "Compete à direção estadual gerir em caráter definitivo todos os laboratórios públicos e hemocentros situados no Estado, vedada pela Lei nº 8.080/1990 a transferência dessas unidades à gerência municipal.",
+      "Compete tanto à direção estadual quanto à municipal aprovar autonomamente tabelas próprias de remuneração de serviços privados sem observância dos critérios estabelecidos pela direção nacional e aprovados no CNS."
     ],
-    "gabarito": 3,
-    "comentario": "A alternativa correta reproduz os incisos XI e XII do art. 17 da Lei nº 8.080/1990 (estabelecer normas, em caráter suplementar, para o controle e avaliação das ações e serviços de saúde; e formular normas e estabelecer padrões, em caráter suplementar, de procedimentos de controle de qualidade para produtos e substâncias de consumo humano). A segunda erra porque o art. 18, XII assegura normatização complementar aos Municípios."
+    "gabarito": 1,
+    "comentario": "Precisão cirúrgica dos arts. 17 e 18 da Lei nº 8.080/1990: na direção ESTADUAL (art. 17, XI e XII), a lei usa 'EM CARÁTER SUPLEMENTAR'; na direção MUNICIPAL (art. 18, XII), a lei usa 'NORMATIZAR COMPLEMENTARMENTE as ações e serviços públicos de saúde no seu âmbito de atuação'! E no inciso VIII do art. 17, o Estado coordena a rede estadual de laboratórios e hemocentros e gere essas unidades 'ENQUANTO NÃO TRANSFERIDAS a outros gestores' (competindo ao Município gerir laboratórios públicos e hemocentros locais, art. 18, VIII)."
   },
   {
     "id": "MS-SUS-273",
     "edital": "ms403",
     "simulado": 7,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.080/1990 — Competência Municipal: Vigilância, Alimentação e Saneamento (Art. 18, IV)",
+    "assunto": "Lei nº 8.080/1990 — Competências Executivas da Direção Municipal do SUS (Art. 18)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "De acordo com o art. 18, inciso IV, da Lei nº 8.080/1990, compete à direção MUNICIPAL do Sistema Único de Saúde (SUS) executar diretamente serviços de:",
+    "enunciado": "Analise as atribuições abaixo previstas na Lei nº 8.080/1990:\n\nI. Planejar, organizar, controlar e avaliar as ações e os serviços de saúde e gerir e executar os serviços públicos de saúde.\nII. Executar serviços de vigilância epidemiológica, vigilância sanitária, alimentação e nutrição, saneamento básico e saúde do trabalhador.\nIII. Dar execução, no âmbito municipal, à política de insumos e equipamentos para a saúde.\nIV. Colaborar na fiscalização das agressões ao meio ambiente que tenham repercussão sobre a saúde humana e atuar, junto aos órgãos municipais, estaduais e federais competentes, para controlá-las.\n\nNos termos do art. 18 da Lei nº 8.080/1990, inserem-se na competência da direção MUNICIPAL do SUS:",
     "alternativas": [
-      "concessão de aposentadorias especiais por insalubridade e administração dos benefícios do regime geral de previdência.",
-      "avaliação econômica de novas tecnologias na Conitec e atualização bienal da RENAME em todo o território nacional.",
-      "vigilância epidemiológica, vigilância sanitária, alimentação e nutrição, saneamento básico e saúde do trabalhador.",
-      "controle sanitário privativo de portos internacionais, aeroportos alfandegados e zonas aduaneiras de fronteira.",
-      "coordenação estadual da rede de hemocentros e gerência de sistemas públicos de alta complexidade de referência estadual."
+      "I, II e IV, apenas.",
+      "I e II, apenas.",
+      "II, III e IV, apenas.",
+      "I, III e IV, apenas.",
+      "I, II, III e IV."
     ],
-    "gabarito": 2,
-    "comentario": "A alternativa correta reproduz literalmente todas as alíneas ('a' a 'e') do inciso IV do art. 18 da Lei nº 8.080/1990: compete à direção municipal executar serviços de vigilância epidemiológica, vigilância sanitária, de alimentação e nutrição, de saneamento básico e de saúde do trabalhador. Atenção à pegadinha clássica: 'executar' é verbo típico da direção municipal (art. 18)!"
+    "gabarito": 4,
+    "comentario": "Todos os quatro itens reproduzem palavra por palavra os incisos I, IV ('a' a 'e'), V e VI do art. 18 da Lei nº 8.080/1990! Candidatos que não dominam a lei seca costumam hesitar no item III ('dar execução, no âmbito municipal, à política de insumos e equipamentos para a saúde', inciso V), achando que insumos/equipamentos seriam exclusivos da União — a União FORMULA a política nacional (art. 16, VIII), e o Município DÁ EXECUÇÃO no âmbito municipal (art. 18, V)!"
   },
   {
     "id": "MS-SUS-274",
     "edital": "ms403",
     "simulado": 7,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.080/1990 — Participação Privada: Contrato ou Convênio e Normas de Direito Público (Art. 24)",
+    "assunto": "Lei nº 8.080/1990 — Regime Completo da Participação Complementar Privada (Arts. 24 a 26)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Nos termos do art. 24, caput e parágrafo único, da Lei nº 8.080/1990, quando as disponibilidades do SUS forem insuficientes para garantir a cobertura assistencial à população de uma determinada área, o SUS poderá recorrer aos serviços ofertados pela iniciativa privada, sendo que a participação complementar será formalizada:",
+    "enunciado": "Sobre as condições, instrumentos jurídicos e restrições aplicáveis à participação complementar da iniciativa privada no SUS (arts. 24 a 26 da Lei nº 8.080/1990), assinale a alternativa correta.",
     "alternativas": [
-      "mediante decreto de estatização temporária das clínicas particulares sem pagamento de remuneração.",
-      "mediante contrato ou convênio, observadas, a respeito, as normas de direito público.",
-      "mediante ajuste informal ou termo verbal, observadas as normas de direito comercial privado.",
-      "por sociedade de economia mista criada pelo município com capital majoritário privado.",
-      "por autorização unilateral do Conselho Regional de Medicina, dispensadas as regras de direito público."
+      "Submete-se às normas técnicas e administrativas do SUS, cabendo a cada Comissão Intergestores Regional aprovar soberanamente a tabela de valores de remuneração aplicável aos contratos locais, dispensada aprovação no Conselho Nacional de Saúde.",
+      "Exige comprovação de insuficiência da rede própria, formaliza-se exclusivamente mediante convênio tanto para entidades filantrópicas quanto para empresas com fins lucrativos e permite aos dirigentes de hospitais filantrópicos exercer função de confiança na Secretaria de Saúde.",
+      "Pode ser adotada discricionariamente pelo gestor em substituição a leitos públicos próprios ociosos, formaliza-se mediante contrato regido pelo direito privado e assegura preferência às entidades filantrópicas apenas quando ofertarem desconto mínimo de vinte por cento sobre a tabela nacional.",
+      "Pressupõe insuficiência do SUS para cobertura assistencial na área, formaliza-se por contrato ou convênio sob direito público, dá preferência a filantrópicas e sem fins lucrativos e veda aos seus dirigentes chefia ou função de confiança no SUS.",
+      "Autoriza a celebração de convênio para repasse de subvenções de capital a hospitais privados com fins lucrativos sempre que a Região de Saúde apresentar déficit de leitos de terapia intensiva atestado pela CIB."
     ],
-    "gabarito": 1,
-    "comentario": "A alternativa correta reproduz a literalidade exata do art. 24, parágrafo único, da Lei nº 8.080/1990: a participação complementar dos serviços privados será formalizada mediante contrato ou convênio, observadas, a respeito, as normas de direito público (com preferência às entidades filantrópicas e sem fins lucrativos, art. 25)."
+    "gabarito": 3,
+    "comentario": "Síntese cirúrgica e completa dos arts. 24, 25 e 26 (§§ 2º e 4º) e art. 38 da Lei nº 8.080/1990: (1) requisito objetivo = insuficiência das disponibilidades próprias do SUS (não pode substituir leitos públicos próprios ociosos por mera conveniência!); (2) instrumento = contrato ou convênio, observadas normas de DIREITO PÚBLICO; (3) preferência legal = entidades filantrópicas e sem fins lucrativos; (4) vedação de chefia ou função de confiança no SUS para proprietários, administradores e dirigentes de quaisquer contratados; e (5) vedação absoluta de subvenções/auxílios a lucrativas."
   },
   {
     "id": "MS-SUS-275",
     "edital": "ms403",
     "simulado": 7,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "Lei nº 8.080/1990 — Telessaúde: Definição Legal e Abrangência Profissional (Art. 26-B)",
+    "assunto": "Lei nº 8.080/1990 — Telessaúde: Conceito, Normatização Ética e CNES (Arts. 26-B, 26-C e 26-H)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Segundo o art. 26-B da Lei nº 8.080/1990 (incluído pela Lei nº 14.510/2022), para fins da Lei Orgânica da Saúde, considera-se telessaúde a modalidade de prestação de serviços de saúde a distância, por meio da utilização das tecnologias da informação e da comunicação, que envolve, entre outros, a transmissão segura de dados e informações de saúde:",
+    "enunciado": "À luz dos arts. 26-B, 26-C, 26-G e 26-H da Lei nº 8.080/1990 (incluídos pela Lei nº 14.510/2022), informe se é verdadeiro (V) ou falso (F):\n\n( ) Considera-se telessaúde a modalidade de prestação de serviços de saúde a distância, por meio da utilização das tecnologias da informação e da comunicação, que envolve, entre outros, a transmissão segura de dados e informações de saúde, por meio de textos, de sons, de imagens ou outras formas adequadas.\n( ) Compete aos conselhos federais de fiscalização do exercício profissional a normatização ética relativa à prestação dos serviços de telessaúde, aplicando-se os padrões normativos adotados para as modalidades de atendimento presencial, no que não colidirem com os preceitos da Lei nº 14.510/2022.\n( ) A prática da telessaúde deve ser realizada por profissional de saúde livremente escolhido pelo paciente, vedada sua utilização pelas equipes multiprofissionais vinculadas à rede pública própria do SUS.\n( ) É dispensada a inscrição no Cadastro Nacional de Estabelecimentos de Saúde (CNES) para empresas intermediadoras de serviços médicos que não realizem atendimento direto, nos termos do art. 26-H, bem como observar-se-á na telessaúde o disposto na Lei Geral de Proteção de Dados (LGPD).\n\nA sequência correta é:",
     "alternativas": [
-      "mediante assinatura digital homologada pelo Conselho Nacional de Saúde, excluídas a fisioterapia, a enfermagem e a psicologia.",
-      "por meio de chamadas telefônicas de voz gravadas, restringindo-se a consultas médicas de atenção primária no setor privado.",
-      "para fins de segunda opinião formativa entre médicos especialistas, proibida a consulta direta com o paciente.",
-      "apenas entre unidades hospitalares da rede pública federal, vedada sua utilização em consultórios particulares ou clínicas municipais.",
-      "por meio de textos, de sons, de imagens ou outras formas adequadas, abrangendo todas as profissões da área da saúde regulamentadas."
+      "V - V - F - V.",
+      "V - F - V - V.",
+      "V - V - V - F.",
+      "V - F - F - V.",
+      "F - V - F - V."
     ],
-    "gabarito": 4,
-    "comentario": "A alternativa correta reproduz o art. 26-B (e art. 26-C) da Lei nº 8.080/1990: telessaúde abrange a transmissão segura de dados e informações por textos, sons, imagens ou outras formas adequadas, envolvendo todas as profissões da área da saúde regulamentadas pelos órgãos competentes do Poder Executivo federal (e não apenas a medicina!)."
+    "gabarito": 0,
+    "comentario": "A sequência correta é V - V - F - V. O 3º item é FALSO porque o Título III-A foi inserido justamente dentro da Lei Orgânica da Saúde (Lei nº 8.080/1990), tendo como um de seus princípios expressos (art. 26-A, VII) 'a promoção da universalização do acesso dos brasileiros às ações e aos serviços de saúde', aplicando-se plenamente tanto ao SUS quanto à saúde privada! Os demais itens refletem os arts. 26-B, 26-C, 26-G e 26-H."
   },
   {
     "id": "MS-SUS-276",
     "edital": "ms403",
     "simulado": 7,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "LC nº 141/2012 — Controle Social e Acesso a Documentos Orçamentários pelos Conselhos (Arts. 31 e 41)",
+    "assunto": "LC nº 141/2012 — Acesso Permanente a Registros, Contabilidade e Controle Social (Arts. 31, 38, 41 e 42)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Conforme os arts. 31 e 41 da Lei Complementar nº 141/2012, no exercício de suas atribuições legais de fiscalização da aplicação dos recursos mínimos em saúde, os Conselhos de Saúde têm assegurado:",
+    "enunciado": "Sobre os mecanismos de acesso a registros contábeis, avaliação quadrimestral e controle social previstos nos arts. 31, 38, 41 e 42 da Lei Complementar nº 141/2012, assinale a afirmativa INCORRETA.",
     "alternativas": [
-      "avaliar quadrimestralmente a execução orçamentária e indicar medidas corretivas ao Chefe do Executivo.",
-      "a competência privativa para anular diretamente licitações municipais e aplicar penas de inabilitação contratual às empresas fornecedoras de medicamentos.",
-      "a prerrogativa de aprovar créditos adicionais extraordinários no orçamento fiscal sem tramitação prévia pela Câmara Municipal ou Assembleia Legislativa.",
-      "a atribuição de julgar em última instância administrativa os recursos tributários apresentados por hospitais privados contra a prefeitura.",
-      "o direito de requisitar a intervenção federal imediata no ente federativo caso o gestor atrase em cinco dias a entrega do relatório bimestral."
+      "O Poder Legislativo fiscalizará o cumprimento da LC nº 141/2012 diretamente ou com o auxílio dos Tribunais de Contas, do sistema de auditoria do SUS, do órgão de controle interno e do Conselho de Saúde de cada ente da Federação.",
+      "Os Conselhos de Saúde avaliarão a cada quadrimestre o relatório consolidado do resultado da execução orçamentária e financeira no âmbito da saúde e o relatório do gestor da saúde sobre a repercussão da execução da lei nas condições de saúde e na qualidade dos serviços.",
+      "O acesso dos Conselhos de Saúde aos demonstrativos gerenciais mensais e registros contábeis do Fundo de Saúde depende de requerimento formal aprovado pela Casa Legislativa ou pelo Tribunal de Contas competente.",
+      "A partir da avaliação quadrimestral, os Conselhos de Saúde encaminharão ao Chefe do Poder Executivo do respectivo ente da Federação as indicações para que sejam adotadas as medidas corretivas necessárias.",
+      "Os registros contábeis e os demonstrativos gerenciais, mensais e atualizados, relativos aos recursos repassados e recebidos à conta do Fundo de Saúde e às despesas pagas ficarão permanentemente à disposição dos Conselhos de Saúde, bem como dos órgãos de controle interno e externo."
     ],
-    "gabarito": 0,
-    "comentario": "A alternativa correta reflete os arts. 31 e 41 da LC nº 141/2012: os Conselhos de Saúde avaliam a cada quadrimestre o relatório consolidado do resultado da execução orçamentária e financeira no âmbito da saúde e o relatório do gestor, encaminhando ao Chefe do Poder Executivo do respectivo ente as indicações de medidas corretivas necessárias. As demais atribuem ao Conselho poderes judicantes, legislativos ou interventivos que não lhe pertencem."
+    "gabarito": 2,
+    "comentario": "A primeira alternativa viola frontalmente o art. 42 da LC nº 141/2012: os registros contábeis e os demonstrativos gerenciais, mensais e atualizados, ficarão PERMANENTEMENTE À DISPOSIÇÃO dos Conselhos de Saúde (acesso direto e permanente por força de lei complementar, jamais dependendo de requerimento aprovado pelo Legislativo ou Tribunal de Contas!). As demais reproduzem literalmente os arts. 42, 41 e 38."
   },
   {
     "id": "MS-SUS-277",
     "edital": "ms403",
     "simulado": 7,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "LC nº 141/2012 — Base de Cálculo dos Municípios: Impostos Próprios e Transferências (Art. 7º)",
+    "assunto": "LC nº 141/2012 — Detalhamento Completo da Base de Cálculo Municipal de 15% (Arts. 7º, 9º e 10)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "De acordo com o art. 7º da Lei Complementar nº 141/2012 (c/c art. 198, § 2º, III, da CF/88), os Municípios e o Distrito Federal (parcela municipal) aplicarão anualmente em ASPS, no mínimo, 15% do produto da arrecadação dos impostos de sua competência (art. 156 da CF) e dos recursos constitucionais transferidos, compreendendo:",
+    "enunciado": "Ao auditar a base de cálculo do percentual mínimo de 15% em ASPS de um Município (arts. 7º, 9º e 10 da LC nº 141/2012 c/c art. 198, § 2º, III, da CF/88), considere os seguintes ingressos arrecadados no exercício:\n\nI. Arrecadação própria de IPTU, ITBI e ISS, acrescida da dívida ativa, multas e juros de mora decorrentes desses três impostos.\nII. Produto do Imposto de Renda retido na fonte sobre rendimentos pagos, a qualquer título, pelo Município, suas autarquias e pelas fundações que instituir e mantiver (art. 158, I, da CF/88) e cota-parte do ITR.\nIII. Cotas-partes constitucionais de 50% do IPVA, 25% do ICMS, Fundo de Participação dos Municípios (FPM) e cota-parte municipal da compensação do IPI-Exportação (art. 159, § 3º, da CF/88).\nIV. Contribuição para o custeio do serviço de iluminação pública (COSIP), taxas municipais de fiscalização sanitária e recursos recebidos fundo a fundo do Fundo Nacional de Saúde.\n\nIntegram obrigatoriamente a base de cálculo sobre a qual incide o mínimo de 15% do Município apenas os ingressos:",
     "alternativas": [
-      "apenas a arrecadação própria de IPTU e ISS, excluídas as transferências constitucionais do FPM e da cota-parte do ICMS estadual.",
-      "os recursos transferidos fundo a fundo pelo Fundo Nacional de Saúde e os convênios voluntários assinados com o Ministério da Saúde.",
-      "IPTU, ITBI e ISS, somados às parcelas do FPM, IRRF dos servidores municipais, ITR (cota-parte), IPVA e ICMS transferidas ao Município.",
-      "o total das operações de crédito interno contratadas pelo Município junto a bancos públicos e as receitas de alienação de imóveis.",
-      "as contribuições de melhoria, as taxas de coleta de lixo urbano e as multas de trânsito arrecadadas pela guarda municipal."
+      "I, II e III.",
+      "II e III.",
+      "I, II e IV.",
+      "I, II, III e IV.",
+      "I e III."
     ],
-    "gabarito": 2,
-    "comentario": "A alternativa correta detalha com rigor fiscal o art. 7º da LC nº 141/2012: a base municipal de 15% abrange os impostos do art. 156 (IPTU, ITBI, ISS) e os recursos dos arts. 158 e 159, I, 'b' e § 3º da CF (IRRF municipal, cota-parte do ITR, 50% do IPVA, 25% do ICMS, FPM e cota-parte do IPI-Exportação). Não inclui taxas, empréstimos nem transferências do próprio FNS (art. 10)!"
+    "gabarito": 0,
+    "comentario": "Questão digna de prova final para Analista Econômico-Financeiro 403! Muita gente esquece o item II (art. 158, I e II, da CF/88: IRRF retido pelo Município e cota-parte do ITR — 50% ou 100% se fiscalizado pelo Município!), que está expressamente incluído no art. 7º da LC nº 141/2012 ('recursos de que tratam o art. 158 e a alínea b do inciso I do caput e o § 3º do art. 159, todos da CF'), junto com I (art. 156 + art. 9º dívida ativa/multa/juros) e III (art. 158, III e IV + art. 159, I, 'b' e § 3º)! Já o item IV fica 100% fora da base dos 15%: COSIP é contribuição especial (art. 149-A CF), taxas não são impostos, e transferências do FNS não entram na base nem contam para o piso próprio (art. 10)."
   },
   {
     "id": "MS-SUS-278",
     "edital": "ms403",
     "simulado": 7,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "LC nº 141/2012 — Diferença entre RDQA, RAG e RREO na Prestação de Contas (Arts. 35 e 36)",
+    "assunto": "LC nº 141/2012 — Quadro Geral dos Instrumentos, Prazos e Destinatários (Arts. 35, 36 e 39)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Para o cargo de Analista de Requisitos Processuais e Normativos, é essencial distinguir os instrumentos de prestação de contas e transparência previstos na LC nº 141/2012 (arts. 35 e 36). Assinale a alternativa que associa CORRETAMENTE o instrumento à sua periodicidade legal.",
+    "enunciado": "Sobre os prazos, instrumentos e competências de planejamento e prestação de contas na Lei Complementar nº 141/2012 (arts. 35 e 36), assinale a alternativa em que TODAS as correlações estão corretas.",
     "alternativas": [
-      "Demonstrativo do RREO: anual; Relatório Detalhado do gestor (RDQA): semestral; Relatório Anual de Gestão (RAG): quadrienal, coincidindo com a Conferência.",
-      "Demonstrativo do RREO: bimestral; Relatório Detalhado do gestor (RDQA): quadrimestral; Relatório Anual de Gestão (RAG): anual, enviado ao Conselho até 30 de março.",
-      "Demonstrativo do RREO: quadrimestral; Relatório Detalhado do gestor (RDQA): bimestral; Relatório Anual de Gestão (RAG): mensal, até o dia 10 do mês seguinte.",
-      "Demonstrativo do RREO: mensal; Relatório Detalhado do gestor (RDQA): trimestral; Relatório Anual de Gestão (RAG): anual, enviado ao Conselho até 31 de dezembro.",
-      "Demonstrativo do RREO: semestral; Relatório Detalhado do gestor (RDQA): anual; Relatório Anual de Gestão (RAG): bienal, acompanhando a atualização da RENAME."
+      "Programação Anual de Saúde: aprovada pelo Conselho antes da LDO; Demonstrativo próprio de ASPS: bimestral, junto ao RREO; Relatório quadrimestral: dispensado no terceiro quadrimestre em razão do RAG; e Relatório de Gestão anual: enviado ao Conselho de Saúde até 30 de março.",
+      "Programação Anual de Saúde: aprovada pela CIB antes da LOA; Demonstrativo próprio de ASPS: bimestral, junto ao RGF; Relatório detalhado quadrimestral: audiência pública perante o Conselho de Saúde até o fim de maio, setembro e fevereiro; e Relatório de Gestão anual: enviado ao Legislativo até 30 de março.",
+      "PAS: ao Conselho para aprovação antes da LDO; Demonstrativo de ASPS: bimestral, junto ao RREO; Relatório quadrimestral: audiência no Legislativo até fim de maio, setembro e fevereiro; e RAG: ao Conselho até 30 de março.",
+      "Programação Anual de Saúde: encaminhada ao Conselho de Saúde junto com o PPA; Demonstrativo próprio de ASPS: semestral para Municípios abaixo de 50 mil habitantes; Relatório quadrimestral: fim de março, julho e novembro; e Relatório de Gestão anual: enviado ao Conselho até o último dia de fevereiro.",
+      "Programação Anual de Saúde: encaminhada ao Conselho de Saúde até 31 de janeiro do exercício em curso; Demonstrativo do RREO: quadrimestral; Relatório detalhado do gestor: audiência pública no Legislativo até o fim de abril, agosto e dezembro; e Relatório de Gestão anual: enviado ao Tribunal de Contas até 30 de abril."
     ],
-    "gabarito": 1,
-    "comentario": "A alternativa correta sintetiza o mapa completo de prazos da LC nº 141/2012 (ouro puro para revisão final!): RREO com demonstrativo de ASPS = BIMESTRAL (art. 35 c/c art. 165, § 3º, CF); RDQA apresentado em audiência pública até fim de maio, setembro e fevereiro = QUADRIMESTRAL (art. 36, caput e § 5º); e RAG enviado ao Conselho de Saúde para parecer conclusivo até 30 de março do ano seguinte = ANUAL (art. 36, § 1º)."
+    "gabarito": 2,
+    "comentario": "Quadro completo que testa as 4 datas/instrumentos mais perigosos dos arts. 35 e 36 da LC nº 141/2012! (1) PAS -> ao Conselho para aprovação ANTES da data de encaminhamento da LDO (art. 36, § 2º); (2) Demonstrativo de ASPS -> acompanha o RREO (art. 165, § 3º, CF = bimestral, para todos os entes, sem exceção semestral na LC 141!, art. 35); (3) RDQA -> audiência pública na CASA LEGISLATIVA até o final de MAIO, SETEMBRO e FEVEREIRO (os 3 quadrimestres são obrigatórios!, art. 36, § 5º); e (4) RAG -> enviado ao CONSELHO DE SAÚDE até 30 DE MARÇO do ano seguinte para parecer conclusivo (art. 36, § 1º)."
   },
   {
     "id": "MS-SUS-279",
     "edital": "ms403",
     "simulado": 7,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "LC nº 141/2012 — Vedação de Compensação entre Exercícios Anteriores com Excedente (Art. 25 e Art. 24)",
+    "assunto": "LC nº 141/2012 — Anualidade do Piso, Superávit Anterior e Restos a Pagar Cancelados (Arts. 24 e 25)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Um gestor estadual aplicou 14% da sua base tributária em ASPS em 2025 (2% acima do mínimo constitucional de 12%) e pretende utilizar esse excedente de 2% para abater o mínimo exigido em 2026, aplicando apenas 10% no novo exercício. À luz da LC nº 141/2012, essa prática é:",
+    "enunciado": "Considere duas situações ocorridas na gestão financeira de um Fundo Estadual de Saúde (piso mínimo anual = 12%): (Situação A) Em 2024, o Estado aplicou efetivamente 13,5% de sua base constitucional em ASPS e pretende deduzir os 1,5% excedentes da obrigação mínima de 2025, aplicando apenas 10,5% em 2025; (Situação B) Em 2025, foram cancelados R$ 10 milhões de Restos a Pagar inscritos em 2023 que haviam sido necessários naquele ano para atingir os 12% mínimos. À luz dos arts. 6º, 24 (§§ 1º e 2º) e 25 da LC nº 141/2012:",
     "alternativas": [
-      "vedada apenas aos Municípios, sendo facultada aos Estados e ao Distrito Federal em razão da oscilação da arrecadação do ICMS.",
-      "permitida caso o Governador obtenha autorização prévia da Comissão Intergestores Bipartite e publique decreto no diário oficial estadual.",
-      "permitida desde que o excedente de 2% tenha sido aplicado em obras de investimento físico na rede hospitalar estadual.",
-      "vedada, pois o piso estadual de 12% é anual, não cabendo compensar déficit futuro com excedente anterior.",
-      "permitida, pois a LC nº 141/2012 autoriza a formação de banco de créditos quadrienal para compensação livre entre exercícios do mesmo mandato."
+      "a dedução na Situação A é vedada, e na Situação B os R$ 10 milhões cancelados em 2025 deverão ser recolhidos ao Fundo Nacional de Saúde até 30 de março de 2026 a título de restituição legal.",
+      "ambas as compensações são permitidas desde que aprovadas pelo Conselho Estadual de Saúde no parecer conclusivo do Relatório Anual de Gestão e evidenciadas em nota explicativa no SIOPS.",
+      "a dedução na Situação A é admitida dentro do mesmo ciclo do Plano Plurianual, mas na Situação B os R$ 10 milhões cancelados devem ser reaplicados imediatamente dentro do próprio exercício de 2025 sob pena de retenção do FPE.",
+      "a dedução na Situação A é vedada, e na Situação B os R$ 10 milhões cancelados em 2025 ficam dispensados de reaplicação porque o Estado aplicou 1,5% acima do piso no exercício intermediário de 2024.",
+      "a dedução na Situação A é vedada pela anualidade do piso de 12%, e na Situação B os R$ 10 milhões cancelados em 2025 devem ser aplicados em ASPS até o fim de 2026, em dotação específica além do piso de 2026."
     ],
-    "gabarito": 3,
-    "comentario": "A alternativa correta aplica o princípio da anualidade dos arts. 6º, 7º, 24 e 25 da LC nº 141/2012: os percentuais mínimos (12% Estados, 15% Municípios, 15% RCL União) são pisos ANUAIS obrigatórios. Se aplicar a menos num ano, é obrigatório compensar no ano seguinte (art. 25); mas aplicar a mais num ano NÃO gera 'crédito' para descumprir o mínimo no exercício seguinte!"
+    "gabarito": 4,
+    "comentario": "Raciocínio jurídico-contábil de elite sobre os arts. 6º, 24 (§§ 1º e 2º) e 25 da LC nº 141/2012: (Situação A) o piso de 12% é ANUAL ('aplicarão, anualmente, em ASPS, no mínimo, 12%') — aplicar acima do piso num ano é faculdade política que jamais gera crédito compensável para aplicar menos que 12% no ano seguinte; e (Situação B) como os R$ 10 milhões foram computados para atingir o mínimo de 2023 e o cancelamento ocorreu em 2025, o § 2º do art. 24 exige sua aplicação efetiva em ASPS 'ATÉ O TÉRMINO DO EXERCÍCIO SEGUINTE AO DO CANCELAMENTO' (= até o término de 2026!), mediante dotação específica e sem prejuízo do mínimo ordinário de 2026!"
   },
   {
     "id": "MS-SUS-280",
     "edital": "ms403",
     "simulado": 7,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "LC nº 141/2012 — Planos de Saúde Fechados para Servidores Públicos (Art. 4º, X)",
+    "assunto": "LC nº 141/2012 — Princípio do Acesso Universal e Regimes Fechados de Assistência (Arts. 2º e 4º, X)",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Determinado governo estadual aportou R$ 50 milhões de recursos do tesouro para custear um plano de assistência médico-hospitalar fechado destinado exclusivamente aos servidores públicos estaduais e seus dependentes, pretendendo contabilizar esse gasto no piso de 12% da saúde. Segundo o art. 4º, inciso X, da LC nº 141/2012, tal contabilização é:",
+    "enunciado": "Sobre a exigência de universalidade e gratuidade para caracterização das despesas com ações e serviços públicos de saúde (ASPS) na Lei Complementar nº 141/2012 (art. 2º, I, e art. 4º, X), informe se é verdadeiro (V) ou falso (F):\n\n( ) Não constituirão despesas com ASPS, para fins de apuração dos percentuais mínimos, aquelas decorrentes de assistência à saúde que não atenda ao princípio de acesso universal.\n( ) Contribuições patronais ou aportes orçamentários do ente federativo para planos privados de saúde, autogestões ou institutos de assistência médica restritos a servidores públicos civis ou militares e seus dependentes não podem ser computados nos percentuais mínimos da LC nº 141/2012.\n( ) Caso um hospital próprio de instituto estadual de assistência ao servidor abra parte de seus leitos ao acesso universal, igualitário e gratuito via regulação do SUS, em conformidade com o Plano de Saúde, apenas as despesas especificamente correspondentes a esse atendimento universal no SUS poderão obedecer ao regime de ASPS, vedado o cômputo da carteira fechada.\n( ) Despesas com exames médicos admissionais e periódicos custeados pela Secretaria de Administração para servidores das carreiras fazendárias e policiais em clínica fechada própria do funcionalismo integram o cálculo do piso constitucional do SUS por configurarem saúde do trabalhador.\n\nA sequência correta é:",
     "alternativas": [
-      "permitida mediante aprovação prévia da Assembleia Legislativa na Lei de Diretrizes Orçamentárias e homologação no SIOPS.",
-      "permitida, uma vez que os servidores públicos estaduais e seus dependentes também integram a população residente no território do Estado.",
-      "vedada apenas se o plano fechado incluir cobertura odontológica ou reembolso de consultas em consultórios particulares.",
-      "permitida até o limite de vinte por cento do piso estadual, desde que o plano fechado seja administrado por autarquia pública estadual.",
-      "vedada, pois não constituem despesas com ASPS aquelas destinadas à assistência à saúde que não atenda ao princípio de acesso universal."
+      "V - V - F - F.",
+      "V - F - V - F.",
+      "V - V - F - V.",
+      "V - V - V - F.",
+      "F - V - V - V."
     ],
-    "gabarito": 4,
-    "comentario": "A alternativa correta aplica um dos casos mais cobrados em concursos de controle e saúde pública (art. 4º, inciso X, da LC nº 141/2012): é expressamente VEDADO computar como ASPS despesas com assistência à saúde que NÃO atenda ao princípio de acesso universal (exemplo clássico: planos de saúde fechados/institutos de assistência exclusivos para servidores públicos e dependentes)."
+    "gabarito": 3,
+    "comentario": "A sequência correta é V - V - V - F. Olhe a malícia fina do 4º item: clínica fechada exclusiva do funcionalismo mantida pela Secretaria de Administração para perícias/exames funcionais próprios de carreiras alheias ao SUS NÃO atende ao acesso universal, igualitário e gratuito aberto à população nem constitui ação de responsabilidade específica do SUS (violando o art. 2º, I e III, e o art. 4º, X, da LC nº 141/2012)!"
   },
   {
     "id": "MS-SUS-281",
     "edital": "ms403",
     "simulado": 7,
     "disciplina": "Legislação Federal do SUS",
-    "assunto": "LC nº 141/2012 — Prazo e Conteúdo das Informações do SIOPS e Condicionamento (Arts. 26 e 39)",
+    "assunto": "LC nº 141/2012 — Integração Final: SIOPS, Condicionamento do Art. 26 e Devolução do Art. 27",
     "origem": "ia",
     "banca": "Inédita (Padrão Instituto Avalia)",
-    "enunciado": "Considerando de forma integrada os arts. 26, 27 e 39 da Lei Complementar nº 141/2012, no tocante às consequências do não envio das declarações no SIOPS e da constatação de desvio de finalidade de recursos transferidos da saúde, assinale a alternativa correta.",
+    "enunciado": "Integrando os mecanismos de monitoramento eletrônico, condicionamento constitucional e recomposição financeira previstos nos arts. 22, 26, 27 e 39 da Lei Complementar nº 141/2012, assinale a alternativa correta.",
     "alternativas": [
-      "atraso no SIOPS restringe transferências voluntárias e desvio obriga devolução atualizada ao Fundo beneficiário.",
-      "As regras de transparência do SIOPS e de devolução por desvio de finalidade aplicam-se apenas aos Municípios, não alcançando a União nem os Estados.",
-      "Constatado o desvio de finalidade pelo controle interno, fica dispensada a ciência ao Tribunal de Contas e ao Ministério Público se o prefeito assinar termo de parcelamento.",
-      "O ente que deixar de preencher o SIOPS perde o direito constitucional de arrecadar impostos próprios até que o Conselho Nacional de Saúde aprove suas contas.",
-      "A ausência de registro no SIOPS não produz efeitos financeiros sobre convênios voluntários, e os recursos desviados revertem definitivamente à conta única do Tesouro Nacional."
+      "Tanto o atraso na homologação bimestral do SIOPS quanto a aplicação abaixo do percentual mínimo autorizam o Ministério da Saúde a suspender imediatamente os repasses regulares e automáticos fundo a fundo destinados ao custeio da atenção básica e hospitalar do ente inadimplente.",
+      "A omissão no SIOPS ou no piso sujeita à suspensão de transferências voluntárias e ao condicionamento constitucional ao Fundo local, sem reter o fundo a fundo do art. 22, e o desvio (art. 27) impõe imediata devolução atualizada ao Fundo beneficiário.",
+      "A vedação de restrição à entrega de recursos prevista no art. 22 da LC nº 141/2012 impede também a União de suspender transferências voluntárias por convênio quando o Município deixa de alimentar os dados obrigatórios no SIOPS.",
+      "Quando detectada aplicação de recursos federais do SUS em objeto diverso do pactuado (art. 27), o valor atualizado pelo índice oficial do ente recebedor deve ser restituído à conta única do Tesouro Nacional no prazo de até um exercício financeiro.",
+      "Verificado pelo SIOPS que um Município aplicou recursos próprios abaixo dos 15%, o condicionamento previsto no art. 26 transfere as parcelas retidas do FPM diretamente ao Fundo Nacional de Saúde, onde permanecem até o julgamento definitivo pelo TCU."
     ],
-    "gabarito": 0,
-    "comentario": "A alternativa correta sintetiza os mecanismos de enforcement fiscal da LC nº 141/2012: o art. 39 (§ 2º) vincula o descumprimento do registro/homologação no SIOPS à suspensão/restrição de transferências voluntárias da União (e condicionamento nas hipóteses do art. 26), e o art. 27 determina a ciência ao Tribunal de Contas e ao Ministério Público com vistas à imediata devolução atualizada dos valores ao Fundo de Saúde do ente beneficiário e responsabilização."
+    "gabarito": 1,
+    "comentario": "Fechamento com chave de ouro integrando os 4 artigos mais estratégicos de enforcement fiscal da LC nº 141/2012 para o Cargo 403: (1) art. 22 -> transferências regulares e automáticas fundo a fundo do SUS são OBRIGATÓRIAS e NÃO sofrem retenção/restrição; (2) art. 39 / LRF -> o que sofre suspensão por inadimplência no SIOPS/mínimo são as TRANSFERÊNCIAS VOLUNTÁRIAS (convênios), além do CONDICIONAMENTO das transferências constitucionais (FPE/FPM, art. 26), cujas parcelas condicionadas vão para a conta específica do FUNDO DE SAÚDE DO PRÓPRIO ENTE (nunca para o FNS!); e (3) art. 27 -> desvio de finalidade exige IMEDIATA devolução ao FUNDO DE SAÚDE DO ENTE BENEFICIÁRIO, atualizada pelo índice oficial do ENTE TRANSFERIDOR!"
   },
   {
     "id": "MS-PORT-061",
