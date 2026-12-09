@@ -29,7 +29,7 @@
         </div>
 
         <div class="top-actions">
-          <div class="score-pill" id="scorePill" title="Seu desempenho acumulado">
+          <div class="score-pill" id="scorePill" title="Placar da sessão atual (acertos / respondidas · %)">
             <span class="score-hit" id="statHits">0</span>
             <span class="score-sep">/</span>
             <span class="score-total" id="statTotalAnswered">0</span>
@@ -180,8 +180,12 @@
           <span class="home-stat-label">Resolvidas</span>
         </div>
         <div class="home-stat-card">
-          <span class="home-stat-value" id="homeStatAccuracy">0%</span>
-          <span class="home-stat-label">Aproveitamento</span>
+          <div class="home-stat-head">
+            <span class="home-stat-value" id="homeStatAccuracy">0%</span>
+            <button type="button" class="text-btn home-stat-reset-btn" id="btnResetScoreHome" title="Zerar % de acertos e erros da sessão mantendo as questões já feitas">Zerar %</button>
+          </div>
+          <span class="home-stat-label">Aproveitamento (Sessão)</span>
+          <span class="home-stat-sub" id="homeStatSessionDetail">0 acertos · 0 erros</span>
         </div>
         <div class="home-stat-card">
           <span class="home-stat-value" id="homeStatNotes">0</span>
@@ -263,9 +267,15 @@
         <span class="mono-label" id="qCounterText">QUESTÃO 01 DE 20</span>
         <span class="q-id-tag" id="qIdTag">#SUS-01</span>
       </div>
-      <button type="button" class="text-btn" id="btnResetProgress" title="Limpar respostas salvas">
-        Resetar Progresso
-      </button>
+      <div class="q-nav-actions">
+        <button type="button" class="text-btn" id="btnResetScore" title="Zerar % de acertos e erros da sessão mantendo questões já feitas">
+          Zerar Placar (%)
+        </button>
+        <span class="nav-action-sep" aria-hidden="true">·</span>
+        <button type="button" class="text-btn" id="btnResetProgress" title="Apagar todas as respostas e estatísticas salvas">
+          Resetar Tudo
+        </button>
+      </div>
     </div>
 
     <!-- CARD DA QUESTÃO -->

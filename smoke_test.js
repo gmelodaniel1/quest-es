@@ -69,7 +69,7 @@ const elementsById = {};
 const ids = [
   "homeScreen", "quizScreen", "quizFiltersBar", "progressTrack", "bottomNav",
   "btnBackHome", "btnBrandHome", "homeStatTotalBank", "homeStatAnswered",
-  "homeStatAccuracy", "homeStatNotes", "homeDisciplinaChips", "homeOrigemGroup",
+  "homeStatAccuracy", "homeStatSessionDetail", "btnResetScoreHome", "homeStatNotes", "homeDisciplinaChips", "homeOrigemGroup",
   "homeBancaChips", "homeAssuntoSelect", "homeStatusSelect", "btnStartQuiz",
   "statHits", "statTotalAnswered", "statPct", "progressBar",
   "filterDisciplina", "filterBanca", "filterAssunto", "filterOrigem", "filterStatus",
@@ -78,7 +78,7 @@ const ids = [
   "qEnunciado", "optionsList", "btnResponder", "feedbackPanel", "feedbackBanner",
   "feedbackTitle", "feedbackSubtitle", "qComentario", "emptyState",
   "btnClearFilters", "btnPrev", "btnNext", "navPositionLabel",
-  "btnThemeToggle", "btnResetProgress", "btnToggleNotes", "notesBody",
+  "btnThemeToggle", "btnResetScore", "btnResetProgress", "btnToggleNotes", "notesBody",
   "qNotesInput", "notesSavedBadge", "btnClearNote", "btnOpenDrawer",
   "btnBottomMap", "drawerBackdrop", "btnCloseDrawer", "questionGrid",
   "btnOpenImport", "importModalBackdrop", "btnCloseImport", "jsonInputArea",
@@ -234,6 +234,36 @@ test("Riscar alternativa (tesoura), responder e salvar anotação funcionam", ()
   elementsById.qNotesInput.value = "Anotação importante sobre 3 MHz";
   elementsById.qNotesInput.dispatch("input");
   assert.strictEqual(elementsById.homeStatNotes.textContent, 1);
+});
+
+test("Zerar Placar (%) reseta apenas acertos/erros/porcentagem da sessão, mantendo questões já feitas", () => {
+  const doneBefore = elementsById.homeStatAnswered.textContent;
+  assert.strictEqual(doneBefore, 2);
+  assert.strictEqual(elementsById.statHits.textContent, 2);
+
+  elementsById.btnResetScore.dispatch("click");
+  assert.strictEqual(elementsById.statHits.textContent, 0);
+  assert.strictEqual(elementsById.statTotalAnswered.textContent, 0);
+  assert.strictEqual(elementsById.statPct.textContent, "0%");
+  assert.strictEqual(elementsById.homeStatAccuracy.textContent, "0%");
+  assert.strictEqual(elementsById.homeStatAnswered.textContent, doneBefore);
+  assert.ok(elementsById.homeStatSessionDetail.textContent.includes("0 acertos · 0 erros"));
+
+  // Volta para MS 403 e garante que a questão já respondida continua fora de 'nao_respondidas'
+  const tabMs = elementsById.editalSwitcher.children.find(b => b.dataset.edital === "ms403");
+  tabMs.dispatch("click");
+  elementsById.homeStatusSelect.value = "nao_respondidas";
+  elementsById.homeStatusSelect.dispatch("change");
+  assert.strictEqual(elementsById.btnStartQuiz.textContent, "INICIAR CADERNO (559 QUESTÕES)");
+
+  // Responde nova questão e confirma contagem exclusiva da nova sessão
+  elementsById.homeStatusSelect.value = "todos";
+  elementsById.homeStatusSelect.dispatch("change");
+  elementsById.simuladosGrid.children[1].dispatch("click");
+  elementsById.optionsList.children[0].children[0].dispatch("click");
+  elementsById.btnResponder.dispatch("click");
+  assert.strictEqual(elementsById.statTotalAnswered.textContent, 1);
+  assert.strictEqual(elementsById.homeStatAnswered.textContent, doneBefore + 1);
 });
 
 test("Marca 'D - Concursos' está configurada no index.html e impressão", () => {

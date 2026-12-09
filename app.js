@@ -455,6 +455,7 @@ const DEFAULT_QUESTIONS = [
 
 const STORAGE_KEYS = {
   ANSWERS: "qconcursos_answers_v1",
+  SESSION_ANSWERS: "qconcursos_session_answers_v1",
   ELIMINATED: "qconcursos_eliminated_v1",
   NOTES: "qconcursos_notes_v1",
   CUSTOM_QUESTIONS: "qconcursos_custom_questions_v1",
@@ -487,8 +488,9 @@ const state = {
   filteredQuestions: [],
   currentIndex: 0,
   selectedOption: null,
-  answers: {},      // { [id]: { chosen: number, isCorrect: boolean } }
-  eliminated: {},   // { [id]: number[] }
+  answers: {},         // { [id]: { chosen: number, isCorrect: boolean } }
+  sessionAnswers: {},  // { [id]: { isCorrect: boolean } } -> placar da sessão atual
+  eliminated: {},      // { [id]: number[] }
   notes: {},        // { [id]: string }
   filters: {
     simulado: "todos",
@@ -518,6 +520,8 @@ const el = {
   homeStatTotalBank: document.getElementById("homeStatTotalBank"),
   homeStatAnswered: document.getElementById("homeStatAnswered"),
   homeStatAccuracy: document.getElementById("homeStatAccuracy"),
+  homeStatSessionDetail: document.getElementById("homeStatSessionDetail"),
+  btnResetScoreHome: document.getElementById("btnResetScoreHome"),
   homeStatNotes: document.getElementById("homeStatNotes"),
   homeDisciplinaChips: document.getElementById("homeDisciplinaChips"),
   homeOrigemGroup: document.getElementById("homeOrigemGroup"),
@@ -558,6 +562,7 @@ const el = {
   btnNext: document.getElementById("btnNext"),
   navPositionLabel: document.getElementById("navPositionLabel"),
   btnThemeToggle: document.getElementById("btnThemeToggle"),
+  btnResetScore: document.getElementById("btnResetScore"),
   btnResetProgress: document.getElementById("btnResetProgress"),
   // Notes
   btnToggleNotes: document.getElementById("btnToggleNotes"),
@@ -677,6 +682,15 @@ function getEditalQuestions(edital, customList) {
 function loadPersistedData() {
   try {
     state.answers = JSON.parse(localStorage.getItem(STORAGE_KEYS.ANSWERS)) || {};
+    const rawSession = localStorage.getItem(STORAGE_KEYS.SESSION_ANSWERS);
+    if (rawSession !== null) {
+      state.sessionAnswers = JSON.parse(rawSession) || {};
+    } else {
+      state.sessionAnswers = {};
+      Object.entries(state.answers).forEach(([id, ans]) => {
+        state.sessionAnswers[id] = { isCorrect: Boolean(ans.isCorrect) };
+      });
+    }
     state.eliminated = JSON.parse(localStorage.getItem(STORAGE_KEYS.ELIMINATED)) || {};
     state.notes = JSON.parse(localStorage.getItem(STORAGE_KEYS.NOTES)) || {};
     const savedEdital = localStorage.getItem(STORAGE_KEYS.EDITAL);
@@ -1110,26 +1124,55 @@ function submitAnswer() {
     chosen: state.selectedOption,
     isCorrect
   };
+  state.sessionAnswers[q.id] = { isCorrect };
   saveState(STORAGE_KEYS.ANSWERS, state.answers);
+  saveState(STORAGE_KEYS.SESSION_ANSWERS, state.sessionAnswers);
   renderCurrentQuestion();
   updateGlobalStats();
 }
 
 function updateGlobalStats() {
   const entries = Object.values(state.answers);
-  const total = entries.length;
-  const hits = entries.filter(a => a.isCorrect).length;
-  const pct = total > 0 ? Math.round((hits / total) * 100) : 0;
+  const totalOverall = entries.length;
+  const hitsOverall = entries.filter(a => a.isCorrect).length;
+  const pctOverall = totalOverall > 0 ? Math.round((hitsOverall / totalOverall) * 100) : 0;
+
+  const sessionEntries = Object.values(state.sessionAnswers);
+  const totalSession = sessionEntries.length;
+  const hitsSession = sessionEntries.filter(a => a.isCorrect).length;
+  const missesSession = totalSession - hitsSession;
+  const pctSession = totalSession > 0 ? Math.round((hitsSession / totalSession) * 100) : 0;
+
   const notesCount = Object.values(state.notes).filter(n => n && n.trim().length > 0).length;
 
-  el.statHits.textContent = hits;
-  el.statTotalAnswered.textContent = total;
-  el.statPct.textContent = `${pct}%`;
+  el.statHits.textContent = hitsSession;
+  el.statTotalAnswered.textContent = totalSession;
+  el.statPct.textContent = `${pctSession}%`;
 
   el.homeStatTotalBank.textContent = state.allQuestions.length;
-  el.homeStatAnswered.textContent = total;
-  el.homeStatAccuracy.textContent = `${pct}%`;
+  el.homeStatAnswered.textContent = totalOverall;
+  el.homeStatAccuracy.textContent = `${pctSession}%`;
   el.homeStatNotes.textContent = notesCount;
+
+  if (el.homeStatSessionDetail) {
+    let detail = `${hitsSession} acertos · ${missesSession} erros`;
+    if (totalOverall !== totalSession && totalOverall > 0) {
+      detail += ` · Geral: ${pctOverall}%`;
+    }
+    el.homeStatSessionDetail.textContent = detail;
+  }
+
+  if (el.btnResetScoreHome) el.btnResetScoreHome.disabled = totalSession === 0;
+  if (el.btnResetScore) el.btnResetScore.disabled = totalSession === 0;
+}
+
+function resetSessionScore() {
+  if (Object.keys(state.sessionAnswers).length === 0) return;
+  if (confirm("Zerar o placar de acertos, erros e % da sessão atual?\n\nAs questões que você já resolveu continuarão marcadas como respondidas.")) {
+    state.sessionAnswers = {};
+    saveState(STORAGE_KEYS.SESSION_ANSWERS, {});
+    updateGlobalStats();
+  }
 }
 
 /* ==========================================================================
@@ -1349,11 +1392,20 @@ function bindEvents() {
     }
   });
 
+  if (el.btnResetScore) {
+    el.btnResetScore.addEventListener("click", resetSessionScore);
+  }
+  if (el.btnResetScoreHome) {
+    el.btnResetScoreHome.addEventListener("click", resetSessionScore);
+  }
+
   el.btnResetProgress.addEventListener("click", () => {
     if (confirm("Deseja apagar todas as suas respostas e estatísticas salvas?")) {
       state.answers = {};
+      state.sessionAnswers = {};
       state.eliminated = {};
       saveState(STORAGE_KEYS.ANSWERS, {});
+      saveState(STORAGE_KEYS.SESSION_ANSWERS, {});
       saveState(STORAGE_KEYS.ELIMINATED, {});
       renderCurrentQuestion();
       updateGlobalStats();
@@ -1409,6 +1461,7 @@ function bindEvents() {
     el.btnExportProgress.addEventListener("click", () => {
       const payload = {
         answers: state.answers,
+        sessionAnswers: state.sessionAnswers,
         eliminated: state.eliminated,
         notes: state.notes
       };
@@ -1423,9 +1476,16 @@ function bindEvents() {
       try {
         const parsed = JSON.parse(el.progressSyncArea.value.trim());
         state.answers = { ...state.answers, ...(parsed.answers || {}) };
+        const importedSession = parsed.sessionAnswers
+          ? parsed.sessionAnswers
+          : Object.fromEntries(
+              Object.entries(parsed.answers || {}).map(([id, a]) => [id, { isCorrect: Boolean(a.isCorrect) }])
+            );
+        state.sessionAnswers = { ...state.sessionAnswers, ...importedSession };
         state.eliminated = { ...state.eliminated, ...(parsed.eliminated || {}) };
         state.notes = { ...state.notes, ...(parsed.notes || {}) };
         saveState(STORAGE_KEYS.ANSWERS, state.answers);
+        saveState(STORAGE_KEYS.SESSION_ANSWERS, state.sessionAnswers);
         saveState(STORAGE_KEYS.ELIMINATED, state.eliminated);
         saveState(STORAGE_KEYS.NOTES, state.notes);
         updateGlobalStats();
