@@ -1,7 +1,7 @@
 /* ==========================================================================
    BANCO ESTRUTURADO — PSS MINISTÉRIO DA SAÚDE 2026 (ANALISTA 403)
-   Banca: Instituto Avalia | 7 Simulados x 80 Questões = 560 Questões
-   Gerado e auditado via abastecer_ms403.py (Tickets 1-4 concluídos)
+   Banca: Instituto Avalia | 7 Simulados x 80 = 560 Questões + 64 Reais SUS = 624 Questões
+   Gerado e auditado via abastecer_ms403.py
    ========================================================================== */
 
 window.BANCO_MS403 = [
@@ -10644,5 +10644,1168 @@ window.BANCO_MS403 = [
     ],
     "gabarito": 4,
     "comentario": "Gabarito: E (9).\n\n• E (CORRETA): Calculando cada entrada de C = A × B (linha de A × coluna de B):\n- c_11 = 2·1 + (-1)·0 = 2\n- c_12 = 2·2 + (-1)·(-2) = 4 + 2 = 6\n- c_21 = 3·1 + 4·0 = 3\n- c_22 = 3·2 + 4·(-2) = 6 - 8 = -2\nA soma de todos os elementos de C é 2 + 6 + 3 + (-2) = 9.\n• A, B, C e D (INCORRETAS): Resultam de erro de sinal em (-1)·(-2) ou 4·(-2), ou de somar A + B em vez de multiplicar."
+  },
+  {
+    "id": "MS-SUS-R01",
+    "edital": "ms403",
+    "simulado": 0,
+    "disciplina": "Legislação Federal do SUS",
+    "assunto": "Lei nº 8.080/1990 — Vigilância Epidemiológica (Art. 6º, § 2º)",
+    "origem": "real",
+    "banca": "Residência/USP/2021",
+    "enunciado": "Entende-se por vigilância epidemiológica:",
+    "alternativas": [
+      "um conjunto de ações capaz de eliminar, diminuir ou prevenir riscos à saúde, bem como de intervir nos problemas sanitários decorrentes do meio ambiente, da produção e circulação de bens e da prestação de serviços de interesse da saúde.",
+      "um conjunto de ações que proporcionam o conhecimento, a detecção ou prevenção de qualquer mudança nos fatores determinantes e condicionantes de saúde individual ou coletiva, com a finalidade de recomendar e adotar as medidas de prevenção e controle das doenças ou agravos.",
+      "a distribuição e os determinantes dos problemas de saúde (fenômenos e processos associados) em populações humanas.",
+      "a difusão e propagação de doenças, sua frequência, seu modo de distribuição, sua evolução e a colocação dos meios necessários à sua prevenção.",
+      "a prevenção e o controle de doenças transmissíveis, de doenças crônicas não transmissíveis, saúde ambiental e do trabalhador e análise de situação de saúde de determinada população."
+    ],
+    "gabarito": 1,
+    "comentario": "Gabarito oficial: B. Literalidade do art. 6º, § 2º, da Lei nº 8.080/1990. Cuidado clássico: a alternativa A traz a definição legal de vigilância SANITÁRIA (art. 6º, § 1º)."
+  },
+  {
+    "id": "MS-SUS-R02",
+    "edital": "ms403",
+    "simulado": 0,
+    "disciplina": "Legislação Federal do SUS",
+    "assunto": "Decreto nº 7.508/2011 — Portas de Entrada nas Redes de Atenção à Saúde (Art. 9º)",
+    "origem": "real",
+    "banca": "Residência/USP/2021",
+    "enunciado": "São consideradas Portas de Entrada às ações e aos serviços de saúde nas Redes de Atenção à Saúde os serviços:",
+    "alternativas": [
+      "de atenção primária, ambulatoriais especializados e de atenção hospitalar.",
+      "de atenção primária, ambulatoriais especializados e serviços especiais de acesso aberto.",
+      "ambulatoriais especializados, de atenção primária e de atenção de urgência e emergência.",
+      "de atenção de urgência e emergência, ambulatoriais especializados e de atenção primária.",
+      "de atenção primária, de atenção de urgência e emergência, de atenção psicossocial e especiais de acesso aberto."
+    ],
+    "gabarito": 4,
+    "comentario": "Gabarito oficial: E. Art. 9º, incisos I a IV, do Decreto nº 7.508/2011: Portas de Entrada são (I) atenção primária, (II) urgência e emergência, (III) atenção psicossocial e (IV) serviços especiais de acesso aberto. Atenção hospitalar e ambulatorial especializada são REFERENCIADOS pelas Portas de Entrada (art. 10)."
+  },
+  {
+    "id": "MS-SUS-R03",
+    "edital": "ms403",
+    "simulado": 0,
+    "disciplina": "Legislação Federal do SUS",
+    "assunto": "Lei nº 8.080/1990 — Vigilância Sanitária e Campo de Atuação (Art. 6º)",
+    "origem": "real",
+    "banca": "RESMULTI-CE/2021",
+    "enunciado": "No campo da saúde, a vigilância está relacionada às práticas de atenção e promoção da saúde dos cidadãos e aos mecanismos adotados para prevenção de doenças. Sobre esse tema, assinale a afirmativa correta.",
+    "alternativas": [
+      "As ações de vigilância sanitária dirigem-se, geralmente, ao controle de bens, produtos e serviços que oferecem riscos à saúde da população, como alimentos, produtos de limpeza, cosméticos e medicamentos.",
+      "A vigilância ambiental só está implantada em alguns municípios, tendo em vista que seu campo de atuação é semelhante à vigilância sanitária, não necessitando, assim, de manter as duas vigilâncias em funcionamento no mesmo local.",
+      "A fiscalização de serviços de interesse da saúde, como escolas, hospitais, clubes, academias, parques e centros comerciais, é ação exclusiva da vigilância de saúde do trabalhador que busca averiguar a atuação profissional nesses serviços.",
+      "A vigilância epidemiológica reconhece as principais doenças de notificação compulsória e investiga epidemias, contudo, em situações de pandemia, sua atuação é restrita ao acompanhamento dos indicadores, tendo em vista o quantitativo reduzido de suas equipes."
+    ],
+    "gabarito": 0,
+    "comentario": "Gabarito oficial: A. Art. 6º, § 1º, I e II, da Lei nº 8.080/1990: a vigilância sanitária abrange o controle de bens de consumo (alimentos, medicamentos, saneantes, cosméticos etc.) em todas as etapas da produção ao consumo e da prestação de serviços relacionados direta ou indiretamente à saúde."
+  },
+  {
+    "id": "MS-SUS-R04",
+    "edital": "ms403",
+    "simulado": 0,
+    "disciplina": "Legislação Federal do SUS",
+    "assunto": "Decreto nº 7.508/2011 — Definição de Região de Saúde (Art. 2º, I)",
+    "origem": "real",
+    "banca": "Residência/INCA/2021",
+    "enunciado": "De acordo com o Decreto nº 7.508, de 28 de junho de 2011, que regulamenta a Lei nº 8.080, de 19 de setembro de 1990, para dispor sobre a organização do Sistema Único de Saúde (SUS), o planejamento da saúde, a assistência à saúde e a articulação interfederativa, e dar outras providências, “espaço geográfico contínuo constituído por agrupamentos de municípios limítrofes, delimitado a partir de identidades culturais, econômicas e sociais e de redes de comunicação e infraestrutura de transportes compartilhados, com a finalidade de integrar a organização, o planejamento e a execução de ações e serviços de saúde” é a DEFINIÇÃO de:",
+    "alternativas": [
+      "Mapa da Saúde.",
+      "Região de Saúde.",
+      "Rede de Atenção à Saúde.",
+      "Contrato Organizativo da Ação Pública da Saúde."
+    ],
+    "gabarito": 1,
+    "comentario": "Gabarito oficial: B. Reprodução literal do art. 2º, inciso I, do Decreto nº 7.508/2011 (conceito de Região de Saúde)."
+  },
+  {
+    "id": "MS-SUS-R05",
+    "edital": "ms403",
+    "simulado": 0,
+    "disciplina": "Legislação Federal do SUS",
+    "assunto": "Lei nº 8.080/1990 — Princípios, Formação de RH e Incorporação de Tecnologias (Conitec)",
+    "origem": "real",
+    "banca": "Residência/INCA/2021",
+    "enunciado": "Desde a 8ª Conferência Nacional de Saúde, que lançou as bases para o Sistema Público de Saúde brasileiro, o Sistema Único de Saúde (SUS) vem se desenvolvendo e criando estratégias para o alcance do acesso universal à saúde. Sobre o SUS, assinale a alternativa INCORRETA:",
+    "alternativas": [
+      "Para o SUS a saúde é um direito fundamental do ser humano, devendo o Estado prover as condições indispensáveis ao seu pleno exercício.",
+      "A incorporação, a exclusão ou a alteração pelo SUS de novos medicamentos e procedimentos, bem como a constituição ou a alteração de protocolos clínicos ou de diretrizes terapêuticas, são atribuições dos Conselhos de Saúde em cada esfera do governo.",
+      "As ações e os serviços públicos de saúde e os serviços privados contratados ou conveniados que integram o SUS devem ser desenvolvidos tendo a participação da comunidade como princípio.",
+      "Está incluída, no campo de atuação do SUS, a ordenação da formação de recursos humanos na área de saúde."
+    ],
+    "gabarito": 1,
+    "comentario": "Gabarito oficial: B (INCORRETA). Nos termos do art. 19-Q da Lei nº 8.080/1990 (atualizado até a Lei nº 15.120/2025), a incorporação, exclusão ou alteração de medicamentos/tecnologias e a constituição/alteração de PCDT são atribuições do MINISTÉRIO DA SAÚDE, assessorado pela Conitec — não dos Conselhos de Saúde de cada esfera! As demais reproduzem os arts. 2º, 7º (VIII) e 6º (III)."
+  },
+  {
+    "id": "MS-SUS-R06",
+    "edital": "ms403",
+    "simulado": 0,
+    "disciplina": "Legislação Federal do SUS",
+    "assunto": "CF/88 Art. 196 e Lei nº 8.080/1990 — Princípios Constitucionais do SUS",
+    "origem": "real",
+    "banca": "Residência/UFF/2021",
+    "enunciado": "A partir da Lei 8080, foi criado o Sistema Único de Saúde, e ali estão descritos suas diretrizes e seus princípios. Dessa forma, marque a opção correta em relação aos princípios constitucionais do SUS.",
+    "alternativas": [
+      "Equidade: confere ao Estado o dever do “atendimento integral, porém com prioridade para as atividades preventivas, sem prejuízo dos serviços assistenciais”.",
+      "Universalidade: considera a saúde como um “direito de todos e dever do Estado” se colocando como um direito fundamental de todo e qualquer cidadão.",
+      "Integralidade: a partir do texto constitucional de que “saúde é direito de todos”, previsto no artigo 196 da Constituição, esse princípio busca preservar o postulado da isonomia, visto que a própria Constituição, em Dos Direitos e Deveres Individuais e Coletivos, artigo 5º, institui que “todos são iguais perante a lei, sem distinção de qualquer natureza”.",
+      "Participação Social: o Sistema Único de Saúde está presente nas três esferas do governo - União, Estados, Distrito Federal e Municípios - de forma que, o que é da alçada de abrangência nacional será de responsabilidade do Governo Federal, o que está relacionado à competência de um Estado deve estar sob responsabilidade do Governo Estadual, e a mesma definição ocorre com um Município."
+    ],
+    "gabarito": 1,
+    "comentario": "Gabarito oficial: B. O princípio da universalidade decorre do art. 196 da CF/88 ('direito de todos e dever do Estado') e do art. 7º, I, da Lei nº 8.080/1990. A letra A descreve diretriz da integralidade (art. 198, II, CF); a C confunde integralidade com igualdade/equidade; a D descreve descentralização."
+  },
+  {
+    "id": "MS-SUS-R07",
+    "edital": "ms403",
+    "simulado": 0,
+    "disciplina": "Legislação Federal do SUS",
+    "assunto": "Lei nº 8.142/1990 — Alocação de Recursos do FNS (Art. 2º, I)",
+    "origem": "real",
+    "banca": "Residência/UFF/2021",
+    "enunciado": "De acordo com o Art. 2° da Lei Federal 8142/90, os recursos do Fundo Nacional de Saúde (FNS) serão alocados como:",
+    "alternativas": [
+      "despesas provenientes de capital privado incluídos no Plano Quinquenal do Ministério da Saúde.",
+      "investimentos previstos em lei orçamentária municipal, estadual e incentivos privados, de iniciativa do Poder Legislativo e aprovados pelo Congresso Nacional.",
+      "despesas de custeio e de capital do Ministério da Saúde, seus órgãos e entidades, da administração direta e indireta.",
+      "investimentos direcionados a programas de tecnologias em saúde."
+    ],
+    "gabarito": 2,
+    "comentario": "Gabarito oficial: C. Literalidade exata do art. 2º, inciso I, da Lei nº 8.142/1990: 'despesas de custeio e de capital do Ministério da Saúde, seus órgãos e entidades, da administração direta e indireta'."
+  },
+  {
+    "id": "MS-SUS-R08",
+    "edital": "ms403",
+    "simulado": 0,
+    "disciplina": "Legislação Federal do SUS",
+    "assunto": "Lei nº 8.080/1990 — Fatores Determinantes e Condicionantes da Saúde (Art. 3º)",
+    "origem": "real",
+    "banca": "Residência/UFF/2021",
+    "enunciado": "De acordo com a Lei Federal nº 8080, de 19/09/90, a saúde tem como fatores determinantes e condicionantes, entre outros:",
+    "alternativas": [
+      "transporte, lazer, acesso aos bens e serviços essenciais.",
+      "alimentação, moradia, saneamento básico.",
+      "educação, meio ambiente, trabalho.",
+      "todas as opções anteriores."
+    ],
+    "gabarito": 3,
+    "comentario": "Gabarito oficial: D. Conforme o art. 3º, caput, da Lei nº 8.080/1990 (redação original e vigente), os níveis de saúde expressam a organização social e econômica do País, tendo a saúde como determinantes e condicionantes, entre outros, a alimentação, a moradia, o saneamento básico, o meio ambiente, o trabalho, a renda, a educação, a atividade física, o transporte, o lazer e o acesso aos bens e serviços essenciais."
+  },
+  {
+    "id": "MS-SUS-R09",
+    "edital": "ms403",
+    "simulado": 0,
+    "disciplina": "Legislação Federal do SUS",
+    "assunto": "Lei nº 8.080/1990 — Conceito Legal de Vigilância Epidemiológica (Art. 6º, § 2º)",
+    "origem": "real",
+    "banca": "Residência/UFF/2021",
+    "enunciado": "A Vigilância Epidemiológica é definida pela Lei nº 8.080/90 como:",
+    "alternativas": [
+      "política pública pensada para promover ações de investigação de casos de determinada doença, a fim de que a mesma seja controlada.",
+      "um trabalho de campo, realizado a partir de casos notificados (clinicamente declarados ou suspeitos) e seus contatos, que têm por principais objetivos: identificar a fonte de infecção e o modo de transmissão; os grupos expostos a maior risco e os fatores de risco.",
+      "um conjunto de ações que proporciona o conhecimento, a detecção ou prevenção de qualquer mudança nos fatores determinantes e condicionantes de saúde individual ou coletiva, com a finalidade de recomendar e adotar as medidas de prevenção e controle das doenças ou agravos.",
+      "nenhuma das opções está correta."
+    ],
+    "gabarito": 2,
+    "comentario": "Gabarito oficial: C. Transcrição fiel do art. 6º, § 2º, da Lei nº 8.080/1990."
+  },
+  {
+    "id": "MS-SUS-R10",
+    "edital": "ms403",
+    "simulado": 0,
+    "disciplina": "Legislação Federal do SUS",
+    "assunto": "Decreto nº 7.508/2011 — Região de Saúde e Complexidade Crescente (Arts. 2º e 4º)",
+    "origem": "real",
+    "banca": "Residência/UERJ/2021",
+    "enunciado": "Para melhor organização do Sistema Único de Saúde (SUS), do planejamento e da assistência à saúde e da articulação interfederativa, o decreto federal nº 7.508/2011 considera que região de saúde é um espaço geográfico:",
+    "alternativas": [
+      "contínuo, constituído por agrupamentos de municípios limítrofes, contendo um conjunto de ações e serviços de saúde que devem estar articulados em níveis de complexidade decrescente.",
+      "contínuo, constituído por agrupamentos de municípios limítrofes, contendo um conjunto de ações e serviços de saúde que devem estar articulados em níveis de complexidade crescente.",
+      "delimitado por estados federados, que possuem diferenças econômicas e sociais e articulam serviços e ações de saúde.",
+      "delimitado por estados federados, que possuem identidades culturais similares e articulam serviços e ações de saúde."
+    ],
+    "gabarito": 1,
+    "comentario": "Gabarito oficial: B. Combinado dos arts. 2º, I (Região de Saúde = espaço geográfico contínuo por agrupamentos de municípios limítrofes) e 2º, VI / 8º da Lei nº 8.080/1990 (ações e serviços articulados em níveis de complexidade CRESCENTE, nunca decrescente)."
+  },
+  {
+    "id": "MS-SUS-R11",
+    "edital": "ms403",
+    "simulado": 0,
+    "disciplina": "Legislação Federal do SUS",
+    "assunto": "Decreto nº 7.508/2011 — Articulação Interfederativa e Rede Regionalizada",
+    "origem": "real",
+    "banca": "Residência/UFRJ/2021",
+    "enunciado": "A efetiva articulação interfederativa no SUS é considerada fundamental na pactuação Intergestores em prol da equidade e integralidade na saúde. Para tanto o Decreto nº 7.508 de 28 de junho de 2011, cumpre, dentre outras, a função primordial de:",
+    "alternativas": [
+      "promover a organização de uma rede regionalizada e hierarquizada, tendo a Atenção Básica como coordenadora.",
+      "pactuar regras de financiamento de base Estadual e macrorregional, segundo a organização dos planos Estaduais de Saúde.",
+      "propor novas estruturas de “Governança” e o papel dos gestores no processo de regionalização do SUS.",
+      "organizar a participação social junto aos colegiados de gestão regional, estadual e macrorregionais."
+    ],
+    "gabarito": 0,
+    "comentario": "Gabarito oficial: A. O Decreto nº 7.508/2011 organiza o SUS em redes regionalizadas e hierarquizadas (Regiões de Saúde e RAS) com ordenação pela Atenção Primária (arts. 4º, 8º e 11). As Comissões Intergestores pactuam entre gestores (não participação social, D)."
+  },
+  {
+    "id": "MS-SUS-R12",
+    "edital": "ms403",
+    "simulado": 0,
+    "disciplina": "Legislação Federal do SUS",
+    "assunto": "Lei nº 8.142/1990 — Instâncias Colegiadas de Participação Social (Art. 1º)",
+    "origem": "real",
+    "banca": "Residência/UFRJ/2021",
+    "enunciado": "Sobre a participação da comunidade na gestão do SUS, assinale a alternativa INCORRETA.",
+    "alternativas": [
+      "A representação dos vários segmentos sociais se reunirá em Conferência mediante convocação do Poder Executivo a cada quatro anos ou, extraordinariamente, por convocação do Conselho de Saúde.",
+      "O Conselho de Saúde é o órgão colegiado que se reúne em caráter permanente e deliberativo, e atua na formulação de estratégias e no controle da execução da política de saúde na instância correspondente.",
+      "A representação dos usuários nos Conselhos e Conferências de Saúde deve garantir participação paritária dos usuários em relação ao conjunto dos demais segmentos.",
+      "São instâncias colegiadas: o Conselho Federal de Saúde e a Conferência Nacional de Saúde."
+    ],
+    "gabarito": 3,
+    "comentario": "Gabarito oficial: D (INCORRETA). Não existe 'Conselho Federal de Saúde' na Lei nº 8.142/1990 — na esfera federal a instância colegiada denomina-se CONSELHO NACIONAL DE SAÚDE (CNS), ao lado dos Conselhos Estaduais, Distrital e Municipais."
+  },
+  {
+    "id": "MS-SUS-R13",
+    "edital": "ms403",
+    "simulado": 0,
+    "disciplina": "Legislação Federal do SUS",
+    "assunto": "Decreto nº 7.508/2011 — Comissões Intergestores (CIT, CIB e CIR)",
+    "origem": "real",
+    "banca": "Residência/UFRJ/2021",
+    "enunciado": "Na estrutura organizacional do SUS, as Comissões Intergestores têm como atribuições pactuar a organização e o funcionamento das ações e serviços de saúde integrados em redes de atenção à saúde. Assinale a alternativa com todas as Comissões Intergestoras previstas no Decreto nº 7.508/2011:",
+    "alternativas": [
+      "tripartite, bipartite e municipal.",
+      "federal, estadual e municipal.",
+      "tripartite, bipartite e regional.",
+      "tripartite e bipartite."
+    ],
+    "gabarito": 2,
+    "comentario": "Gabarito oficial: C. Art. 30 do Decreto nº 7.508/2011: CIT (âmbito da União), CIB (âmbito do Estado) e CIR (âmbito regional — não existe comissão intergestores apenas 'municipal')."
+  },
+  {
+    "id": "MS-SUS-R14",
+    "edital": "ms403",
+    "simulado": 0,
+    "disciplina": "Legislação Federal do SUS",
+    "assunto": "Lei nº 8.142/1990 — Conselhos e Conferências nas Esferas de Governo (Art. 1º)",
+    "origem": "real",
+    "banca": "Residência/UFRJ/2021",
+    "enunciado": "A Lei nº 8142/1990 estabelece instâncias de participação da comunidade na gestão do Sistema Único de Saúde. Em que esferas de gestão essas instâncias são obrigatórias?",
+    "alternativas": [
+      "Conselho de Saúde na esfera federal e Conferências de Saúde nas esferas Estadual e Municipal.",
+      "Conselhos de Saúde e Conferências de Saúde em todas as esferas de gestão.",
+      "Conselhos de Saúde em todas as esferas de gestão e Conferência de Saúde na esfera Federal.",
+      "Conferência de Saúde na esfera Federal e Conselhos de Saúde nas esferas Estadual e Municipal."
+    ],
+    "gabarito": 1,
+    "comentario": "Gabarito oficial: B. Art. 1º, caput, da Lei nº 8.142/1990: o SUS contará, em CADA ESFERA DE GOVERNO (União, Estados, DF e Municípios), sem prejuízo das funções do Poder Legislativo, com a Conferência de Saúde e o Conselho de Saúde."
+  },
+  {
+    "id": "MS-SUS-R15",
+    "edital": "ms403",
+    "simulado": 0,
+    "disciplina": "Legislação Federal do SUS",
+    "assunto": "Decreto nº 7.508/2011 — Responsabilidades dos Entes na Ordenação do Acesso (Art. 13)",
+    "origem": "real",
+    "banca": "Residência/UFMT/2021",
+    "enunciado": "Para assegurar ao usuário o acesso universal, igualitário e ordenado às ações e serviços de saúde do SUS, de acordo com o Decreto Federal nº 7.508/2011, caberá aos entes federativos, além de outras atribuições pactuadas pelas Comissões Intergestores:",
+    "alternativas": [
+      "Orientar os fluxos das ações e dos serviços de saúde conveniados e não conveniados ao SUS.",
+      "Garantir a transparência, a integralidade e a equidade no acesso às ações e aos serviços de saúde.",
+      "Monitorar o acesso às ações e aos serviços de saúde e demais desdobramentos vinculados a mercadorias e comércios de saúde.",
+      "Ofertar de modo centralizado as ações e os serviços de saúde, proporcionando serviços especializados e de alta tecnologia."
+    ],
+    "gabarito": 1,
+    "comentario": "Gabarito oficial: B. Literalidade do art. 13, inciso I, do Decreto nº 7.508/2011: 'garantir a transparência, a integralidade e a equidade no acesso às ações e aos serviços de saúde' (demais incisos: orientar e ordenar fluxos do SUS — não de não conveniados; monitorar acesso; e ofertar REGIONALMENTE, não centralizado)."
+  },
+  {
+    "id": "MS-SUS-R16",
+    "edital": "ms403",
+    "simulado": 0,
+    "disciplina": "Legislação Federal do SUS",
+    "assunto": "Lei nº 8.142/1990 — Requisitos para Recebimento de Recursos do FNS (Art. 4º, II)",
+    "origem": "real",
+    "banca": "Residência/UFPA/2021",
+    "enunciado": "Em relação aos recursos financeiros disponíveis para a área da saúde, os gestores municipais e estaduais precisam compreender que:",
+    "alternativas": [
+      "os recursos do Fundo Nacional de Saúde não estarão disponíveis para a esfera municipal, independentemente da hierarquia de distribuição da verba.",
+      "é necessário existir um Conselho de Saúde, com composição paritária.",
+      "os recursos do Fundo Nacional de Saúde não estarão disponíveis para a esfera estadual, independentemente da hierarquia de distribuição da verba.",
+      "tais recursos são independentes da contrapartida de recursos voltados para a área da saúde em seu respectivo orçamento.",
+      "é dispensável o controle da aplicação dos recursos por meio de relatórios da gestão."
+    ],
+    "gabarito": 1,
+    "comentario": "Gabarito oficial: B. Art. 4º, inciso II, da Lei nº 8.142/1990: para receberem os recursos referidos no art. 3º, os Municípios, os Estados e o DF deverão contar com Fundo de Saúde, Conselho de Saúde com composição paritária, plano de saúde, relatórios de gestão e contrapartida orçamentária (além de comissão do PCCS)."
+  },
+  {
+    "id": "MS-SUS-R17",
+    "edital": "ms403",
+    "simulado": 0,
+    "disciplina": "Legislação Federal do SUS",
+    "assunto": "Decreto nº 7.508/2011 — Regiões de Saúde em Áreas de Fronteira (Art. 4º, § 2º)",
+    "origem": "real",
+    "banca": "Residência/RMS-FUNDATEC/2021",
+    "enunciado": "O Decreto nº 7.508/2011, que regulamenta a Lei nº 8.080/1990, dispõe sobre a organização do SUS, o planejamento da saúde, a assistência à saúde e a articulação interfederativa. De acordo com esse Decreto, assinale a alternativa correta sobre as Regiões de Saúde.",
+    "alternativas": [
+      "A instituição de Regiões de Saúde situadas em áreas de fronteira com outros países deverá respeitar as normas que regem as relações internacionais.",
+      "Para ser instituída, a Região de Saúde deve conter, no mínimo, ações e serviços de atenção primária e urgência e emergência.",
+      "As Regiões de Saúde serão instituídas pelo Estado, em articulação com o Ministério da Saúde.",
+      "Não poderão ser instituídas Regiões de Saúde interestaduais."
+    ],
+    "gabarito": 0,
+    "comentario": "Gabarito oficial: A. Literalidade do art. 4º, § 2º, do Decreto nº 7.508/2011. Nas demais: (B) faltam atenção psicossocial, atenção ambulatorial especializada e hospitalar, e vigilância em saúde (art. 5º); (C) o Estado articula com os MUNICÍPIOS (art. 4º, caput); (D) PODEM ser instituídas Regiões interestaduais (art. 4º, § 1º)."
+  },
+  {
+    "id": "MS-SUS-R18",
+    "edital": "ms403",
+    "simulado": 0,
+    "disciplina": "Legislação Federal do SUS",
+    "assunto": "Lei nº 8.142/1990 — Natureza Jurídica do Conselho de Saúde (Art. 1º, § 2º)",
+    "origem": "real",
+    "banca": "Residência/RMS-FUNDATEC/2021",
+    "enunciado": "Com base na Lei nº 8.142/1990, sobre o Conselho de Saúde, é correto afirmar que:",
+    "alternativas": [
+      "É órgão colegiado composto por representantes do governo, profissionais de saúde e usuários.",
+      "Homologa sobre os aspectos econômicos e financeiros na execução da política de saúde da instância correspondente.",
+      "Poderá substituir as funções do Poder Legislativo.",
+      "Tem caráter permanente e deliberativo."
+    ],
+    "gabarito": 3,
+    "comentario": "Gabarito oficial: D. Art. 1º, § 2º, da Lei nº 8.142/1990: o Conselho de Saúde tem caráter permanente e deliberativo. Nas erradas: (A) faltam os PRESTADORES DE SERVIÇOS; (B) quem homologa suas decisões é o CHEFE DO PODER legalmente constituído em cada esfera; (C) o caput diz expressamente 'sem prejuízo das funções do Poder Legislativo'."
+  },
+  {
+    "id": "MS-SUS-R19",
+    "edital": "ms403",
+    "simulado": 0,
+    "disciplina": "Legislação Federal do SUS",
+    "assunto": "CF/88 Art. 200 — Competência do SUS em Desenvolvimento Científico e Tecnológico",
+    "origem": "real",
+    "banca": "Residência/RMS-FUNDATEC/2021",
+    "enunciado": "De acordo com o Art. 200 da Constituição Federal de 1988, o incremento ao desenvolvimento científico e tecnológico em saúde configura:",
+    "alternativas": [
+      "Diretriz do Sistema Público de Saúde.",
+      "Competência do Sistema Único de Saúde.",
+      "Universalização do Sistema Público de Saúde.",
+      "Descentralização do Sistema Único de Saúde."
+    ],
+    "gabarito": 1,
+    "comentario": "Gabarito oficial: B. Art. 200, inciso V, da Constituição Federal de 1988: 'Ao sistema único de saúde COMPETE, além de outras atribuições, nos termos da lei: (...) V - incrementar, em sua área de atuação, o desenvolvimento científico e tecnológico e a inovação'."
+  },
+  {
+    "id": "MS-SUS-R20",
+    "edital": "ms403",
+    "simulado": 0,
+    "disciplina": "Legislação Federal do SUS",
+    "assunto": "LC nº 141/2012 — Avaliação Quadrimestral dos Conselhos de Saúde (Art. 41)",
+    "origem": "real",
+    "banca": "Residência/RMS-FUNDATEC/2021",
+    "enunciado": "Considerando o Art. 41 da Lei Complementar nº 141/2012, que regulamenta o parágrafo 3º do Art. 198 da Constituição Federal, assinale a alternativa INCORRETA.",
+    "alternativas": [
+      "Os Conselhos de Saúde, no âmbito de suas atribuições, avaliarão a cada quadrimestre o relatório consolidado do resultado da execução orçamentária e financeira no âmbito da saúde.",
+      "Os Conselhos de Saúde encaminharão ao Chefe do Poder Executivo do respectivo ente da Federação as indicações para que sejam adotadas as medidas corretivas necessárias.",
+      "Os Conselhos de Saúde encaminharão ao Chefe do Poder Legislativo do respectivo ente da Federação as indicações para que sejam adotadas as medidas corretivas necessárias.",
+      "Os Conselhos de Saúde, no âmbito de suas atribuições, avaliarão o relatório do gestor da saúde sobre a repercussão da execução desta Lei Complementar nas condições de saúde e na qualidade dos serviços de saúde das populações respectivas."
+    ],
+    "gabarito": 2,
+    "comentario": "Gabarito oficial: C (INCORRETA). Nos termos do parágrafo único do art. 41 da LC nº 141/2012, os Conselhos de Saúde encaminharão ao Chefe do Poder EXECUTIVO (e não ao 'Chefe do Poder Legislativo') do respectivo ente da Federação as indicações para adoção das medidas corretivas necessárias."
+  },
+  {
+    "id": "MS-SUS-R21",
+    "edital": "ms403",
+    "simulado": 0,
+    "disciplina": "Legislação Federal do SUS",
+    "assunto": "Lei nº 8.080/1990 — Campo de Atuação do SUS (Art. 6º, I)",
+    "origem": "real",
+    "banca": "Residência/UFG/2021",
+    "enunciado": "Estão incluídas no campo de atuação do SUS a execução de ações de assistência terapêutica integral, inclusive farmacêutica, de saúde do trabalhador e de vigilância",
+    "alternativas": [
+      "sanitária e epidemiológica.",
+      "ambiental e de zoonoses.",
+      "epidemiológica e ambiental.",
+      "de zoonoses e sanitária."
+    ],
+    "gabarito": 0,
+    "comentario": "Gabarito oficial: A. Art. 6º, inciso I, alíneas 'a' a 'd', da Lei nº 8.080/1990: estão incluídas no campo de atuação do SUS a execução de ações de vigilância sanitária, de vigilância epidemiológica, de saúde do trabalhador e de assistência terapêutica integral, inclusive farmacêutica."
+  },
+  {
+    "id": "MS-SUS-R22",
+    "edital": "ms403",
+    "simulado": 0,
+    "disciplina": "Legislação Federal do SUS",
+    "assunto": "Lei nº 8.080/1990 — Caso Prático: Princípio da Integralidade (Art. 7º, II)",
+    "origem": "real",
+    "banca": "Residência/SES-GO/2021",
+    "enunciado": "Leia o relato do caso a seguir. A professora L.P., de 48 anos, dá aulas na escola do Jardim Gardênia. Ela soube que a unidade de saúde do bairro estava realizando exame preventivo para câncer de colo de útero e foi realizar o seu, pois não o fazia há três anos. Para sua surpresa, a médica detectou uma lesão, aparentemente cancerígena, e a encaminhou para o ambulatório de especialidades. Lá, ela foi examinada, confirmando-se um câncer em fase inicial e, por isso, a encaminharam para o hospital municipal onde foi realizada uma cirurgia para retirada da lesão. Após o procedimento, a orientaram para o retorno, e o médico fez também um relatório para que a médica da unidade do bairro continuasse o acompanhamento. Qual foi o princípio do SUS observado neste caso?",
+    "alternativas": [
+      "Integralidade da assistência.",
+      "Participação da comunidade.",
+      "Igualdade na atenção.",
+      "Territorialização."
+    ],
+    "gabarito": 0,
+    "comentario": "Gabarito oficial: A (SES-GO 2021 Q.1). O caso ilustra o art. 7º, II, da Lei nº 8.080/1990: integralidade da assistência como conjunto articulado e contínuo das ações e serviços preventivos (preventivo na UBS) e curativos (ambulatório de especialidades e cirurgia hospitalar), com contrarreferência em todos os níveis de complexidade."
+  },
+  {
+    "id": "MS-SUS-R23",
+    "edital": "ms403",
+    "simulado": 0,
+    "disciplina": "Legislação Federal do SUS",
+    "assunto": "Lei nº 8.080/1990 — Vigilância Epidemiológica no Art. 6º, § 2º",
+    "origem": "real",
+    "banca": "Residência/SES-GO/2021",
+    "enunciado": "No campo de atuação do Sistema Único de Saúde (SUS) estão incluídas a execução de ações de vigilância epidemiológica que é entendida como um conjunto de ações",
+    "alternativas": [
+      "que proporcionam o conhecimento, a detecção ou a prevenção de qualquer mudança nos fatores determinantes e condicionantes de saúde individual ou coletiva, com a finalidade de recomendar e adotar medidas de prevenção e controle das doenças ou agravos.",
+      "capazes de eliminar, diminuir ou prevenir riscos à saúde e de intervir nos problemas sanitários decorrentes do meio ambiente, da produção e da circulação de bens e da prestação de serviços de interesse da saúde.",
+      "que promovem e protegem a saúde e previnem a doença por meio de estratégias e ações de educação e fiscalização de ambientes de trabalho e outros ambientes comuns insalubres, capazes de disseminar epidemias na população.",
+      "que abrangem o controle de bens de consumo que, direta ou indiretamente, se relacionem com a saúde, compreendidas todas as etapas do processo, da produção ao consumo."
+    ],
+    "gabarito": 0,
+    "comentario": "Gabarito oficial: A (SES-GO 2021 Q.3). Literalidade do art. 6º, § 2º, da Lei nº 8.080/1990 (vigilância epidemiológica). As letras B e D descrevem a vigilância sanitária (art. 6º, § 1º)."
+  },
+  {
+    "id": "MS-SUS-R24",
+    "edital": "ms403",
+    "simulado": 0,
+    "disciplina": "Legislação Federal do SUS",
+    "assunto": "Lei nº 8.142/1990 — Instâncias de Participação da Comunidade (Art. 1º)",
+    "origem": "real",
+    "banca": "Residência/SES-GO/2021",
+    "enunciado": "A Lei n. 8142, de 28 de dezembro de 1990, estabelece que a comunidade participará da gestão do SUS, em cada esfera de governo, por meio das seguintes instâncias colegiadas:",
+    "alternativas": [
+      "Comissão Intergestores Bipartite e Tripartite (CIB e CIT).",
+      "Conselhos de Secretários de Saúde (Conass e Conasems).",
+      "Fundo Nacional e Fundo Estadual de Saúde.",
+      "Conferências e Conselhos de Saúde."
+    ],
+    "gabarito": 3,
+    "comentario": "Gabarito oficial: D (SES-GO 2021 Q.5). Art. 1º, I e II, da Lei nº 8.142/1990: Conferência de Saúde e Conselho de Saúde são as duas instâncias colegiadas de participação da comunidade em cada esfera de governo."
+  },
+  {
+    "id": "MS-SUS-R25",
+    "edital": "ms403",
+    "simulado": 0,
+    "disciplina": "Legislação Federal do SUS",
+    "assunto": "Lei nº 8.142/1990 — Paridade nos Conselhos e Conferências (Art. 1º, § 4º)",
+    "origem": "real",
+    "banca": "Residência/SES-GO/2021",
+    "enunciado": "De acordo com a Lei n. 8.142, de 28 de dezembro de 1990, o controle social na saúde garante a participação da população no processo de formulação e controle das políticas de saúde no Brasil e é exercido, em cada esfera de governo, por meio das conferências e dos conselhos de saúde. Quanto a essas instâncias sabe-se que:",
+    "alternativas": [
+      "as conferências de saúde deverão ocorrer a cada dois anos com a representação dos segmentos sociais e gestores do SUS e convocadas pelo conselho de saúde.",
+      "possuem composição paritária, ou seja, são compostas de 50% de usuários e de 50% de prestadores de serviços, representantes do governo e profissionais de saúde.",
+      "a organização e as normas de funcionamento das mesmas são definidas pelos gestores do SUS e aprovadas em assembleia ordinária pelas respectivas instâncias.",
+      "os conselhos de saúde possuem caráter permanente e consultivo, atuam no controle da execução da política de saúde e suas decisões são homologadas pela presidência dos mesmos."
+    ],
+    "gabarito": 1,
+    "comentario": "Gabarito oficial: B (SES-GO 2021 Q.18). Art. 1º, § 4º, da Lei nº 8.142/1990: a representação dos usuários nos Conselhos e Conferências de Saúde é paritária em relação ao conjunto dos demais segmentos (50% usuários e 50% para os demais: governo, prestadores e profissionais). Nas demais: Conferências ordinárias ocorrem a cada 4 anos (A), regimento é aprovado pelo respectivo Conselho (C) e Conselhos têm caráter deliberativo com decisões homologadas pelo Chefe do Poder (D)."
+  },
+  {
+    "id": "MS-SUS-R26",
+    "edital": "ms403",
+    "simulado": 0,
+    "disciplina": "Legislação Federal do SUS",
+    "assunto": "Lei nº 8.080/1990 — Princípios Organizativos do SUS (Art. 7º, XIII)",
+    "origem": "real",
+    "banca": "Residência/FHEMIG/2021",
+    "enunciado": "A Lei nº 8.080, de 1990, dispõe sobre as condições para a promoção, proteção e recuperação da saúde no Brasil. Sobre essa Lei, assinale a alternativa correta.",
+    "alternativas": [
+      "Constitui o SUS o conjunto de ações e serviços de saúde, prestados por órgãos e instituições públicas federais, estaduais e municipais, da administração direta e indireta e das fundações mantidas pelo poder público, sem a participação de qualquer natureza da iniciativa privada.",
+      "Os serviços do SUS devem ser organizados de modo a evitar duplicidade de meios para fins idênticos.",
+      "Nos serviços do SUS, deve-se priorizar a assistência à saúde, aos menos favorecidos e aos grupos minoritários.",
+      "Exclui-se do campo de atuação do Sistema Único de Saúde (SUS) a ordenação da formação de recursos humanos na área de saúde."
+    ],
+    "gabarito": 1,
+    "comentario": "Gabarito oficial: B. Literalidade do art. 7º, inciso XIII, da Lei nº 8.080/1990 ('organização dos serviços públicos de modo a evitar duplicidade de meios para fins idênticos'). Nas erradas: (A) admite participação complementar privada (art. 4º, § 2º); (C) acesso é universal e igualitário sem preconceitos/privilégios; (D) art. 6º, III inclui ordenação da formação de RH."
+  },
+  {
+    "id": "MS-SUS-R27",
+    "edital": "ms403",
+    "simulado": 0,
+    "disciplina": "Legislação Federal do SUS",
+    "assunto": "Lei nº 8.142/1990 — Obrigatoriedade do Conselho de Saúde para Repasses (Art. 4º, II)",
+    "origem": "real",
+    "banca": "Residência/FHEMIG/2021",
+    "enunciado": "A participação popular e o controle social no SUS são importantes para o desenvolvimento de políticas públicas de saúde. Sobre o tema, assinale a alternativa correta.",
+    "alternativas": [
+      "As Conferências de Saúde ocorrem a cada dois anos e são um importante instrumento de gestão para os planos municipais de saúde.",
+      "Os gestores se configuram como a maior parte dos participantes das Conferências de Saúde com direito a voto.",
+      "O Conselho de Saúde tem como papel principal ampliar a autonomia do ministro da Saúde.",
+      "Para receberem os recursos do fundo nacional de saúde, os municípios, os estados e o Distrito Federal deverão contar obrigatoriamente com uma instância colegiada como o Conselho de Saúde."
+    ],
+    "gabarito": 3,
+    "comentario": "Gabarito oficial: D. Art. 4º, inciso II, da Lei nº 8.142/1990: contar com Conselho de Saúde com composição paritária é requisito legal obrigatório para Estados, DF e Municípios receberem os recursos do FNS tratados no art. 3º."
+  },
+  {
+    "id": "MS-SUS-R28",
+    "edital": "ms403",
+    "simulado": 0,
+    "disciplina": "Legislação Federal do SUS",
+    "assunto": "Lei nº 8.080/1990 — Princípio da Integralidade da Assistência (Art. 7º, II)",
+    "origem": "real",
+    "banca": "Residência/Santa Casa de BH/2021",
+    "enunciado": "A Lei Orgânica do Sistema Único de Saúde (SUS) representa, até os dias atuais, a possibilidade da saúde como direito de todo cidadão. Sobre a Lei Orgânica do SUS, assinale a alternativa correta.",
+    "alternativas": [
+      "A organização e o funcionamento dos serviços de saúde devem ser de caráter público, sem a participação da iniciativa privada.",
+      "No campo de atuação do SUS, estão incluídas a execução das ações de vigilância sanitária, epidemiológica e saúde do trabalhador, excluindo-se a assistência farmacêutica.",
+      "O princípio da integralidade de assistência pode ser entendido como conjunto articulado e contínuo das ações e serviços preventivos e curativos, individuais e coletivos, exigidos para cada caso em todos os níveis de complexidade do SUS.",
+      "A organização político-administrativa do SUS obedece à direção única, centralizada em nível nacional, sendo exercida pelo Ministério da Saúde."
+    ],
+    "gabarito": 2,
+    "comentario": "Gabarito oficial: C. Transcrição fiel do art. 7º, inciso II, da Lei nº 8.080/1990. Nas erradas: (A) cabe participação complementar privada; (B) assistência farmacêutica integra o art. 6º, I, 'd'; (D) a direção é única em CADA esfera de governo (arts. 7º, IX, 'a', e 9º), descentralizada."
+  },
+  {
+    "id": "MS-SUS-R29",
+    "edital": "ms403",
+    "simulado": 0,
+    "disciplina": "Legislação Federal do SUS",
+    "assunto": "Lei nº 8.142/1990 — Papéis do Conselho e da Conferência de Saúde (Art. 1º)",
+    "origem": "real",
+    "banca": "Residência/Santa Casa de BH/2021",
+    "enunciado": "Analise as funções a seguir.\nI. Atuar na formulação de estratégias e no controle da execução da política de saúde na instância correspondente, inclusive nos aspectos econômicos e financeiros, cujas decisões serão homologadas pelo chefe do poder legalmente constituído em cada esfera do governo.\nII. Auxiliar o ministro da Saúde, compilando dados e informações das ouvidorias dos serviços de saúde a fim de promover a opinião do cidadão para orientar as políticas de saúde.\nIII. Fortalecer os gestores de serviços de saúde, oferecendo programas de educação permanente, com vistas a ampliar a capacidade de gestão no SUS.\nIV. Organizar as conferências de saúde com a representação dos vários segmentos sociais, para avaliar a situação de saúde e propor as diretrizes para a formulação da política de saúde nos níveis executivos correspondentes.\n\nSão funções do controle social no Sistema Único de Saúde:",
+    "alternativas": [
+      "I e II, apenas.",
+      "II e III, apenas.",
+      "III e IV, apenas.",
+      "I e IV, apenas."
+    ],
+    "gabarito": 3,
+    "comentario": "Gabarito oficial: D. O item I reproduz literalmente as atribuições do Conselho de Saúde (art. 1º, § 2º, Lei nº 8.142/1990) e o item IV espelha a finalidade das Conferências de Saúde (art. 1º, § 1º). II e III são funções administrativas/de gestão, não atribuições legais das instâncias de controle social da Lei nº 8.142/1990."
+  },
+  {
+    "id": "MS-SUS-R30",
+    "edital": "ms403",
+    "simulado": 0,
+    "disciplina": "Legislação Federal do SUS",
+    "assunto": "Lei nº 8.142/1990 — Caráter Permanente e Deliberativo do Conselho (Art. 1º, § 2º)",
+    "origem": "real",
+    "banca": "Residência/UECE/2021",
+    "enunciado": "Para dar concretude à diretriz do Sistema Único de Saúde de participação da comunidade, a lei 8.142/90, preconizou duas instâncias, as Conferências de Saúde e os Conselhos de Saúde. Sobre os Conselhos de Saúde é correto afirmar:",
+    "alternativas": [
+      "Têm como objetivo principal a definição de diretrizes gerais para política de saúde.",
+      "Têm caráter permanente e deliberativo.",
+      "Têm caráter permanente e consultivo.",
+      "Mudam suas representações a cada dois anos."
+    ],
+    "gabarito": 1,
+    "comentario": "Gabarito oficial: B. Art. 1º, § 2º, da Lei nº 8.142/1990 ('em caráter permanente e deliberativo'). Propor diretrizes para formulação da política de saúde é função da Conferência de Saúde (§ 1º)."
+  },
+  {
+    "id": "MS-SUS-R31",
+    "edital": "ms403",
+    "simulado": 0,
+    "disciplina": "Legislação Federal do SUS",
+    "assunto": "Lei nº 8.080/1990 — Igualdade da Assistência e Princípio da Equidade (Art. 7º, IV)",
+    "origem": "real",
+    "banca": "Residência/SMS-RJ/2021",
+    "enunciado": "Quanto aos aspectos referentes ao princípio equidade, conforme a Lei n° 8080/90, que dispõe sobre as condições para a promoção, proteção e recuperação da saúde, a organização e o funcionamento dos serviços correspondentes, instituindo o Sistema Único de Saúde (SUS), pode-se afirmar que:",
+    "alternativas": [
+      "o princípio da equidade expressa que todas as pessoas são iguais e, portanto, devem ser tratadas da mesma forma.",
+      "a finalidade desse princípio é, considerando que todas as pessoas são iguais, destacar a importância de equilibrar despesas públicas e arrecadação.",
+      "o princípio da equidade ressalta a relevância de que os valores cobrados pelo SUS sejam equivalentes à capacidade econômica da unidade federativa.",
+      "o objetivo desse princípio é diminuir as desigualdades; apesar de todas as pessoas possuírem direito aos serviços, as pessoas não são iguais e, por isso, têm necessidades distintas."
+    ],
+    "gabarito": 3,
+    "comentario": "Gabarito oficial: D. Enquanto o art. 7º, IV, da Lei nº 8.080/1990 assegura a igualdade da assistência sem preconceitos ou privilégios, a equidade (integrada à organização do acesso no Decreto nº 7.508/2011, arts. 11 e 13, I) orienta ofertar atenção proporcional às distintas necessidades de saúde para reduzir desigualdades."
+  },
+  {
+    "id": "MS-SUS-R32",
+    "edital": "ms403",
+    "simulado": 0,
+    "disciplina": "Legislação Federal do SUS",
+    "assunto": "Lei nº 8.080/1990 — Saúde do Trabalhador (Art. 6º, § 3º)",
+    "origem": "real",
+    "banca": "Residência/SMS-RJ/2021",
+    "enunciado": "De acordo com a Lei n° 8080/90, entende-se por saúde do trabalhador um conjunto de atividades que se destina, por meio das ações de vigilância epidemiológica e vigilância sanitária, à promoção e proteção da saúde dos trabalhadores, assim como visa a recuperação e a reabilitação da saúde dos trabalhadores submetidos aos riscos e agravos advindos das condições de trabalho. É correto afirmar que esse segmento abrange:",
+    "alternativas": [
+      "a assistência ao trabalhador vítima de acidente de trabalho ou portador de doença profissional e do trabalho, além da avaliação do impacto que novas tecnologias possam provocar em sua saúde.",
+      "as intervenções na legislação vigente que extrapolem o âmbito de competência do SUS, quando aventada a possibilidade de riscos à saúde do trabalhador por acidente de trabalho ou doença profissional e do trabalho.",
+      "a atividade ligada às empresas privadas, tendo em vista que o setor público possui a sua própria regulamentação e deve ser tratado de maneira diferenciada.",
+      "as ações que devem ser realizadas sem a participação de sindicatos ou empresas já que são específicas da área da saúde."
+    ],
+    "gabarito": 0,
+    "comentario": "Gabarito oficial: A. Art. 6º, § 3º, incisos I ('assistência ao trabalhador vítima de acidente de trabalho ou portador de doença profissional e do trabalho') e VI ('avaliação do impacto que as tecnologias provocam à saúde') da Lei nº 8.080/1990. Os incisos IV e V garantem inclusive informação/revisão junto aos sindicatos."
+  },
+  {
+    "id": "MS-SUS-R33",
+    "edital": "ms403",
+    "simulado": 0,
+    "disciplina": "Legislação Federal do SUS",
+    "assunto": "Decreto nº 7.508/2011 — Regiões de Saúde em Rede de Atenção (Arts. 2º e 4º)",
+    "origem": "real",
+    "banca": "Residência/UFRJ/2020",
+    "enunciado": "Acerca do processo de organização do SUS, está estabelecido no Decreto nº 7.508 de 28 de junho de 2011 que regulamenta a Lei nº 8.080/1990, a instituição de mecanismos de regionalização e hierarquização da atenção à saúde, através de:",
+    "alternativas": [
+      "Porta de entrada única do SUS, por meio dos serviços de urgência/emergência.",
+      "Atuação da população na regulação dos serviços de saúde, através do Conselho Municipal de Saúde.",
+      "Regiões de Saúde, que reúnem ações e serviços de saúde organizados em rede de atenção.",
+      "Centrais de regulação em nível Estadual, pactuado e coordenado com os municípios."
+    ],
+    "gabarito": 2,
+    "comentario": "Gabarito oficial: C. Arts. 2º (I e VI), 4º e 7º do Decreto nº 7.508/2011: as Redes de Atenção à Saúde estarão compreendidas no âmbito de uma Região de Saúde, ou de várias delas, em consonância com diretrizes pactuadas nas Comissões Intergestores."
+  },
+  {
+    "id": "MS-SUS-R34",
+    "edital": "ms403",
+    "simulado": 0,
+    "disciplina": "Legislação Federal do SUS",
+    "assunto": "Decreto nº 7.508/2011 — Competências Exclusivas da CIT (Art. 32)",
+    "origem": "real",
+    "banca": "Residência/UFRJ/2020",
+    "enunciado": "A efetiva articulação interfederativa no SUS é considerada fundamental na Pactuação Intergestores e para promoção de equidade na saúde. Tendo como referência o Decreto nº 7.508 de 28 de junho de 2011, à Comissão Intergestores Tripartite (CIT) compete, entre outras:",
+    "alternativas": [
+      "Pactuar critérios para o planejamento integrado das ações e serviços de saúde.",
+      "Definir a composição da CIT e estabelecer normas de funcionamento.",
+      "Identificar as necessidades de saúde locais e regionais.",
+      "Estabelecer estratégias que incorporem a avaliação do usuário das ações e dos serviços."
+    ],
+    "gabarito": 0,
+    "comentario": "Gabarito oficial: A. Art. 32, inciso IV, do Decreto nº 7.508/2011: compete exclusivamente à CIT pactuar 'os critérios para o planejamento integrado das ações e serviços de saúde da Região de Saúde, em razão do compartilhamento da gestão'."
+  },
+  {
+    "id": "MS-SUS-R35",
+    "edital": "ms403",
+    "simulado": 0,
+    "disciplina": "Legislação Federal do SUS",
+    "assunto": "Lei nº 8.080/1990 — Direito à Informação nos Serviços do SUS (Art. 7º, V)",
+    "origem": "real",
+    "banca": "Residência/UFRJ/2020",
+    "enunciado": "A Lei nº 8080, que completou 29 anos no último dia 19 de setembro, regula as ações e serviços de saúde. Considerando os princípios e diretrizes do SUS apresentados na lei, assinale a alternativa CORRETA:",
+    "alternativas": [
+      "O acesso universal aos serviços de saúde fica assegurado se for respeitada porta de entrada pela Atenção Básica.",
+      "A integralidade da assistência garante que os indivíduos e coletivos sejam atendidos com base em suas múltiplas demandas e considera os Determinantes Sociais da Saúde.",
+      "A participação da comunidade é necessária e deverá ter instâncias organizadas e formais para ser assegurada.",
+      "Reconhecer o direito à informação sobre a sua saúde, a toda e qualquer pessoa assistida nos serviços."
+    ],
+    "gabarito": 3,
+    "comentario": "Gabarito oficial: D. Literalidade do princípio expresso no art. 7º, inciso V, da Lei nº 8.080/1990 ('direito à informação, às pessoas assistidas, sobre sua saúde'). A letra A restringe erroneamente a universalidade (existem 4 Portas de Entrada no Decreto 7.508); a letra C trata de conteúdo da Lei nº 8.142/1990."
+  },
+  {
+    "id": "MS-SUS-R36",
+    "edital": "ms403",
+    "simulado": 0,
+    "disciplina": "Legislação Federal do SUS",
+    "assunto": "Lei nº 8.080/1990 — Atendimento e Internação Domiciliar (Art. 19-I)",
+    "origem": "real",
+    "banca": "Residência/UFG/2020",
+    "enunciado": "A Lei n. 8.080/1990, do Ministério da Saúde, orienta a implantação, no âmbito do Sistema Único de Saúde, do atendimento e da internação domiciliar. Essas modalidades de assistência",
+    "alternativas": [
+      "podem ser realizadas por indicação de qualquer um dos membros da equipe multiprofissional de saúde, mediante concordância do paciente e de sua família.",
+      "preveem, principalmente, a execução de procedimentos de enfermagem, assistência psicológica e social.",
+      "são realizadas por equipes multidisciplinares que atuam nos níveis da medicina preventiva, terapêutica e reabilitadora.",
+      "são direcionadas, preferencialmente, para a população em extremos de idade, ou seja, para crianças e idosos."
+    ],
+    "gabarito": 2,
+    "comentario": "Gabarito oficial: C. Art. 19-I, § 2º, da Lei nº 8.080/1990. Atenção aos erros das demais: (A) exige indicação MÉDICA, não de qualquer membro (§ 3º); (B) omitiu procedimentos médicos e fisioterapêuticos (§ 1º); (D) não há restrição etária a extremos de idade."
+  },
+  {
+    "id": "MS-SUS-R37",
+    "edital": "ms403",
+    "simulado": 0,
+    "disciplina": "Legislação Federal do SUS",
+    "assunto": "CF/88 Art. 198, § 1º — Fontes de Financiamento do SUS",
+    "origem": "real",
+    "banca": "Residência/UERJ/2020",
+    "enunciado": "De acordo com artigo nº 198 da Constituição Federal de 1988, o financiamento do SUS deverá ser garantido a partir dos recursos do(a):",
+    "alternativas": [
+      "seguro social público provenientes da União, dos estados, do Distrito Federal e dos municípios",
+      "seguridade social, da União, dos estados, do Distrito Federal e dos municípios, além de outras fontes",
+      "seguro social público e/ou privados provenientes da União, dos estados, do Distrito Federal e dos municípios",
+      "seguridade social filantrópica da União, dos estados, do Distrito Federal e dos municípios, além de outras fontes"
+    ],
+    "gabarito": 1,
+    "comentario": "Gabarito oficial: B. Literalidade do art. 198, § 1º, da CF/88: 'O sistema único de saúde será financiado, nos termos do art. 195, com recursos do orçamento da seguridade social, da União, dos Estados, do Distrito Federal e dos Municípios, além de outras fontes'."
+  },
+  {
+    "id": "MS-SUS-R38",
+    "edital": "ms403",
+    "simulado": 0,
+    "disciplina": "Legislação Federal do SUS",
+    "assunto": "Lei nº 8.142/1990 — Controle Social na Gestão do SUS",
+    "origem": "real",
+    "banca": "Residência/UERJ/2020",
+    "enunciado": "Os conselhos e conferências de saúde são os principais espaços democráticos para formulação da política pública de saúde brasileira e são compostos por representações da sociedade civil organizada, sendo uma rica experiência de construção coletiva e luta em defesa da saúde e da qualidade de vida da população. Em relação ao Controle Social no SUS, é correto afirmar que:",
+    "alternativas": [
+      "os conselhos representam uma verdadeira reforma na condição de funcionamento democrático do Estado, para a construção de diretrizes para formulação de políticas públicas de saúde que atendam os anseios e necessidades da população, através de reuniões a cada quatro anos, em caráter ascendente, iniciando seu processo nos níveis municipais, estaduais, distrital, culminando com a etapa nacional.",
+      "a lei nº 8.142/1990 considera que os conselhos de saúde são instâncias colegiadas que têm a representação dos vários segmentos sociais para avaliar a situação de saúde e propor as diretrizes para a formulação da política de saúde nos níveis correspondentes, sendo composto por usuários (25%), gestores (25%), profissionais (25%) e prestadores de serviço (25%).",
+      "a lei nº 8.142/1990 deu a possibilidade de aplicação da diretriz do SUS de participação da comunidade na gestão da saúde, dando caráter legal às conferências e aos conselhos e permitindo o caráter deliberativo do Controle Social em relação à formulação, fiscalização de políticas e mobilização da sociedade.",
+      "as conferências de saúde têm sua relevância reconhecida no fortalecimento do processo democrático de participação social na gestão do SUS para a formulação de estratégias e no controle da execução da política de saúde na instância correspondente, em caráter permanente e deliberativo, através de reuniões mensais."
+    ],
+    "gabarito": 2,
+    "comentario": "Gabarito oficial: C. A letra A descreve Conferências como se fossem Conselhos; a B troca a paridade (usuários são 50%, não 25%); e a D atribui às Conferências o caráter permanente, deliberativo e de reuniões mensais próprio dos Conselhos."
+  },
+  {
+    "id": "MS-SUS-R39",
+    "edital": "ms403",
+    "simulado": 0,
+    "disciplina": "Legislação Federal do SUS",
+    "assunto": "Lei nº 8.080/1990 — Princípios, SUS, Acompanhante e Regionalização (Arts. 2º, 4º, 8º e 19-J)",
+    "origem": "real",
+    "banca": "Residência/FUNDATEC/2020",
+    "enunciado": "Tendo como base a Lei nº 8.080/1990, analise as assertivas abaixo e assinale V, se verdadeiras, ou F, se falsas.\n\n( ) O conjunto de ações e serviços de saúde, prestados por órgãos e instituições públicas federais, estaduais e municipais, da iniciativa privada, da administração direta e indireta e das fundações mantidas pelo Poder Público, constitui o SUS.\n( ) Os serviços de saúde do SUS, da rede própria ou conveniada, ficam obrigados a permitir a presença, junto à parturiente, de um acompanhante durante todo o período de trabalho de parto, parto e pós-parto imediato.\n( ) A saúde é um direito fundamental do ser humano, devendo o Estado prover as condições indispensáveis ao seu pleno exercício.\n( ) As ações e serviços de saúde, executados pelo SUS, seja diretamente ou mediante participação complementar da iniciativa privada, serão organizados de forma regionalizada e hierarquizada em níveis de complexidade crescente.\n\nA ordem correta de preenchimento dos parênteses, de cima para baixo, é:",
+    "alternativas": [
+      "F – F – F – F.",
+      "V – F – F – V.",
+      "F – V – V – V.",
+      "V – V – V – F."
+    ],
+    "gabarito": 2,
+    "comentario": "Gabarito oficial: C (F – V – V – V). A 1ª assertiva é FALSA porque o art. 4º, caput, da Lei nº 8.080/1990 define o SUS como conjunto de ações e serviços prestados por órgãos e instituições PÚBLICAS (a iniciativa privada participa de forma COMPLEMENTAR, § 2º). As demais reproduzem o art. 19-J (atualmente ainda mais amplo com a Lei nº 14.737/2023), o art. 2º e o art. 8º."
+  },
+  {
+    "id": "MS-SUS-R40",
+    "edital": "ms403",
+    "simulado": 0,
+    "disciplina": "Legislação Federal do SUS",
+    "assunto": "Lei nº 8.142/1990 — Requisitos do Art. 4º para Recebimento de Recursos",
+    "origem": "real",
+    "banca": "Residência/FUNDATEC/2020",
+    "enunciado": "Conforme o Art. 4º da Lei nº 8.142/1990, para receberem os recursos, os Municípios, os Estados e o Distrito Federal deverão contar com:\n\nI. Consórcios para desenvolver as ações e os serviços de saúde.\nII. Fundo de Saúde.\nIII. Contrapartida de recursos para a saúde no respectivo orçamento.\nIV. Conselhos de Saúde com organização e normas de funcionamento definidas em regimento, aprovado pelo Poder Legislativo.\n\nQuais estão corretas?",
+    "alternativas": [
+      "Apenas I e II.",
+      "Apenas II e III.",
+      "Apenas III e IV.",
+      "I, II, III e IV."
+    ],
+    "gabarito": 1,
+    "comentario": "Gabarito oficial: B (Apenas II e III). Art. 4º, incisos I e V, da Lei nº 8.142/1990. I é falso porque consórcios são facultativos ('poderão constituir', art. 10 Lei 8.080); IV é falso porque o regimento do Conselho de Saúde é aprovado PELO RESPECTIVO CONSELHO (art. 1º, § 5º), não pelo Legislativo."
+  },
+  {
+    "id": "MS-SUS-R41",
+    "edital": "ms403",
+    "simulado": 0,
+    "disciplina": "Legislação Federal do SUS",
+    "assunto": "Decreto nº 7.508/2011 — Definições do Art. 2º (Região, Mapa e Acesso Aberto)",
+    "origem": "real",
+    "banca": "Residência/FUNDATEC/2020",
+    "enunciado": "A Lei nº 8.080/1990 foi regulamentada pelo Decreto nº 7.508/2011, dispondo sobre a organização do SUS, o planejamento da saúde, a assistência à saúde e a articulação interfederativa, e outras providências. Conforme o Art. 2º, analise as seguintes assertivas e assinale a alternativa correta.\n\nI. Região de Saúde: descrição geográfica da distribuição de recursos humanos e de ações e serviços de saúde ofertados pelo SUS e pela iniciativa privada, considerando-se a capacidade instalada existente, os investimentos e o desempenho aferido a partir dos indicadores de saúde do sistema.\nII. Mapa da Saúde: espaço geográfico contínuo constituído por agrupamentos de Municípios limítrofes, delimitado a partir de identidades culturais, econômicas e sociais e de redes de comunicação e infraestrutura de transportes compartilhados, com a finalidade de integrar a organização, o planejamento e a execução de ações e serviços de saúde.\nIII. Serviços Especiais de Acesso Aberto: serviços de atendimento inicial à saúde do usuário no SUS.",
+    "alternativas": [
+      "Apenas I e II estão corretas.",
+      "Apenas I e III estão corretas.",
+      "Todas estão corretas.",
+      "Todas estão incorretas."
+    ],
+    "gabarito": 3,
+    "comentario": "Gabarito oficial: D (Todas estão incorretas). A banca inverteu todos os conceitos do art. 2º do Decreto nº 7.508/2011: I traz a definição de MAPA DA SAÚDE (inciso V); II traz a definição de REGIÃO DE SAÚDE (inciso I); e III traz a definição de PORTAS DE ENTRADA (inciso III), e não de Serviços Especiais de Acesso Aberto (inciso IV)."
+  },
+  {
+    "id": "MS-SUS-R42",
+    "edital": "ms403",
+    "simulado": 0,
+    "disciplina": "Legislação Federal do SUS",
+    "assunto": "LC nº 141/2012 — Despesas Computáveis como ASPS (Art. 3º, III)",
+    "origem": "real",
+    "banca": "Residência Multiprofissional/PSU/RMS/FUNDATEC/2020",
+    "enunciado": "Assinale a alternativa que está de acordo com a Lei Complementar nº 141/2012.",
+    "alternativas": [
+      "Os recursos da União serão repassados diretamente aos Fundos Municipais de Saúde.",
+      "São consideradas despesas com ações e serviços públicos de saúde a capacitação do pessoal de saúde do SUS.",
+      "São consideradas despesas com ações e serviços públicos de saúde as ações de assistência social.",
+      "Os entes da Federação deverão encaminhar a programação anual do Plano de Saúde diretamente ao legislativo, para aprovação."
+    ],
+    "gabarito": 1,
+    "comentario": "Gabarito oficial: B. Art. 3º, inciso III, da LC nº 141/2012 ('capacitação do pessoal de saúde do Sistema Único de Saúde - SUS'). Nas erradas: (A) recursos da União são repassados aos Estados, DF e Municípios via respectivos Fundos (não exclusivamente municipais); (C) assistência social é vedada no art. 4º, VII; (D) PAS é encaminhada para aprovação do CONSELHO DE SAÚDE (art. 36, § 2º)."
+  },
+  {
+    "id": "MS-SUS-R43",
+    "edital": "ms403",
+    "simulado": 0,
+    "disciplina": "Legislação Federal do SUS",
+    "assunto": "CF/88 Art. 199 — Iniciativa Privada, Subvenções e Capital Estrangeiro",
+    "origem": "real",
+    "banca": "Residência/FUNDATEC/2020",
+    "enunciado": "De acordo com o Art. 199 da Constituição Federal de 1988, a assistência à saúde é livre à iniciativa privada. Assinale a alternativa correta sobre o assunto.",
+    "alternativas": [
+      "É permitida a destinação de recursos públicos para auxílios ou subvenções às instituições privadas com fins lucrativos.",
+      "As instituições privadas poderão participar de forma complementar do sistema único de saúde, segundo diretrizes deste, mediante contrato de direito público, tendo preferência as entidades filantrópicas e as sem fins lucrativos.",
+      "As empresas ou capitais estrangeiros podem participar de forma direta ou indireta na assistência à saúde no País, salvo nos casos previstos em lei.",
+      "Os requisitos que facilitem a remoção de órgãos, tecidos e substâncias humanas para fins de transplante, pesquisa e tratamento, terão lei específica sobre formas de comercialização."
+    ],
+    "gabarito": 1,
+    "comentario": "Gabarito oficial: B. Reprodução do art. 199, § 1º, da CF/88 (nota: no original da prova constava erro gráfico '1986' por '1988'). Nos demais parágrafos: § 2º VEDA subvenções/auxílios a lucrativas; § 3º VEDA capital estrangeiro salvo casos previstos em lei (invertido na letra C!); § 4º VEDA todo tipo de comercialização."
+  },
+  {
+    "id": "MS-SUS-R44",
+    "edital": "ms403",
+    "simulado": 0,
+    "disciplina": "Legislação Federal do SUS",
+    "assunto": "Lei nº 8.142/1990 — Alocação de Recursos do FNS aos Entes (Art. 2º, IV)",
+    "origem": "real",
+    "banca": "Residência/SMS-RJ/2020",
+    "enunciado": "O Fundo Nacional de Saúde (FNS), instituído pelo Decreto n° 64.867/69, tem por missão contribuir para o fortalecimento da cidadania, mediante a melhoria contínua do financiamento das ações de saúde. Neste sentido, constitui-se como gestor financeiro dos recursos destinados ao SUS. A lei nº 8.142/90 prevê a alocação de recursos do FNS (em municípios, estados e no distrito federal) como:",
+    "alternativas": [
+      "fundo de saúde e plano de saúde.",
+      "Conselho de Saúde, desde que possua composição paritária.",
+      "contrapartida de recursos para a saúde no respectivo orçamento.",
+      "cobertura das ações e serviços de saúde a serem implementados."
+    ],
+    "gabarito": 3,
+    "comentario": "Gabarito oficial: D. Literalidade do art. 2º, inciso IV, da Lei nº 8.142/1990 ('cobertura das ações e serviços de saúde a serem implementados pelos Municípios, Estados e Distrito Federal'). As opções A, B e C trazem requisitos do art. 4º (condições para o recebimento), não a forma de alocação do art. 2º."
+  },
+  {
+    "id": "MS-SUS-R45",
+    "edital": "ms403",
+    "simulado": 0,
+    "disciplina": "Legislação Federal do SUS",
+    "assunto": "Decreto nº 7.508/2011 — Competências Exclusivas da CIT (Art. 32)",
+    "origem": "real",
+    "banca": "Residência/SESAB/CEFETBAHIA/2021",
+    "enunciado": "O Decreto nº 7.508, de 28 de junho de 2011, regulamenta a Lei nº 8.080, de 19 de setembro de 1990, e dispõe sobre a organização do Sistema Único de Saúde (SUS), o planejamento da saúde, a assistência à saúde e a articulação interfederativa, e dá outras providências. Sobre a articulação interfederativa, considerando o que é de competência exclusiva da Comissão Intergestores Tripartite, analise as opções a seguir e identifique com V as verdadeiras e com F as falsas.\n\n( ) Pactuação das diretrizes gerais para a composição da Relação Nacional de Ações e Serviços de Saúde.\n( ) Pactuação dos critérios para o planejamento integrado das ações e serviços de saúde da Região de Saúde, em razão do compartilhamento da gestão.\n( ) Mediação de eventuais conflitos de responsabilidades assumidas pelos entes federativos perante a população no processo de regionalização, de acordo com o perfil, a organização e a capacidade de prestação das ações e dos serviços de cada ente federativo da Região de Saúde.\n\nA alternativa que contém a sequência correta, de cima para baixo, é:",
+    "alternativas": [
+      "V - V - V.",
+      "V - F - V.",
+      "V - V - F.",
+      "F - F - V.",
+      "F - V - F."
+    ],
+    "gabarito": 2,
+    "comentario": "Gabarito oficial: C (V - V - F). Os dois primeiros itens reproduzem literalmente o art. 32, incisos I e IV, do Decreto nº 7.508/2011. O terceiro item não integra o rol de competências exclusivas da CIT no art. 32."
+  },
+  {
+    "id": "MS-SUS-R46",
+    "edital": "ms403",
+    "simulado": 0,
+    "disciplina": "Legislação Federal do SUS",
+    "assunto": "Lei nº 8.080/1990 — Objetivos, Direção Única e Atribuições Comuns (Arts. 5º, 7º e 15)",
+    "origem": "real",
+    "banca": "Residência/UNIRIO/2021",
+    "enunciado": "Com base na Lei nº 8.080 de 1990, que dispõe sobre as condições para a promoção, proteção e recuperação da saúde, a organização e o funcionamento dos serviços correspondentes, avalie as seguintes afirmativas:\n\nI - Assegura como um dos objetivos do Sistema Único de Saúde (SUS) a identificação e divulgação dos fatores condicionantes e determinantes da saúde.\nII - Enfatiza a descentralização político-administrativa dos serviços para os estados e para a União, com direção única em cada esfera do governo.\nIII - Atribui, no âmbito administrativo às diferentes esferas do governo, o acompanhamento, a avaliação e a divulgação do nível de saúde da população e das condições ambientais.\n\nAssinale a alternativa que contém apenas afirmações CORRETAS:",
+    "alternativas": [
+      "I, apenas.",
+      "II, apenas.",
+      "III, apenas.",
+      "I e II, apenas.",
+      "I e III, apenas."
+    ],
+    "gabarito": 4,
+    "comentario": "Gabarito oficial: E (I e III, apenas). I = art. 5º, I; III = art. 15, III (atribuição comum das 4 esferas). II é FALSA porque o art. 7º, IX, alínea 'a', da Lei nº 8.080/1990 prevê ênfase na descentralização dos serviços PARA OS MUNICÍPIOS (e regionalização/hierarquização da rede), não 'para os estados e para a União'!"
+  },
+  {
+    "id": "MS-SUS-R47",
+    "edital": "ms403",
+    "simulado": 0,
+    "disciplina": "Legislação Federal do SUS",
+    "assunto": "LC nº 141/2012 — Despesas Computáveis vs. Vedadas em ASPS (Arts. 3º e 4º)",
+    "origem": "real",
+    "banca": "Residência/UFMT/2021",
+    "enunciado": "Sobre as despesas com ações e serviços públicos de saúde, definidas na Lei Complementar Federal nº 141/2012, marque V para as afirmativas verdadeiras e F para as falsas.\n\n( ) Desenvolvimento científico e tecnológico de controle de qualidade promovido por instituições de saúde.\n( ) Saneamento básico de domicílios ou de pequenas comunidades, aprovado pelo Conselho de Saúde.\n( ) Limpeza urbana, remoção de resíduos, e também manejo ambiental vinculado ao controle de vetores de doenças.\n( ) Gestão do sistema público de saúde e operação de unidades prestadoras de serviços públicos de saúde.\n\nAssinale a sequência correta.",
+    "alternativas": [
+      "V, V, F, F.",
+      "V, F, V, F.",
+      "F, F, V, V.",
+      "F, V, F, V."
+    ],
+    "gabarito": 3,
+    "comentario": "Gabarito oficial: D (F, V, F, V). Prova de precisão terminológica da LC nº 141/2012: 1ª (F): art. 3º, IV exige 'desenvolvimento científico e tecnológico E controle de qualidade promovidos por instituições DO SUS' (e não 'de saúde' genéricas); 2ª (V): art. 3º, VI; 3ª (F): art. 4º, VI VEDA limpeza urbana e remoção de resíduos como ASPS (diferente do manejo ambiental vinculado diretamente ao controle de vetores, art. 3º, VIII, ou seja, misturou vedada com permitida); 4ª (V): art. 3º, XII."
+  },
+  {
+    "id": "MS-SUS-R48",
+    "edital": "ms403",
+    "simulado": 0,
+    "disciplina": "Legislação Federal do SUS",
+    "assunto": "CF/88 Art. 198 — Diretrizes Organizacionais do SUS",
+    "origem": "real",
+    "banca": "Residência/UFG/2021",
+    "enunciado": "De acordo com o artigo 198 da Constituição Federal de 1988, o SUS consiste em ações e serviços públicos de saúde que integram uma rede regionalizada e hierarquizada, constituindo um sistema único, organizado de acordo com diretrizes e com os seguintes princípios organizacionais:",
+    "alternativas": [
+      "integralidade, participação popular e hierarquização.",
+      "universalidade, equidade e integralidade.",
+      "equidade, descentralização político-administrativa e universalidade.",
+      "hierarquização, participação popular e descentralização político-administrativa."
+    ],
+    "gabarito": 3,
+    "comentario": "Gabarito oficial: D. O art. 198 da CF/88 enumera expressamente as diretrizes organizativas: rede regionalizada e hierarquizada, descentralização com direção única (I), atendimento integral com prioridade preventiva (II) e participação da comunidade (III)."
+  },
+  {
+    "id": "MS-SUS-R49",
+    "edital": "ms403",
+    "simulado": 0,
+    "disciplina": "Legislação Federal do SUS",
+    "assunto": "Decreto nº 7.508/2011 — Definição de Mapa da Saúde (Art. 2º, V)",
+    "origem": "real",
+    "banca": "Residência/SES-GO/2021",
+    "enunciado": "A descrição geográfica de ações e serviços de saúde, bem como dos recursos humanos ofertados por prestadores públicos e privados, é um instrumento proposto pelo Decreto n. 7508 de 2011, do Ministério da Saúde, a fim de orientar as mudanças contidas neste, e é denominado:",
+    "alternativas": [
+      "Plano de Regionalização.",
+      "Mapa da Saúde.",
+      "Renases.",
+      "Região de Saúde."
+    ],
+    "gabarito": 1,
+    "comentario": "Gabarito oficial: B. Art. 2º, inciso V, do Decreto nº 7.508/2011: Mapa da Saúde é a 'descrição geográfica da distribuição de recursos humanos e de ações e serviços de saúde ofertados pelo SUS e pela iniciativa privada, considerando-se a capacidade instalada existente, os investimentos e o desempenho aferido a partir dos indicadores de saúde do sistema'."
+  },
+  {
+    "id": "MS-SUS-R50",
+    "edital": "ms403",
+    "simulado": 0,
+    "disciplina": "Legislação Federal do SUS",
+    "assunto": "Lei nº 8.080/1990 — Os Três Objetivos do SUS (Art. 5º)",
+    "origem": "real",
+    "banca": "Residência/UNCISAL/2021",
+    "enunciado": "Os grandes objetivos e os campos de atuação do Sistema Único de Saúde estão apresentados nos artigos 5º e 6º da Lei 8.080/90. São objetivos do SUS:\n\nI. Identificar e divulgar os fatores condicionantes e determinantes da saúde.\nII. Formular a política de saúde destinada a promover, nos campos econômico e social, a redução de riscos de doenças e de outros agravos, bem como estabelecer condições que assegurem acesso universal e igualitário às ações e aos serviços para sua promoção, proteção e recuperação.\nIII. Assistir às pessoas por intermédio das ações assistenciais e das atividades preventivas.",
+    "alternativas": [
+      "Todas são falsas.",
+      "Apenas a I é verdadeira.",
+      "Apenas a II é verdadeira.",
+      "Apenas a III é verdadeira.",
+      "Todas são verdadeiras."
+    ],
+    "gabarito": 4,
+    "comentario": "Gabarito oficial: E (Todas são verdadeiras). Os itens I, II e III reproduzem os três objetivos do SUS previstos nos incisos I, II (combinado com art. 2º, § 1º) e III do art. 5º da Lei nº 8.080/1990."
+  },
+  {
+    "id": "MS-SUS-R51",
+    "edital": "ms403",
+    "simulado": 0,
+    "disciplina": "Legislação Federal do SUS",
+    "assunto": "Decreto nº 7.508/2011 — Organização, RENASES/RENAME e Regiões de Saúde",
+    "origem": "real",
+    "banca": "Residência/Santa Casa de BH/2021",
+    "enunciado": "O decreto nº 7.508/2011 regulamenta a Lei nº 8.080/90 do SUS, exigindo, para a organização e planejamento da saúde:\n\nI. Relatórios técnicos aprovados nos Conselhos de Saúde.\nII. Oferta de uma Relação Nacional de Medicamentos e de Serviços.\nIII. Definição das Regiões de Saúde.\nIV. Elaboração de diretrizes clínicas nacionais.\n\nEstão corretos os itens",
+    "alternativas": [
+      "I e II, apenas.",
+      "II e III, apenas.",
+      "II e IV, apenas.",
+      "III e IV, apenas."
+    ],
+    "gabarito": 1,
+    "comentario": "Gabarito oficial: B (II e III, apenas). O Decreto nº 7.508/2011 estrutura as Regiões de Saúde (arts. 4º a 7º — item III) e as Relações Nacionais de Ações e Serviços de Saúde (RENASES) e de Medicamentos Essenciais (RENAME) (arts. 21 a 29 — item II), não tratando de 'relatórios técnicos' genéricos nem de 'diretrizes clínicas nacionais' com essa nomenclatura (prevê os PCDT)."
+  },
+  {
+    "id": "MS-SUS-R52",
+    "edital": "ms403",
+    "simulado": 0,
+    "disciplina": "Legislação Federal do SUS",
+    "assunto": "Lei nº 8.080/1990 — Princípios da Autonomia e Direito à Informação (Art. 7º)",
+    "origem": "real",
+    "banca": "Residência/Santa Casa de BH/2021",
+    "enunciado": "A preocupação do Sistema Único de Saúde com as pessoas já estava presente desde a promulgação da Lei Orgânica nº 8.080/90. Analise os itens a seguir.\n\nI. Ênfase no atendimento prioritário aos menos favorecidos.\nII. Preservação da autonomia das pessoas na defesa de sua integridade física e moral.\nIII. Direito à informação, às pessoas assistidas, sobre sua saúde.\nIV. Apoio e educação permanente aos cuidadores familiares.\n\nDe acordo com essa Lei, são princípios do SUS:",
+    "alternativas": [
+      "I e II, apenas.",
+      "II e III, apenas.",
+      "III e IV, apenas.",
+      "I e IV, apenas."
+    ],
+    "gabarito": 1,
+    "comentario": "Gabarito oficial: B (II e III, apenas). II = art. 7º, inciso III; III = art. 7º, inciso V da Lei nº 8.080/1990. O item I contraria a igualdade/universalidade (IV) e o item IV não consta no rol do art. 7º."
+  },
+  {
+    "id": "MS-SUS-R53",
+    "edital": "ms403",
+    "simulado": 0,
+    "disciplina": "Legislação Federal do SUS",
+    "assunto": "Lei nº 8.142/1990, Decreto nº 1.232/1994 e LC nº 141/2012 — Condições para Repasses Fundo a Fundo",
+    "origem": "real",
+    "banca": "Residência/UPF/2021",
+    "enunciado": "Os recursos do Fundo Nacional de Saúde, destinados a despesas com ações e serviços públicos de saúde, a serem repassados na modalidade fundo a fundo aos estados, ao Distrito Federal e aos municípios, serão organizados e transferidos na forma de blocos de financiamento. O repasse dos referidos recursos ao estado, ao Distrito Federal e ao município fica condicionado a:\n\nI. Instituição e funcionamento do Conselho de Saúde e do Fundo de Saúde.\nII. Previsão da ação e serviço público de saúde no Plano de Saúde e na Programação Anual, submetidos ao respectivo Conselho de Saúde.\nIII. Apresentação do Relatório Anual de Gestão ao respectivo Conselho de Saúde.\nIV. Alimentação e atualização regular dos sistemas de informações que compõem a base nacional de informações do Sistema Único de Saúde (SUS).\n\nEstá correto o que se afirma em:",
+    "alternativas": [
+      "I e II, apenas.",
+      "III e IV, apenas.",
+      "I, II e III, apenas.",
+      "I e IV, apenas.",
+      "I, II, III e IV."
+    ],
+    "gabarito": 4,
+    "comentario": "Gabarito oficial: E (I, II, III e IV). Todos os quatro itens refletem as exigências da Lei nº 8.142/1990 (art. 4º), do Decreto nº 1.232/1994 (arts. 2º e 3º) e da LC nº 141/2012 (arts. 22, 36 e 39 — destacando que as transferências obrigatórias fundo a fundo do art. 22 não sofrem bloqueio, mas essas condições estruturais e informacionais integram o arcabouço normativo do SUS)."
+  },
+  {
+    "id": "MS-SUS-R54",
+    "edital": "ms403",
+    "simulado": 0,
+    "disciplina": "Legislação Federal do SUS",
+    "assunto": "CF/88 Art. 200 — Competências Constitucionais do SUS",
+    "origem": "real",
+    "banca": "Residência/RESMULTI-CE/2020",
+    "enunciado": "Antes da Constituição Federal de 1988, a Saúde no Brasil não era considerada um direito social, sendo os serviços de saúde ofertados somente para aqueles que podiam pagar pela assistência médica privada. Acerca das competências e atribuições do Sistema Único de Saúde (SUS), qual item reflete corretamente o que dispõe a Constituição Federal de 1988?",
+    "alternativas": [
+      "Formulação da política de sangue e hemoderivados.",
+      "Participar da formulação da política e da fiscalização das ações de saneamento básico.",
+      "Executar as ações de vigilância sanitária, epidemiológica, ambiental, bem como as de saúde do trabalhador.",
+      "Participar do controle e fiscalização da produção, transporte, guarda e utilização de substâncias e produtos psicoativos, tóxicos e radioativos."
+    ],
+    "gabarito": 3,
+    "comentario": "Gabarito oficial: D. Literalidade exata do art. 200, inciso VII, da CF/88! Cuidado com os erros sutis nas outras letras frente ao texto constitucional: (A) art. 200, I diz 'fiscalizar e inspecionar' etc. e o art. 6º Lei 8.080 fala em 'formulação e execução' de sangue/hemoderivados (incompleto); (B) art. 200, IV diz 'EXECUÇÃO' das ações de saneamento básico (e não 'fiscalização'); (C) art. 200, II não traz 'ambiental' ao lado de sanitária, epidemiológica e saúde do trabalhador."
+  },
+  {
+    "id": "MS-SUS-R55",
+    "edital": "ms403",
+    "simulado": 0,
+    "disciplina": "Legislação Federal do SUS",
+    "assunto": "CF/88 Art. 198 e Lei nº 8.142/1990 — Participação Paritária em Instâncias Colegiadas",
+    "origem": "real",
+    "banca": "Residência/UFRJ/2020",
+    "enunciado": "A participação paritária da comunidade na gestão do SUS, garantida pela Constituição Federal de 1988 e regulamentada em outros dispositivos legais, é efetivada quando ocorre a:",
+    "alternativas": [
+      "Organização de entidades para reivindicar melhorias para pacientes ou categorias profissionais.",
+      "Participação dos representantes na definição dos gestores da saúde para ocupar cargos de comando no SUS.",
+      "Atuação dos representantes nas instâncias colegiadas do SUS em cada esfera de governo.",
+      "Coesão de movimentos populares de bairro com associações profissionais e sindicatos."
+    ],
+    "gabarito": 2,
+    "comentario": "Gabarito oficial: C. Art. 198, III, da CF/88 regulamentado pelo art. 1º da Lei nº 8.142/1990: a participação da comunidade efetiva-se por meio das instâncias colegiadas em cada esfera de governo (Conferências e Conselhos de Saúde)."
+  },
+  {
+    "id": "MS-SUS-R56",
+    "edital": "ms403",
+    "simulado": 0,
+    "disciplina": "Legislação Federal do SUS",
+    "assunto": "CF/88 Art. 196 — Alcance do Direito Universal à Saúde",
+    "origem": "real",
+    "banca": "Residência/UFRJ/2020",
+    "enunciado": "A Constituição Federal de 1988 é uma conquista da população brasileira, garantidos pelo Estado direitos sociais fundamentais ao desenvolvimento de uma sociedade justa e igualitária. Acerca do direito universal à saúde, podemos afirmar que:",
+    "alternativas": [
+      "Abrange oferta de ações e serviços que promova, proteja e recupere a saúde da população, garantindo melhor qualidade de vida.",
+      "Garante assistência básica, sendo vedados o acesso aos serviços de alta complexidade e alto custo.",
+      "Trata-se da garantia de acesso a serviços de assistência médico-hospitalar para população de área urbana.",
+      "Garante assistência à saúde no território nacional e em outros países que tenham sistemas de saúde universais."
+    ],
+    "gabarito": 0,
+    "comentario": "Gabarito oficial: A. Reproduz a tríade constitucional do art. 196 da CF/88: ações e serviços para promoção, proteção e recuperação da saúde de todos, em todos os níveis de atenção, sem restrição geográfica urbana ou exclusão da alta complexidade."
+  },
+  {
+    "id": "MS-SUS-R57",
+    "edital": "ms403",
+    "simulado": 0,
+    "disciplina": "Legislação Federal do SUS",
+    "assunto": "Decreto nº 7.508/2011 — RAS, Portas de Entrada, Ordenação e Continuidade (Arts. 9º a 13)",
+    "origem": "real",
+    "banca": "Residência/UFSM/2020",
+    "enunciado": "Segundo o Decreto Presidencial nº 7.508/2011, Rede de Atenção à Saúde (RAS) é um conjunto de ações e serviços articulados em níveis de complexidade crescente, com a finalidade de garantir a integralidade da assistência à saúde. Conforme esse pressuposto, considere as afirmativas a seguir.\n\nI - No contexto das RAS, o acesso deve ser ordenado pela Atenção Primária à Saúde e fundamentado na avaliação da gravidade do risco individual e coletivo, bem como no critério cronológico, observadas as especificidades previstas para pessoas com proteção especial.\nII - Para assegurar ao usuário o acesso universal, igualitário e ordenado às ações e aos serviços de saúde do SUS, caberá à gestão federal orientar e ordenar os fluxos das ações e dos serviços de saúde, não envolvendo estados e municípios.\nIII - São portas de entrada às ações e aos serviços de saúde das RAS os serviços de atenção primária, de atenção de urgência e emergência, atenção psicossocial e serviços especiais de acesso aberto.\nIV - Ao usuário será assegurada a continuidade do cuidado em saúde, em todas as suas modalidades, nos serviços, nos hospitais e em outras unidades integrantes da RAS da respectiva região.\n\nEstão corretas",
+    "alternativas": [
+      "apenas I e III.",
+      "apenas I e IV.",
+      "apenas II e III.",
+      "apenas II e IV.",
+      "apenas I, III e IV."
+    ],
+    "gabarito": 4,
+    "comentario": "Gabarito oficial: E (apenas I, III e IV). I = art. 11 e parágrafo único; III = art. 9º; IV = art. 12 do Decreto nº 7.508/2011. II é FALSA porque o art. 13 atribui essa competência aos ENTES FEDERATIVOS (União, Estados, DF e Municípios), e não apenas à gestão federal."
+  },
+  {
+    "id": "MS-SUS-R58",
+    "edital": "ms403",
+    "simulado": 0,
+    "disciplina": "Legislação Federal do SUS",
+    "assunto": "Lei nº 8.142/1990 — Papéis de Conselho, Conferência, CONASS e CONASEMS (Art. 1º)",
+    "origem": "real",
+    "banca": "Residência/UFPI/2019",
+    "enunciado": "A Lei 8.142/1990 dispõe sobre a participação da comunidade na gestão do Sistema Único de Saúde (SUS) e sobre as transferências intergovernamentais de recursos financeiros na área da saúde e dá outras providências. Em relação ao controle social no SUS, relacione as instâncias com seu respectivo papel e a seguir marque a opção que corresponde à sequência CORRETA.\n\n1- Conselho de Saúde\n2- Conferências de Saúde\n3- Conselho Nacional de Secretários de Saúde (CONASS)\n4- Conselho Nacional de Secretários Municipais de Saúde (CONASEMS)\n\n( ) Representar os interesses comuns dos gestores do SUS nos Estados e Distrito Federal.\n( ) Avaliar a situação de saúde e propor as diretrizes para a formulação da política de saúde.\n( ) Atuar na formulação de estratégias e no controle da execução da política de saúde.\n( ) Participar como representante institucional das secretarias municipais de saúde nos órgãos deliberativos e consultivos da Direção Nacional do SUS.\n( ) Controlar a execução da política de saúde, inclusive nos aspectos econômicos e financeiros.",
+    "alternativas": [
+      "4, 3, 1, 4, 1.",
+      "3, 2, 1, 4, 1.",
+      "3, 3, 2, 1, 4.",
+      "4, 3, 1, 4, 2.",
+      "4, 1, 2, 4, 1."
+    ],
+    "gabarito": 1,
+    "comentario": "Gabarito oficial: B (3, 2, 1, 4, 1). CONASS (3) representa secretarias estaduais/DF; Conferências (2) avaliam e propõem diretrizes (§ 1º); Conselhos (1) atuam na formulação de estratégias e controle da execução, inclusive aspectos econômicos e financeiros (§ 2º); CONASEMS (4) representa os gestores municipais (§ 3º e art. 14-B Lei 8.080)."
+  },
+  {
+    "id": "MS-SUS-R59",
+    "edital": "ms403",
+    "simulado": 0,
+    "disciplina": "Legislação Federal do SUS",
+    "assunto": "Lei nº 8.080/1990 — Empresas e Capital Estrangeiro na Saúde (Art. 23)",
+    "origem": "real",
+    "banca": "Residência/UFPI/2019",
+    "enunciado": "Os serviços privados de assistência à saúde caracterizam-se pela atuação, por iniciativa própria, de profissionais liberais, legalmente habilitados, e de pessoas jurídicas de direito privado na promoção, proteção e recuperação da saúde (BRASIL, 1990). Em relação a esses serviços de atenção à saúde, de acordo com o expresso na Lei 8.080/1990 está CORRETO afirmar que:",
+    "alternativas": [
+      "É vedada a participação direta ou indireta de empresas ou de capitais estrangeiros na assistência à saúde.",
+      "É vedada a participação direta ou indireta de empresas ou de capital estrangeiro na assistência à saúde em casos de doações de organismos internacionais vinculados à Organização das Nações Unidas, de entidades de cooperação técnica e de financiamento e empréstimos.",
+      "É vedada a participação de pessoas jurídicas destinadas a instalar, operacionalizar ou explorar hospital geral, inclusive filantrópico, hospital especializado, policlínica, clínica geral e clínica especializada.",
+      "É permitida a participação direta ou indireta, inclusive controle, de empresas ou de capital estrangeiro na assistência à saúde em caso de serviços de saúde mantidos, sem finalidade lucrativa, por empresas, para atendimento de seus empregados e dependentes, sem qualquer ônus para a seguridade social.",
+      "É vedada a participação direta ou indireta de empresas ou de capital estrangeiro nas ações e pesquisas de planejamento familiar."
+    ],
+    "gabarito": 3,
+    "comentario": "Gabarito oficial: D. Literalidade do art. 23, inciso III, da Lei nº 8.080/1990 (redação dada pela Lei nº 13.097/2015). O art. 23 PASSOU A PERMITIR a participação direta ou indireta (inclusive controle) de empresas/capital estrangeiro em todos os incisos citados nas demais letras (I - ONU/cooperação; II, 'a' - hospitais/clínicas; II, 'b' - ações e pesquisas de planejamento familiar; III - serviços mantidos sem fins lucrativos por empresas para empregados)."
+  },
+  {
+    "id": "MS-SUS-R60",
+    "edital": "ms403",
+    "simulado": 0,
+    "disciplina": "Legislação Federal do SUS",
+    "assunto": "Decreto nº 7.508/2011 — Requisitos Mínimos da Região de Saúde (Arts. 4º, 5º e 7º)",
+    "origem": "real",
+    "banca": "Residência/UFPI/2019",
+    "enunciado": "O Decreto 7.508/2011 regulamenta a Lei nº 8.080, de 19 de setembro de 1990, para dispor sobre a organização do Sistema Único de Saúde - SUS, o planejamento da saúde, a assistência à saúde e a articulação interfederativa, e dá outras providências. De acordo com este decreto, em relação às Regiões de Saúde, é CORRETO afirmar que:",
+    "alternativas": [
+      "As Regiões de Saúde serão instituídas pelos Municípios, respeitadas as diretrizes gerais pactuadas na Comissão Intergestores Regional.",
+      "As Regiões de Saúde são instituídas entre municípios limítrofes desde que no mesmo Estado da Federação.",
+      "Para ser instituída, a Região de Saúde deve conter, no mínimo, ações e serviços de atenção primária; urgência e emergência; atenção psicossocial; atenção ambulatorial especializada e hospitalar; e vigilância em saúde.",
+      "Cada Município integrante da Região de Saúde será a referência para as transferências de recursos entre os entes federativos, considerando que cada Município tem sua autonomia financeira.",
+      "As Redes de Atenção à Saúde (RAS) não estarão compreendidas no âmbito de uma Região de Saúde, ou de várias delas, considerando o aspecto transversal das RAS."
+    ],
+    "gabarito": 2,
+    "comentario": "Gabarito oficial: C. Art. 5º, incisos I a V, do Decreto nº 7.508/2011. Nas erradas: (A) instituídas pelo ESTADO com Municípios, diretrizes na CIT (art. 4º); (B) cabem Regiões interestaduais (art. 4º, § 1º); (D) a REGIÃO DE SAÚDE é referência para transferências entre entes (art. 6º); (E) as RAS estarão compreendidas no âmbito de uma ou várias Regiões (art. 7º)."
+  },
+  {
+    "id": "MS-SUS-R61",
+    "edital": "ms403",
+    "simulado": 0,
+    "disciplina": "Legislação Federal do SUS",
+    "assunto": "Decreto nº 7.508/2011 — Serviços Especiais de Acesso Aberto (Art. 2º, IV)",
+    "origem": "real",
+    "banca": "Residência/SES-GO/2020",
+    "enunciado": "O Decreto n. 7.508, de 28 de junho de 2011, dispõe sobre a organização do Sistema Único de Saúde, o planejamento da saúde, a assistência à saúde e a articulação interfederativa, além de outras providências. De acordo com este decreto, os serviços de saúde específicos para o atendimento da pessoa que, em razão de agravo ou de situação laboral, necessita de atendimento especial, denominam-se:",
+    "alternativas": [
+      "cuidados primários em saúde.",
+      "unidades especiais de entrada.",
+      "serviços especiais de acesso aberto.",
+      "serviços de atenção psicossocial."
+    ],
+    "gabarito": 2,
+    "comentario": "Gabarito oficial: C. Definição literal do art. 2º, inciso IV, do Decreto nº 7.508/2011 ('Serviços Especiais de Acesso Aberto: serviços de saúde específicos para o atendimento da pessoa que, em razão de agravo ou de situação laboral, necessita de atendimento especial')."
+  },
+  {
+    "id": "MS-SUS-R62",
+    "edital": "ms403",
+    "simulado": 0,
+    "disciplina": "Legislação Federal do SUS",
+    "assunto": "Decreto nº 7.508/2011 — Conceito de PCDT vs. Mapa, Acesso Aberto e Comissões (Art. 2º)",
+    "origem": "real",
+    "banca": "Residência/SMS-RJ/2020",
+    "enunciado": "O Decreto nº 7.508/2011 regulamenta a Lei nº 8.080/90, que dispõe sobre a organização do SUS, o planejamento da saúde, a assistência à saúde e a articulação interfederativa. De acordo com esse decreto, considera-se:",
+    "alternativas": [
+      "protocolo clínico e diretriz terapêutica: documento que estabelece critérios para o diagnóstico da doença ou do agravo à saúde; o tratamento preconizado; os mecanismos de controle clínico; o acompanhamento e a verificação dos resultados terapêuticos, a serem seguidos pelos gestores do SUS.",
+      "mapa da saúde: descrição geográfica dos serviços de saúde, articulados em níveis de complexidade crescente, com a finalidade de garantir a integralidade da assistência à saúde.",
+      "serviços especiais de acesso aberto: serviços de atendimento inicial à saúde do usuário no SUS.",
+      "comissões intergestores: instâncias de pactuação consensual entre os órgãos do controle social."
+    ],
+    "gabarito": 0,
+    "comentario": "Gabarito oficial: A. Art. 2º, inciso VIII, do Decreto nº 7.508/2011 (PCDT). Nas erradas: (B) mistura Mapa com RAS; (C) traz definição de Portas de Entrada; (D) Comissões Intergestores pactuam entre ENTES FEDERATIVOS/gestores, não órgãos de controle social (inciso VII)."
+  },
+  {
+    "id": "MS-SUS-R63",
+    "edital": "ms403",
+    "simulado": 0,
+    "disciplina": "Legislação Federal do SUS",
+    "assunto": "Decreto nº 7.508/2011 — Conceito e Finalidade do COAP (Arts. 2º, II e 33)",
+    "origem": "real",
+    "banca": "Residência/SMS-RJ/2020",
+    "enunciado": "Na década de 1980, a Reforma Sanitária Brasileira constituiu-se em ampla mobilização de diversos setores da sociedade apoiados no processo de redemocratização do país. A 8ª Conferência Nacional de Saúde tornou-se um marco consensual sobre a necessidade de o direito à saúde estar ao alcance de todos. A Lei nº 8.080/90 traz em seu bojo diretrizes para a implementação desse direito, dentre elas, regionalização e hierarquização. O Contrato Organizativo da Ação Pública da Saúde, expresso no Decreto nº 7.508/2011, representa:",
+    "alternativas": [
+      "um modelo de administração pública celebrado pelo poder público com órgãos e entidades da administração direta, indireta e entidades privadas qualificadas como organizações sociais, de modo a ampliar a autonomia e a gestão, em prol de objetivos preestabelecidos.",
+      "um instrumento processual, previsto por lei e normas, de que podem se valer o poder público e outras entidades legitimadas para a defesa de interesses difusos, coletivos e individuais homogêneos relacionados ao direito à saúde.",
+      "a organização e a integração das ações e dos serviços de saúde, sob a responsabilidade dos entes federativos em uma região de saúde, com a finalidade de garantir a integralidade da assistência aos usuários.",
+      "um acordo entre os membros da sociedade, pelo qual reconhecem a autoridade, igualmente sobre todos, de um conjunto de regras, de um modelo de política pública em saúde e de governança regional."
+    ],
+    "gabarito": 2,
+    "comentario": "Gabarito oficial: C. Literalidade do art. 2º, inciso II, e do art. 33 do Decreto nº 7.508/2011: o COAP é o acordo de colaboração firmado entre entes federativos com a finalidade de organizar e integrar as ações e serviços de saúde na rede regionalizada e hierarquizada para garantir a integralidade da assistência aos usuários."
+  },
+  {
+    "id": "MS-SUS-R64",
+    "edital": "ms403",
+    "simulado": 0,
+    "disciplina": "Legislação Federal do SUS",
+    "assunto": "Lei nº 8.080/1990 — Princípios, Diretrizes e Vigilância Sanitária (Verificação Cruzada)",
+    "origem": "real",
+    "banca": "Residência/UFRN/2021",
+    "enunciado": "A vigilância em saúde tem como objetivo a busca de respostas mais efetivas para as demandas e os problemas de saúde e se propõe a trabalhar a lógica de um conjunto articulado e integrado de ações. Analise as afirmativas abaixo sobre a vigilância em saúde.\n\nI. A farmacovigilância ou vigilância de reações adversas a medicamentos é um exemplo clássico de práticas de vigilância sanitária.\nII. O subsistema de vigilância sanitária é de competência exclusiva da União, e suas ações estão concentradas na ANVISA, podendo a sua execução ser complementada pelos estados, pelo Distrito Federal e pelos municípios, mediante convênio.\nIII. Surto e epidemia, por seu baixo potencial de ameaça à saúde da população, não são considerados eventos de saúde pública, quando comparados a uma pandemia.\nIV. A operacionalização da vigilância epidemiológica compreende um ciclo de funções específicas e intercomplementares, desenvolvidas de modo contínuo, permitindo o conhecimento do comportamento da doença ou do agravo.\n\nDas afirmativas, estão corretas:",
+    "alternativas": [
+      "II e IV.",
+      "I e III.",
+      "II e III.",
+      "I e IV."
+    ],
+    "gabarito": 3,
+    "comentario": "Gabarito oficial: D (I e IV). Na Lei nº 8.080/1990 (arts. 6º, § 1º, 15, 16, 17 e 18), a vigilância sanitária NÃO é competência exclusiva da União exercida só via convênio: Estados e Municípios possuem competências legais próprias e executivas em vigilância sanitária!"
   }
 ];

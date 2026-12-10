@@ -590,6 +590,7 @@ const el = {
   printSimuladoArea: document.getElementById("printSimuladoArea"),
   // MS 403 Hub & Sync
   editalSwitcher: document.getElementById("editalSwitcher"),
+  ms403EditalSub: document.getElementById("ms403EditalSub"),
   ms403Hub: document.getElementById("ms403Hub"),
   simuladosGrid: document.getElementById("simuladosGrid"),
   btnQuickDaily20: document.getElementById("btnQuickDaily20"),
@@ -853,6 +854,16 @@ function renderHomeChipsAndSummary() {
   }
   if (state.activeEdital === "ms403") {
     renderSimuladosGrid();
+    const simCount = state.allQuestions.filter(q => q.simulado >= 1 && q.simulado <= 7).length;
+    const extraCount = state.allQuestions.filter(q => q.simulado === 0).length;
+    if (el.ms403EditalSub) {
+      el.ms403EditalSub.textContent = extraCount > 0
+        ? `Instituto Avalia · ${simCount} (7×80) + ${extraCount} reais SUS`
+        : `Instituto Avalia · ${simCount} questões (7×80)`;
+    }
+    if (el.btnShowAllSimulados) {
+      el.btnShowAllSimulados.textContent = `Ver Todos (${state.allQuestions.length})`;
+    }
   }
 
   // 1. Chips de Matéria
@@ -1240,7 +1251,7 @@ function handleImportJson() {
     const parsed = JSON.parse(raw);
     const arr = Array.isArray(parsed) ? parsed : [parsed];
     const valid = arr.filter(q =>
-      q && q.enunciado && Array.isArray(q.alternativas) && q.alternativas.length === 5 && typeof q.gabarito === "number"
+      q && q.enunciado && Array.isArray(q.alternativas) && q.alternativas.length >= 4 && q.alternativas.length <= 5 && typeof q.gabarito === "number" && q.gabarito >= 0 && q.gabarito < q.alternativas.length
     );
 
     if (valid.length === 0) {

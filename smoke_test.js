@@ -84,7 +84,7 @@ const ids = [
   "btnOpenImport", "importModalBackdrop", "btnCloseImport", "jsonInputArea",
   "importFeedback", "btnConfirmImport", "btnExportJson",
   "btnClearCustomQuestions", "btnPrintSimulado", "printSimuladoArea",
-  "editalSwitcher", "ms403Hub", "simuladosGrid", "btnQuickDaily20",
+  "editalSwitcher", "ms403EditalSub", "ms403Hub", "simuladosGrid", "btnQuickDaily20",
   "btnQuickExam40", "btnQuickErrors", "btnShowAllSimulados",
   "progressSyncArea", "progressSyncFeedback", "btnExportProgress", "btnImportProgress"
 ];
@@ -148,11 +148,14 @@ function test(name, fn) {
 
 console.log("\n=== SMOKE TEST: D - CONCURSOS WEB APP (PSS MS 403 + LEGADO) ===\n");
 
-test("Abre inicialmente no Edital PSS MS 2026 (Analista 403) com 560 questões e 7 simulados", () => {
+test("Abre inicialmente no Edital PSS MS 2026 (Analista 403) com 7 simulados (560q) + pool extra real SUS", () => {
+  const totalMs403 = sandbox.window.BANCO_MS403.length;
+  assert.ok(totalMs403 > 560);
   assert.strictEqual(elementsById.homeScreen.hidden, false);
   assert.strictEqual(elementsById.ms403Hub.hidden, false);
   assert.strictEqual(elementsById.simuladosGrid.children.length, 7);
-  assert.strictEqual(elementsById.btnStartQuiz.textContent, "INICIAR CADERNO (560 QUESTÕES)");
+  assert.strictEqual(elementsById.btnStartQuiz.textContent, `INICIAR CADERNO (${totalMs403} QUESTÕES)`);
+  assert.ok(elementsById.ms403EditalSub.textContent.includes("reais SUS"));
 });
 
 test("Atalhos Bateria Diária (20q) e Simulado Padrão Prova (40q) respeitam proporções do edital", () => {
@@ -250,11 +253,12 @@ test("Zerar Placar (%) reseta apenas acertos/erros/porcentagem da sessão, mante
   assert.ok(elementsById.homeStatSessionDetail.textContent.includes("0 acertos · 0 erros"));
 
   // Volta para MS 403 e garante que a questão já respondida continua fora de 'nao_respondidas'
+  const totalMs403 = sandbox.window.BANCO_MS403.length;
   const tabMs = elementsById.editalSwitcher.children.find(b => b.dataset.edital === "ms403");
   tabMs.dispatch("click");
   elementsById.homeStatusSelect.value = "nao_respondidas";
   elementsById.homeStatusSelect.dispatch("change");
-  assert.strictEqual(elementsById.btnStartQuiz.textContent, "INICIAR CADERNO (559 QUESTÕES)");
+  assert.strictEqual(elementsById.btnStartQuiz.textContent, `INICIAR CADERNO (${totalMs403 - 1} QUESTÕES)`);
 
   // Responde nova questão e confirma contagem exclusiva da nova sessão
   elementsById.homeStatusSelect.value = "todos";
@@ -264,6 +268,24 @@ test("Zerar Placar (%) reseta apenas acertos/erros/porcentagem da sessão, mante
   elementsById.btnResponder.dispatch("click");
   assert.strictEqual(elementsById.statTotalAnswered.textContent, 1);
   assert.strictEqual(elementsById.homeStatAnswered.textContent, doneBefore + 1);
+});
+
+test("Questões reais extras de 4 alternativas (A-D) renderizam e pontuam corretamente", () => {
+  elementsById.btnBackHome.dispatch("click");
+  elementsById.btnClearFilters.dispatch("click");
+  const modReal = elementsById.homeOrigemGroup.children.find(b => b.dataset.origem === "real");
+  modReal.dispatch("click");
+  const chipRes = elementsById.homeBancaChips.children.find(b => b.innerHTML.includes("RESMULTI-CE/2021"));
+  assert.ok(chipRes, "Banca real extra RESMULTI-CE/2021 deve aparecer no menu");
+  chipRes.dispatch("click");
+  elementsById.btnStartQuiz.dispatch("click");
+  assert.strictEqual(elementsById.questionCard.hidden, false);
+  assert.strictEqual(elementsById.optionsList.children.length, 4);
+  const hitsBefore = elementsById.statHits.textContent;
+  elementsById.optionsList.children[0].children[0].dispatch("click");
+  elementsById.btnResponder.dispatch("click");
+  assert.strictEqual(elementsById.statHits.textContent, hitsBefore + 1);
+  assert.ok(elementsById.feedbackTitle.textContent.includes("Alternativa A"));
 });
 
 test("Marca 'D - Concursos' está configurada no index.html e impressão", () => {
